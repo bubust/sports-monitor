@@ -1,10 +1,584 @@
 {
-  "status": "失敗",
-  "error": "登入失敗",
-  "updated_at": "2026-12-01T21:48:29.822712",
+  "status": "正常",
+  "error": "",
+  "updated_at": "2026-12-02 17:12:29",
   "data": {
-    "error": "登入失敗",
-    "timestamp": "2026-12-01T21:48:29.822712",
-    "strategies": {}
+    "timestamp": "2026-12-02 17:12:29",
+    "strategies": {
+      "獨贏一": {
+        "url": "https://sports.icux.xyz/football/index1.php?t=21",
+        "update_info": "更新59",
+        "sections": [],
+        "scraped_at": "17:12:31"
+      },
+      "獨贏二": {
+        "url": "https://sports.icux.xyz/football/index1.php?t=6",
+        "update_info": "更新59",
+        "sections": [
+          {
+            "title": "陳庚溥",
+            "headers": [
+              "即時隊伍 60 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "Kocaelispor-vs-Serikspor",
+                "team_url": "https://betsapi.com/r/13409319/Kocaelispor-vs-Serikspor",
+                "cols": [
+                  "Kocaelispor-vs-Serikspor",
+                  "2026-12-03 00:15:02",
+                  "Kocaelispor (射正8 射偏9) | 4-0 | Serikspor (射正0 射偏1) | 偵測時間59",
+                  "押獨贏二(A) Kocaelispor"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Kocaelispor (射正7 射偏9) | 2-0 | Serikspor (射正0 射偏1) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 1
+          },
+          {
+            "title": "參考",
+            "headers": [
+              "即時隊伍 45 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "Kocaelispor-vs-Serikspor",
+                "team_url": "https://betsapi.com/r/13409319/Kocaelispor-vs-Serikspor",
+                "cols": [
+                  "Kocaelispor-vs-Serikspor",
+                  "2026-12-03 00:00:03",
+                  "Kocaelispor (射正7 射偏9) | 2-0 | Serikspor (射正0 射偏1) | 偵測時間45",
+                  "押獨贏二(A) Kocaelispor"
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 1
+          }
+        ],
+        "scraped_at": "17:12:33"
+      },
+      "大分二": {
+        "url": "https://sports.icux.xyz/football/index3.php?t=2",
+        "update_info": "更新59",
+        "sections": [
+          {
+            "title": "參考",
+            "headers": [
+              "即時大小 45 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "Teleoptik-vs-Partizan-Belgrade",
+                "team_url": "https://betsapi.com/r/13505286/Teleoptik-vs-Partizan-Belgrade",
+                "cols": [
+                  "Teleoptik-vs-Partizan-Belgrade",
+                  "2026-12-03 00:05:01",
+                  "Teleoptik (射正3 射偏1) | 2-1 | Partizan Belgrade (射正5 射偏5) | 偵測時間45",
+                  "押大分二"
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 1
+          }
+        ],
+        "scraped_at": "17:12:34"
+      },
+      "大分三": {
+        "url": "https://sports.icux.xyz/football/index3.php?t=3",
+        "update_info": "更新59",
+        "sections": [],
+        "scraped_at": "17:12:36"
+      },
+      "策略一": {
+        "url": "https://sports.icux.xyz/football/index5.php?t=6",
+        "update_info": "更新59",
+        "sections": [
+          {
+            "title": "參考",
+            "headers": [
+              "即時賽事 45 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "Ceramica-Cleopatra-vs-Ghazl-El",
+                "team_url": "https://betsapi.com/r/12404835/Ceramica-Cleopatra-vs-Ghazl-El-Mahallah",
+                "cols": [
+                  "Ceramica-Cleopatra-vs-Ghazl-El",
+                  "2026-12-03 00:05:01",
+                  "Ceramica Cleopatra (射正6 射偏4) | 2-0 | Ghazl El Mahallah (射正1 射偏4) | 偵測時間45",
+                  "押策略一2(A) Ceramica Cleopatra"
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 1
+          }
+        ],
+        "scraped_at": "17:12:38"
+      },
+      "策略二": {
+        "url": "https://sports.icux.xyz/football/index5.php?t=2",
+        "update_info": "更新59",
+        "sections": [
+          {
+            "title": "陳庚溥",
+            "headers": [
+              "即時賽事 60 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "El-Gounah-vs-Enppi",
+                "team_url": "https://betsapi.com/r/13185531/El-Gounah-vs-Enppi",
+                "cols": [
+                  "El-Gounah-vs-Enppi",
+                  "2026-12-03 00:25:02",
+                  "El Gounah (射正2 射偏4) | 0-1 | Enppi (射正1 射偏5) | 偵測時間57",
+                  "押策略二(A) El Gounah"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "El Gounah (射正2 射偏3) | 0-1 | Enppi (射正1 射偏4) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Ceramica-Cleopatra-vs-Ghazl-El",
+                "team_url": "https://betsapi.com/r/12404835/Ceramica-Cleopatra-vs-Ghazl-El-Mahallah",
+                "cols": [
+                  "Ceramica-Cleopatra-vs-Ghazl-El",
+                  "2026-12-03 00:20:01",
+                  "Ceramica Cleopatra (射正7 射偏4) | 2-0 | Ghazl El Mahallah (射正2 射偏5) | 偵測時間56",
+                  "押策略二(A) Ceramica Cleopatra"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 2
+          },
+          {
+            "title": "參考",
+            "headers": [
+              "即時賽事 45 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "El-Gounah-vs-Enppi",
+                "team_url": "https://betsapi.com/r/13185531/El-Gounah-vs-Enppi",
+                "cols": [
+                  "El-Gounah-vs-Enppi",
+                  "2026-12-03 00:10:01",
+                  "El Gounah (射正2 射偏3) | 0-1 | Enppi (射正1 射偏4) | 偵測時間45",
+                  "押策略二(A) El Gounah"
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 1
+          }
+        ],
+        "scraped_at": "17:12:40"
+      },
+      "策略四": {
+        "url": "https://sports.icux.xyz/football/index7.php?t=0",
+        "update_info": "更新59",
+        "sections": [],
+        "scraped_at": "17:12:41"
+      },
+      "策略五": {
+        "url": "https://sports.icux.xyz/football/index7.php?t=2",
+        "update_info": "更新59",
+        "sections": [
+          {
+            "title": "陳庚溥",
+            "headers": [
+              "即時假賽 60 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "Teleoptik-vs-Partizan-Belgrade",
+                "team_url": "https://betsapi.com/r/13505286/Teleoptik-vs-Partizan-Belgrade",
+                "cols": [
+                  "Teleoptik-vs-Partizan-Belgrade",
+                  "2026-12-03 00:20:01",
+                  "Teleoptik (射正4 射偏1) | 2-2 | Partizan Belgrade (射正9 射偏6) | 偵測時間60",
+                  "押策略五(B) Partizan Belgrade"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Teleoptik (射正3 射偏1) | 2-1 | Partizan Belgrade (射正5 射偏5) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Kocaelispor-vs-Serikspor",
+                "team_url": "https://betsapi.com/r/13409319/Kocaelispor-vs-Serikspor",
+                "cols": [
+                  "Kocaelispor-vs-Serikspor",
+                  "2026-12-03 00:15:02",
+                  "Kocaelispor (射正8 射偏9) | 4-0 | Serikspor (射正0 射偏1) | 偵測時間59",
+                  "押策略五(A) Kocaelispor"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 2
+          },
+          {
+            "title": "參考",
+            "headers": [
+              "即時假賽 45 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "APK-Karmotissa-vs-Apoel-Nicosi",
+                "team_url": "https://betsapi.com/r/12301830/APK-Karmotissa-vs-Apoel-Nicosia",
+                "cols": [
+                  "APK-Karmotissa-vs-Apoel-Nicosi",
+                  "2026-12-03 01:05:01",
+                  "APK Karmotissa (射正0 射偏0) | 0-1 | Apoel Nicosia (射正1 射偏4) | 偵測時間45",
+                  "押策略五(B) Apoel Nicosia"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Teleoptik-vs-Partizan-Belgrade",
+                "team_url": "https://betsapi.com/r/13505286/Teleoptik-vs-Partizan-Belgrade",
+                "cols": [
+                  "Teleoptik-vs-Partizan-Belgrade",
+                  "2026-12-03 00:05:01",
+                  "Teleoptik (射正3 射偏1) | 2-1 | Partizan Belgrade (射正5 射偏5) | 偵測時間45",
+                  "押策略五(B) Partizan Belgrade"
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 2
+          }
+        ],
+        "scraped_at": "17:12:43"
+      },
+      "隊伍三": {
+        "url": "https://sports.icux.xyz/football/index7.php?t=4",
+        "update_info": "更新59",
+        "sections": [
+          {
+            "title": "陳庚溥",
+            "headers": [
+              "即時假賽 60 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "Ganjabasar-FK-vs-Shamakhi-FK",
+                "team_url": "https://betsapi.com/r/13405750/Ganjabasar-FK-vs-Shamakhi-FK",
+                "cols": [
+                  "Ganjabasar-FK-vs-Shamakhi-FK",
+                  "2026-12-03 00:20:01",
+                  "Ganjabasar FK (射正0 射偏4) | 0-3 | Shamakhi FK (射正7 射偏3) | 偵測時間60",
+                  "押隊伍三(B) Shamakhi FK"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 1
+          }
+        ],
+        "scraped_at": "17:12:45"
+      },
+      "數據一": {
+        "url": "https://sports.icux.xyz/football/index9.php?t=0",
+        "update_info": "更新59",
+        "sections": [],
+        "scraped_at": "17:12:46"
+      },
+      "數據二": {
+        "url": "https://sports.icux.xyz/football/index9.php?t=2",
+        "update_info": "更新59",
+        "sections": [
+          {
+            "title": "陳庚溥",
+            "headers": [
+              "即時賽事 60 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "Teleoptik-vs-Partizan-Belgrade",
+                "team_url": "https://betsapi.com/r/13505286/Teleoptik-vs-Partizan-Belgrade",
+                "cols": [
+                  "Teleoptik-vs-Partizan-Belgrade",
+                  "2026-12-03 00:20:01",
+                  "Teleoptik (射正4 射偏1) | 2-2 | Partizan Belgrade (射正9 射偏6) | 偵測時間60",
+                  "押數據二(B) Partizan Belgrade"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Teleoptik (射正3 射偏1) | 2-1 | Partizan Belgrade (射正5 射偏5) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "FK-Sumqayit-vs-FK-Qarabag",
+                "team_url": "https://betsapi.com/r/13405810/FK-Sumqayit-vs-FK-Qarabag",
+                "cols": [
+                  "FK-Sumqayit-vs-FK-Qarabag",
+                  "2026-12-03 00:20:01",
+                  "FK Sumqayit (射正1 射偏5) | 0-3 | FK Qarabag (射正5 射偏5) | 偵測時間56",
+                  "押數據二(B) FK Qarabag"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "FK Sumqayit (射正1 射偏5) | 0-3 | FK Qarabag (射正4 射偏5) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Ceramica-Cleopatra-vs-Ghazl-El",
+                "team_url": "https://betsapi.com/r/12404835/Ceramica-Cleopatra-vs-Ghazl-El-Mahallah",
+                "cols": [
+                  "Ceramica-Cleopatra-vs-Ghazl-El",
+                  "2026-12-03 00:20:01",
+                  "Ceramica Cleopatra (射正7 射偏4) | 2-0 | Ghazl El Mahallah (射正2 射偏5) | 偵測時間56",
+                  "押數據二(A) Ceramica Cleopatra"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Ceramica Cleopatra (射正6 射偏4) | 2-0 | Ghazl El Mahallah (射正1 射偏4) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Ganjabasar-FK-vs-Shamakhi-FK",
+                "team_url": "https://betsapi.com/r/13405750/Ganjabasar-FK-vs-Shamakhi-FK",
+                "cols": [
+                  "Ganjabasar-FK-vs-Shamakhi-FK",
+                  "2026-12-03 00:20:01",
+                  "Ganjabasar FK (射正0 射偏4) | 0-3 | Shamakhi FK (射正7 射偏3) | 偵測時間60",
+                  "押數據二(B) Shamakhi FK"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Ganjabasar FK (射正0 射偏3) | 0-1 | Shamakhi FK (射正3 射偏3) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Kocaelispor-vs-Serikspor",
+                "team_url": "https://betsapi.com/r/13409319/Kocaelispor-vs-Serikspor",
+                "cols": [
+                  "Kocaelispor-vs-Serikspor",
+                  "2026-12-03 00:15:02",
+                  "Kocaelispor (射正8 射偏9) | 4-0 | Serikspor (射正0 射偏1) | 偵測時間59",
+                  "押數據二(A) Kocaelispor"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Kocaelispor (射正7 射偏9) | 2-0 | Serikspor (射正0 射偏1) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 5
+          },
+          {
+            "title": "參考",
+            "headers": [
+              "即時賽事 45 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "Correcaminos-III-vs-Club-Calor",
+                "team_url": "https://betsapi.com/r/13539714/Correcaminos-III-vs-Club-Calor-II",
+                "cols": [
+                  "Correcaminos-III-vs-Club-Calor",
+                  "2026-12-03 01:10:01",
+                  "Correcaminos III (射正3 射偏3) | 0-0 | Club Calor II (射正2 射偏0) | 偵測時間45",
+                  "押數據二(A) Correcaminos III"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Teleoptik-vs-Partizan-Belgrade",
+                "team_url": "https://betsapi.com/r/13505286/Teleoptik-vs-Partizan-Belgrade",
+                "cols": [
+                  "Teleoptik-vs-Partizan-Belgrade",
+                  "2026-12-03 00:05:01",
+                  "Teleoptik (射正3 射偏1) | 2-1 | Partizan Belgrade (射正5 射偏5) | 偵測時間45",
+                  "押數據二(B) Partizan Belgrade"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "FK-Sumqayit-vs-FK-Qarabag",
+                "team_url": "https://betsapi.com/r/13405810/FK-Sumqayit-vs-FK-Qarabag",
+                "cols": [
+                  "FK-Sumqayit-vs-FK-Qarabag",
+                  "2026-12-03 00:05:01",
+                  "FK Sumqayit (射正1 射偏5) | 0-3 | FK Qarabag (射正4 射偏5) | 偵測時間45",
+                  "押數據二(B) FK Qarabag"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Ceramica-Cleopatra-vs-Ghazl-El",
+                "team_url": "https://betsapi.com/r/12404835/Ceramica-Cleopatra-vs-Ghazl-El-Mahallah",
+                "cols": [
+                  "Ceramica-Cleopatra-vs-Ghazl-El",
+                  "2026-12-03 00:05:01",
+                  "Ceramica Cleopatra (射正6 射偏4) | 2-0 | Ghazl El Mahallah (射正1 射偏4) | 偵測時間45",
+                  "押數據二(A) Ceramica Cleopatra"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Ganjabasar-FK-vs-Shamakhi-FK",
+                "team_url": "https://betsapi.com/r/13405750/Ganjabasar-FK-vs-Shamakhi-FK",
+                "cols": [
+                  "Ganjabasar-FK-vs-Shamakhi-FK",
+                  "2026-12-03 00:05:01",
+                  "Ganjabasar FK (射正0 射偏3) | 0-1 | Shamakhi FK (射正3 射偏3) | 偵測時間45",
+                  "押數據二(B) Shamakhi FK"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Kocaelispor-vs-Serikspor",
+                "team_url": "https://betsapi.com/r/13409319/Kocaelispor-vs-Serikspor",
+                "cols": [
+                  "Kocaelispor-vs-Serikspor",
+                  "2026-12-03 00:00:03",
+                  "Kocaelispor (射正7 射偏9) | 2-0 | Serikspor (射正0 射偏1) | 偵測時間45",
+                  "押數據二(A) Kocaelispor"
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 6
+          }
+        ],
+        "scraped_at": "17:12:48"
+      },
+      "數據三": {
+        "url": "https://sports.icux.xyz/football/index9.php?t=4",
+        "update_info": "更新59",
+        "sections": [],
+        "scraped_at": "17:12:50"
+      }
+    }
   }
 }
