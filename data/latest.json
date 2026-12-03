@@ -1,15 +1,15 @@
 {
   "status": "正常",
   "error": "",
-  "updated_at": "2026-12-02 17:12:29",
+  "updated_at": "2026-12-03 18:59:30",
   "data": {
-    "timestamp": "2026-12-02 17:12:29",
+    "timestamp": "2026-12-03 18:59:30",
     "strategies": {
       "獨贏一": {
         "url": "https://sports.icux.xyz/football/index1.php?t=21",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "17:12:31"
+        "scraped_at": "18:59:32"
       },
       "獨贏二": {
         "url": "https://sports.icux.xyz/football/index1.php?t=6",
@@ -25,13 +25,13 @@
             ],
             "matches": [
               {
-                "team": "Kocaelispor-vs-Serikspor",
-                "team_url": "https://betsapi.com/r/13409319/Kocaelispor-vs-Serikspor",
+                "team": "Al-Hilal-Riyadh-vs-Al-Draih",
+                "team_url": "https://betsapi.com/r/13433627/Al-Hilal-Riyadh-vs-Al-Draih",
                 "cols": [
-                  "Kocaelispor-vs-Serikspor",
-                  "2026-12-03 00:15:02",
-                  "Kocaelispor (射正8 射偏9) | 4-0 | Serikspor (射正0 射偏1) | 偵測時間59",
-                  "押獨贏二(A) Kocaelispor"
+                  "Al-Hilal-Riyadh-vs-Al-Draih",
+                  "2026-12-04 02:50:01",
+                  "Al Hilal Riyadh (射正5 射偏8) | 2-0 | Al Draih (射正0 射偏3) | 偵測時間60",
+                  "押獨贏二(A) Al Hilal Riyadh"
                 ],
                 "highlight": ""
               },
@@ -40,13 +40,55 @@
                 "team_url": "",
                 "cols": [
                   "",
-                  "Kocaelispor (射正7 射偏9) | 2-0 | Serikspor (射正0 射偏1) | 偵測時間45",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "NK-Celje-vs-NK-Radomlje",
+                "team_url": "https://betsapi.com/r/13345924/NK-Celje-vs-NK-Radomlje",
+                "cols": [
+                  "NK-Celje-vs-NK-Radomlje",
+                  "2026-12-04 01:45:01",
+                  "NK Celje (射正6 射偏7) | 2-0 | NK Radomlje (射正2 射偏3) | 偵測時間56",
+                  "押獨贏二(A) NK Celje"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "NK Celje (射正6 射偏6) | 2-0 | NK Radomlje (射正1 射偏2) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Aris-Limassol-vs-Omonia-29is-M",
+                "team_url": "https://betsapi.com/r/12301833/Aris-Limassol-vs-Omonia-29is-Maiou",
+                "cols": [
+                  "Aris-Limassol-vs-Omonia-29is-M",
+                  "2026-12-04 01:25:01",
+                  "Aris Limassol (射正6 射偏8) | 1-0 | Omonia 29is Maiou (射正0 射偏5) | 偵測時間60",
+                  "押獨贏二(A) Aris Limassol"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Aris Limassol (射正6 射偏6) | 1-0 | Omonia 29is Maiou (射正0 射偏4) | 偵測時間45",
                   ""
                 ],
                 "highlight": ""
               }
             ],
-            "total": 1
+            "total": 3
           },
           {
             "title": "參考",
@@ -58,26 +100,184 @@
             ],
             "matches": [
               {
-                "team": "Kocaelispor-vs-Serikspor",
-                "team_url": "https://betsapi.com/r/13409319/Kocaelispor-vs-Serikspor",
+                "team": "NK-Celje-vs-NK-Radomlje",
+                "team_url": "https://betsapi.com/r/13345924/NK-Celje-vs-NK-Radomlje",
                 "cols": [
-                  "Kocaelispor-vs-Serikspor",
-                  "2026-12-03 00:00:03",
-                  "Kocaelispor (射正7 射偏9) | 2-0 | Serikspor (射正0 射偏1) | 偵測時間45",
-                  "押獨贏二(A) Kocaelispor"
+                  "NK-Celje-vs-NK-Radomlje",
+                  "2026-12-04 01:30:01",
+                  "NK Celje (射正6 射偏6) | 2-0 | NK Radomlje (射正1 射偏2) | 偵測時間45",
+                  "押獨贏二(A) NK Celje"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Aris-Limassol-vs-Omonia-29is-M",
+                "team_url": "https://betsapi.com/r/12301833/Aris-Limassol-vs-Omonia-29is-Maiou",
+                "cols": [
+                  "Aris-Limassol-vs-Omonia-29is-M",
+                  "2026-12-04 01:10:01",
+                  "Aris Limassol (射正6 射偏6) | 1-0 | Omonia 29is Maiou (射正0 射偏4) | 偵測時間45",
+                  "押獨贏二(A) Aris Limassol"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Mutilvera-vs-CD-Pamplona",
+                "team_url": "https://betsapi.com/r/13541202/Mutilvera-vs-CD-Pamplona",
+                "cols": [
+                  "Mutilvera-vs-CD-Pamplona",
+                  "2026-12-04 00:30:02",
+                  "Mutilvera (射正4 射偏2) | 2-0 | CD Pamplona (射正0 射偏1) | 偵測時間45",
+                  "押獨贏二(A) Mutilvera"
                 ],
                 "highlight": ""
               }
             ],
-            "total": 1
+            "total": 3
           }
         ],
-        "scraped_at": "17:12:33"
+        "scraped_at": "18:59:33"
       },
       "大分二": {
         "url": "https://sports.icux.xyz/football/index3.php?t=2",
         "update_info": "更新59",
         "sections": [
+          {
+            "title": "陳庚溥",
+            "headers": [
+              "即時大小 60 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "Krasava-ENY-Ypsonas-vs-Nea-Sal",
+                "team_url": "https://betsapi.com/r/12301831/Krasava-ENY-Ypsonas-vs-Nea-Salamis-Famagusta",
+                "cols": [
+                  "Krasava-ENY-Ypsonas-vs-Nea-Sal",
+                  "2026-12-04 02:20:01",
+                  "Krasava ENY Ypsonas (射正2 射偏1) | 0-3 | Nea Salamis Famagusta (射正4 射偏1) | 偵測時間59",
+                  "押大分二"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Mutilvera-vs-CD-Pamplona",
+                "team_url": "https://betsapi.com/r/13541202/Mutilvera-vs-CD-Pamplona",
+                "cols": [
+                  "Mutilvera-vs-CD-Pamplona",
+                  "2026-12-04 00:45:01",
+                  "Mutilvera (射正9 射偏2) | 3-0 | CD Pamplona (射正1 射偏1) | 偵測時間56",
+                  "押大分二"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 2
+          }
+        ],
+        "scraped_at": "18:59:35"
+      },
+      "大分三": {
+        "url": "https://sports.icux.xyz/football/index3.php?t=3",
+        "update_info": "更新59",
+        "sections": [
+          {
+            "title": "陳庚溥",
+            "headers": [
+              "即時大小 60 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "Levski-Sofia-vs-Ludogorets-Raz",
+                "team_url": "https://betsapi.com/r/13264859/Levski-Sofia-vs-Ludogorets-Razgrad",
+                "cols": [
+                  "Levski-Sofia-vs-Ludogorets-Raz",
+                  "2026-12-04 01:50:01",
+                  "Levski Sofia (射正4 射偏3) | 0-1 | Ludogorets Razgrad (射正2 射偏1) | 偵測時間60",
+                  "押大分三"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Termalica-BB-Nieciecza-vs-Jagi",
+                "team_url": "https://betsapi.com/r/13383127/Termalica-BB-Nieciecza-vs-Jagiellonia-Bialystok",
+                "cols": [
+                  "Termalica-BB-Nieciecza-vs-Jagi",
+                  "2026-12-04 01:50:01",
+                  "Termalica BB Nieciecza (射正3 射偏3) | 0-2 | Jagiellonia Bialystok (射正5 射偏0) | 偵測時間60",
+                  "押大分三"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Huarte-vs-Izarra",
+                "team_url": "https://betsapi.com/r/13191681/Huarte-vs-Izarra",
+                "cols": [
+                  "Huarte-vs-Izarra",
+                  "2026-12-04 00:20:01",
+                  "Huarte (射正5 射偏0) | 0-2 | Izarra (射正9 射偏7) | 偵測時間60",
+                  "押大分三"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Huarte (射正4 射偏0) | 0-2 | Izarra (射正7 射偏6) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 3
+          },
           {
             "title": "參考",
             "headers": [
@@ -88,32 +288,70 @@
             ],
             "matches": [
               {
-                "team": "Teleoptik-vs-Partizan-Belgrade",
-                "team_url": "https://betsapi.com/r/13505286/Teleoptik-vs-Partizan-Belgrade",
+                "team": "Amadense-EC-vs-AD-Marata",
+                "team_url": "https://betsapi.com/r/13543287/Amadense-EC-vs-AD-Marata",
                 "cols": [
-                  "Teleoptik-vs-Partizan-Belgrade",
-                  "2026-12-03 00:05:01",
-                  "Teleoptik (射正3 射偏1) | 2-1 | Partizan Belgrade (射正5 射偏5) | 偵測時間45",
-                  "押大分二"
+                  "Amadense-EC-vs-AD-Marata",
+                  "2026-12-04 02:55:01",
+                  "Amadense EC (射正2 射偏2) | 0-2 | AD Marata (射正4 射偏3) | 偵測時間45",
+                  "押大分三"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Huarte-vs-Izarra",
+                "team_url": "https://betsapi.com/r/13191681/Huarte-vs-Izarra",
+                "cols": [
+                  "Huarte-vs-Izarra",
+                  "2026-12-04 00:05:02",
+                  "Huarte (射正4 射偏0) | 0-2 | Izarra (射正7 射偏6) | 偵測時間45",
+                  "押大分三"
                 ],
                 "highlight": ""
               }
             ],
-            "total": 1
+            "total": 2
           }
         ],
-        "scraped_at": "17:12:34"
-      },
-      "大分三": {
-        "url": "https://sports.icux.xyz/football/index3.php?t=3",
-        "update_info": "更新59",
-        "sections": [],
-        "scraped_at": "17:12:36"
+        "scraped_at": "18:59:37"
       },
       "策略一": {
         "url": "https://sports.icux.xyz/football/index5.php?t=6",
         "update_info": "更新59",
         "sections": [
+          {
+            "title": "陳庚溥",
+            "headers": [
+              "即時賽事 60 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "Mutilvera-vs-CD-Pamplona",
+                "team_url": "https://betsapi.com/r/13541202/Mutilvera-vs-CD-Pamplona",
+                "cols": [
+                  "Mutilvera-vs-CD-Pamplona",
+                  "2026-12-04 00:45:01",
+                  "Mutilvera (射正9 射偏2) | 3-0 | CD Pamplona (射正1 射偏1) | 偵測時間56",
+                  "押策略一2(A) Mutilvera"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Mutilvera (射正4 射偏2) | 2-0 | CD Pamplona (射正0 射偏1) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 1
+          },
           {
             "title": "參考",
             "headers": [
@@ -124,21 +362,65 @@
             ],
             "matches": [
               {
-                "team": "Ceramica-Cleopatra-vs-Ghazl-El",
-                "team_url": "https://betsapi.com/r/12404835/Ceramica-Cleopatra-vs-Ghazl-El-Mahallah",
+                "team": "CS-Sporting-Liesti-vs-Chindia-",
+                "team_url": "https://betsapi.com/r/12472794/CS-Sporting-Liesti-vs-Chindia-Targoviste",
                 "cols": [
-                  "Ceramica-Cleopatra-vs-Ghazl-El",
-                  "2026-12-03 00:05:01",
-                  "Ceramica Cleopatra (射正6 射偏4) | 2-0 | Ghazl El Mahallah (射正1 射偏4) | 偵測時間45",
-                  "押策略一2(A) Ceramica Cleopatra"
+                  "CS-Sporting-Liesti-vs-Chindia-",
+                  "2026-12-04 02:55:01",
+                  "CS Sporting Liesti (射正0 射偏2) | 0-2 | Chindia Targoviste (射正3 射偏2) | 偵測時間45",
+                  "押策略一2(B) Chindia Targoviste"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "AF-Elbasani-vs-KF-Tirana",
+                "team_url": "https://betsapi.com/r/12220181/AF-Elbasani-vs-KF-Tirana",
+                "cols": [
+                  "AF-Elbasani-vs-KF-Tirana",
+                  "2026-12-04 02:35:02",
+                  "AF Elbasani (射正0 射偏3) | 0-0 | KF Tirana (射正2 射偏3) | 偵測時間45",
+                  "押策略一2(B) KF Tirana"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Al-Ahli-Manama-vs-Al-Najma-Man",
+                "team_url": "https://betsapi.com/r/13477156/Al-Ahli-Manama-vs-Al-Najma-Manama",
+                "cols": [
+                  "Al-Ahli-Manama-vs-Al-Najma-Man",
+                  "2026-12-04 01:05:01",
+                  "Al-Ahli Manama (射正2 射偏3) | 1-0 | Al-Najma Manama (射正0 射偏1) | 偵測時間45",
+                  "押策略一2(A) Al-Ahli Manama"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Al-Ahli-Doha-vs-Al-Sadd",
+                "team_url": "https://betsapi.com/r/13456503/Al-Ahli-Doha-vs-Al-Sadd",
+                "cols": [
+                  "Al-Ahli-Doha-vs-Al-Sadd",
+                  "2026-12-04 00:35:01",
+                  "Al-Ahli Doha (射正1 射偏3) | 1-0 | Al Sadd (射正4 射偏4) | 偵測時間45",
+                  "押策略一2(B) Al Sadd"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Mutilvera-vs-CD-Pamplona",
+                "team_url": "https://betsapi.com/r/13541202/Mutilvera-vs-CD-Pamplona",
+                "cols": [
+                  "Mutilvera-vs-CD-Pamplona",
+                  "2026-12-04 00:30:02",
+                  "Mutilvera (射正4 射偏2) | 2-0 | CD Pamplona (射正0 射偏1) | 偵測時間45",
+                  "押策略一2(A) Mutilvera"
                 ],
                 "highlight": ""
               }
             ],
-            "total": 1
+            "total": 5
           }
         ],
-        "scraped_at": "17:12:38"
+        "scraped_at": "18:59:38"
       },
       "策略二": {
         "url": "https://sports.icux.xyz/football/index5.php?t=2",
@@ -154,13 +436,13 @@
             ],
             "matches": [
               {
-                "team": "El-Gounah-vs-Enppi",
-                "team_url": "https://betsapi.com/r/13185531/El-Gounah-vs-Enppi",
+                "team": "Partizani-Tirana-vs-FK-Egnatia",
+                "team_url": "https://betsapi.com/r/12220178/Partizani-Tirana-vs-FK-Egnatia",
                 "cols": [
-                  "El-Gounah-vs-Enppi",
-                  "2026-12-03 00:25:02",
-                  "El Gounah (射正2 射偏4) | 0-1 | Enppi (射正1 射偏5) | 偵測時間57",
-                  "押策略二(A) El Gounah"
+                  "Partizani-Tirana-vs-FK-Egnatia",
+                  "2026-12-04 02:50:01",
+                  "Partizani Tirana (射正1 射偏8) | 0-1 | FK Egnatia (射正5 射偏5) | 偵測時間57",
+                  "押策略二(B) FK Egnatia"
                 ],
                 "highlight": ""
               },
@@ -169,19 +451,19 @@
                 "team_url": "",
                 "cols": [
                   "",
-                  "El Gounah (射正2 射偏3) | 0-1 | Enppi (射正1 射偏4) | 偵測時間45",
+                  "Partizani Tirana (射正1 射偏6) | 0-1 | FK Egnatia (射正5 射偏3) | 偵測時間45",
                   ""
                 ],
                 "highlight": ""
               },
               {
-                "team": "Ceramica-Cleopatra-vs-Ghazl-El",
-                "team_url": "https://betsapi.com/r/12404835/Ceramica-Cleopatra-vs-Ghazl-El-Mahallah",
+                "team": "Termalica-BB-Nieciecza-vs-Jagi",
+                "team_url": "https://betsapi.com/r/13383127/Termalica-BB-Nieciecza-vs-Jagiellonia-Bialystok",
                 "cols": [
-                  "Ceramica-Cleopatra-vs-Ghazl-El",
-                  "2026-12-03 00:20:01",
-                  "Ceramica Cleopatra (射正7 射偏4) | 2-0 | Ghazl El Mahallah (射正2 射偏5) | 偵測時間56",
-                  "押策略二(A) Ceramica Cleopatra"
+                  "Termalica-BB-Nieciecza-vs-Jagi",
+                  "2026-12-04 01:50:01",
+                  "Termalica BB Nieciecza (射正3 射偏3) | 0-2 | Jagiellonia Bialystok (射正5 射偏0) | 偵測時間60",
+                  "押策略二(B) Jagiellonia Bialystok"
                 ],
                 "highlight": ""
               },
@@ -190,7 +472,7 @@
                 "team_url": "",
                 "cols": [
                   "",
-                  "",
+                  "Termalica BB Nieciecza (射正2 射偏3) | 0-2 | Jagiellonia Bialystok (射正3 射偏0) | 偵測時間45",
                   ""
                 ],
                 "highlight": ""
@@ -208,27 +490,71 @@
             ],
             "matches": [
               {
-                "team": "El-Gounah-vs-Enppi",
-                "team_url": "https://betsapi.com/r/13185531/El-Gounah-vs-Enppi",
+                "team": "Talaea-El-Geish-vs-Al-Ittihad-",
+                "team_url": "https://betsapi.com/r/12404865/Talaea-El-Geish-vs-Al-Ittihad-Al-Sakandary",
                 "cols": [
-                  "El-Gounah-vs-Enppi",
-                  "2026-12-03 00:10:01",
-                  "El Gounah (射正2 射偏3) | 0-1 | Enppi (射正1 射偏4) | 偵測時間45",
-                  "押策略二(A) El Gounah"
+                  "Talaea-El-Geish-vs-Al-Ittihad-",
+                  "2026-12-04 02:55:01",
+                  "Talaea El Geish (射正0 射偏2) | 0-1 | Al Ittihad Al Sakandary (射正1 射偏1) | 偵測時間45",
+                  "押策略二(B) Al Ittihad Al Sakandary"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "FC-Bacau-vs-FC-Voluntari",
+                "team_url": "https://betsapi.com/r/12471128/FC-Bacau-vs-FC-Voluntari",
+                "cols": [
+                  "FC-Bacau-vs-FC-Voluntari",
+                  "2026-12-04 02:55:01",
+                  "FC Bacau (射正0 射偏2) | 0-1 | FC Voluntari (射正1 射偏1) | 偵測時間45",
+                  "押策略二(B) FC Voluntari"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Partizani-Tirana-vs-FK-Egnatia",
+                "team_url": "https://betsapi.com/r/12220178/Partizani-Tirana-vs-FK-Egnatia",
+                "cols": [
+                  "Partizani-Tirana-vs-FK-Egnatia",
+                  "2026-12-04 02:35:02",
+                  "Partizani Tirana (射正1 射偏6) | 0-1 | FK Egnatia (射正5 射偏3) | 偵測時間45",
+                  "押策略二(B) FK Egnatia"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Termalica-BB-Nieciecza-vs-Jagi",
+                "team_url": "https://betsapi.com/r/13383127/Termalica-BB-Nieciecza-vs-Jagiellonia-Bialystok",
+                "cols": [
+                  "Termalica-BB-Nieciecza-vs-Jagi",
+                  "2026-12-04 01:35:01",
+                  "Termalica BB Nieciecza (射正2 射偏3) | 0-2 | Jagiellonia Bialystok (射正3 射偏0) | 偵測時間45",
+                  "押策略二(B) Jagiellonia Bialystok"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Al-Jazeera-vs-Al-Hussein-SC",
+                "team_url": "https://betsapi.com/r/13432578/Al-Jazeera-vs-Al-Hussein-SC",
+                "cols": [
+                  "Al-Jazeera-vs-Al-Hussein-SC",
+                  "2026-12-04 01:05:01",
+                  "Al-Jazeera (射正2 射偏5) | 1-0 | Al Hussein SC (射正4 射偏4) | 偵測時間45",
+                  "押策略二(B) Al Hussein SC"
                 ],
                 "highlight": ""
               }
             ],
-            "total": 1
+            "total": 5
           }
         ],
-        "scraped_at": "17:12:40"
+        "scraped_at": "18:59:40"
       },
       "策略四": {
         "url": "https://sports.icux.xyz/football/index7.php?t=0",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "17:12:41"
+        "scraped_at": "18:59:41"
       },
       "策略五": {
         "url": "https://sports.icux.xyz/football/index7.php?t=2",
@@ -244,13 +570,13 @@
             ],
             "matches": [
               {
-                "team": "Teleoptik-vs-Partizan-Belgrade",
-                "team_url": "https://betsapi.com/r/13505286/Teleoptik-vs-Partizan-Belgrade",
+                "team": "Goztepe-vs-Erciyes-38-FK",
+                "team_url": "https://betsapi.com/r/13407865/Goztepe-vs-Erciyes-38-FK",
                 "cols": [
-                  "Teleoptik-vs-Partizan-Belgrade",
-                  "2026-12-03 00:20:01",
-                  "Teleoptik (射正4 射偏1) | 2-2 | Partizan Belgrade (射正9 射偏6) | 偵測時間60",
-                  "押策略五(B) Partizan Belgrade"
+                  "Goztepe-vs-Erciyes-38-FK",
+                  "2026-12-04 02:50:01",
+                  "Goztepe (射正6 射偏14) | 2-0 | Erciyes 38 FK (射正0 射偏0) | 偵測時間60",
+                  "押策略五(A) Goztepe"
                 ],
                 "highlight": ""
               },
@@ -259,19 +585,40 @@
                 "team_url": "",
                 "cols": [
                   "",
-                  "Teleoptik (射正3 射偏1) | 2-1 | Partizan Belgrade (射正5 射偏5) | 偵測時間45",
+                  "Goztepe (射正6 射偏10) | 2-0 | Erciyes 38 FK (射正0 射偏0) | 偵測時間45",
                   ""
                 ],
                 "highlight": ""
               },
               {
-                "team": "Kocaelispor-vs-Serikspor",
-                "team_url": "https://betsapi.com/r/13409319/Kocaelispor-vs-Serikspor",
+                "team": "Al-Hilal-Riyadh-vs-Al-Draih",
+                "team_url": "https://betsapi.com/r/13433627/Al-Hilal-Riyadh-vs-Al-Draih",
                 "cols": [
-                  "Kocaelispor-vs-Serikspor",
-                  "2026-12-03 00:15:02",
-                  "Kocaelispor (射正8 射偏9) | 4-0 | Serikspor (射正0 射偏1) | 偵測時間59",
-                  "押策略五(A) Kocaelispor"
+                  "Al-Hilal-Riyadh-vs-Al-Draih",
+                  "2026-12-04 02:50:01",
+                  "Al Hilal Riyadh (射正5 射偏8) | 2-0 | Al Draih (射正0 射偏3) | 偵測時間60",
+                  "押策略五(A) Al Hilal Riyadh"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Al Hilal Riyadh (射正2 射偏6) | 1-0 | Al Draih (射正0 射偏3) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "AF-Elbasani-vs-KF-Tirana",
+                "team_url": "https://betsapi.com/r/12220181/AF-Elbasani-vs-KF-Tirana",
+                "cols": [
+                  "AF-Elbasani-vs-KF-Tirana",
+                  "2026-12-04 02:50:01",
+                  "AF Elbasani (射正0 射偏4) | 0-0 | KF Tirana (射正3 射偏5) | 偵測時間58",
+                  "押策略五(B) KF Tirana"
                 ],
                 "highlight": ""
               },
@@ -281,12 +628,264 @@
                 "cols": [
                   "",
                   "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Hapoel-Migdal-Haemeq-vs-Hapoel",
+                "team_url": "https://betsapi.com/r/13087871/Hapoel-Migdal-Haemeq-vs-Hapoel-Ironi-Karmiel",
+                "cols": [
+                  "Hapoel-Migdal-Haemeq-vs-Hapoel",
+                  "2026-12-04 02:20:01",
+                  "Hapoel Migdal Haemeq (射正1 射偏1) | 0-1 | Hapoel Ironi Karmiel (射正3 射偏5) | 偵測時間60",
+                  "押策略五(B) Hapoel Ironi Karmiel"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Maccabi-Neve-Shaanan-Eldad-vs-",
+                "team_url": "https://betsapi.com/r/13087867/Maccabi-Neve-Shaanan-Eldad-vs-Ironi-Nesher",
+                "cols": [
+                  "Maccabi-Neve-Shaanan-Eldad-vs-",
+                  "2026-12-04 02:20:01",
+                  "Maccabi Neve Shaanan Eldad (射正0 射偏3) | 0-0 | Ironi Nesher (射正2 射偏7) | 偵測時間57",
+                  "押策略五(B) Ironi Nesher"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Omonia-Nicosia-vs-Pafos-FC",
+                "team_url": "https://betsapi.com/r/12301832/Omonia-Nicosia-vs-Pafos-FC",
+                "cols": [
+                  "Omonia-Nicosia-vs-Pafos-FC",
+                  "2026-12-04 02:20:01",
+                  "Omonia Nicosia (射正5 射偏13) | 0-0 | Pafos FC (射正1 射偏2) | 偵測時間59",
+                  "押策略五(A) Omonia Nicosia"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Omonia Nicosia (射正2 射偏10) | 0-0 | Pafos FC (射正0 射偏2) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "HNK-Rijeka-vs-Dinamo-Zagreb",
+                "team_url": "https://betsapi.com/r/13194710/HNK-Rijeka-vs-Dinamo-Zagreb",
+                "cols": [
+                  "HNK-Rijeka-vs-Dinamo-Zagreb",
+                  "2026-12-04 02:15:01",
+                  "HNK Rijeka (射正2 射偏0) | 1-1 | Dinamo Zagreb (射正4 射偏8) | 偵測時間57",
+                  "押策略五(B) Dinamo Zagreb"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "NK-Celje-vs-NK-Radomlje",
+                "team_url": "https://betsapi.com/r/13345924/NK-Celje-vs-NK-Radomlje",
+                "cols": [
+                  "NK-Celje-vs-NK-Radomlje",
+                  "2026-12-04 01:45:01",
+                  "NK Celje (射正6 射偏7) | 2-0 | NK Radomlje (射正2 射偏3) | 偵測時間56",
+                  "押策略五(A) NK Celje"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "NK Celje (射正6 射偏6) | 2-0 | NK Radomlje (射正1 射偏2) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Aris-Limassol-vs-Omonia-29is-M",
+                "team_url": "https://betsapi.com/r/12301833/Aris-Limassol-vs-Omonia-29is-Maiou",
+                "cols": [
+                  "Aris-Limassol-vs-Omonia-29is-M",
+                  "2026-12-04 01:25:01",
+                  "Aris Limassol (射正6 射偏8) | 1-0 | Omonia 29is Maiou (射正0 射偏5) | 偵測時間60",
+                  "押策略五(A) Aris Limassol"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Aris Limassol (射正6 射偏6) | 1-0 | Omonia 29is Maiou (射正0 射偏4) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Freeport-vs-District-17-FC",
+                "team_url": "https://betsapi.com/r/13542989/Freeport-vs-District-17-FC",
+                "cols": [
+                  "Freeport-vs-District-17-FC",
+                  "2026-12-04 01:20:01",
+                  "Freeport (射正2 射偏2) | 2-1 | District 17 FC (射正4 射偏10) | 偵測時間57",
+                  "押策略五(B) District 17 FC"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Freeport (射正1 射偏2) | 1-1 | District 17 FC (射正3 射偏9) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Al-Ahli-Manama-vs-Al-Najma-Man",
+                "team_url": "https://betsapi.com/r/13477156/Al-Ahli-Manama-vs-Al-Najma-Manama",
+                "cols": [
+                  "Al-Ahli-Manama-vs-Al-Najma-Man",
+                  "2026-12-04 01:20:01",
+                  "Al-Ahli Manama (射正2 射偏3) | 1-1 | Al-Najma Manama (射正1 射偏1) | 偵測時間57",
+                  "押策略五(A) Al-Ahli Manama"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Al-Ahli Manama (射正2 射偏3) | 1-0 | Al-Najma Manama (射正0 射偏1) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Hapoel-Nir-Ramat-Hasharon-vs-M",
+                "team_url": "https://betsapi.com/r/13502579/Hapoel-Nir-Ramat-Hasharon-vs-MS-Jerusalem",
+                "cols": [
+                  "Hapoel-Nir-Ramat-Hasharon-vs-M",
+                  "2026-12-04 01:15:02",
+                  "Hapoel Nir Ramat Hasharon (射正4 射偏5) | 0-0 | MS Jerusalem (射正2 射偏3) | 偵測時間56",
+                  "押策略五(A) Hapoel Nir Ramat Hasharon"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Hapoel Nir Ramat Hasharon (射正3 射偏4) | 0-0 | MS Jerusalem (射正2 射偏2) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Al-Ahli-Doha-vs-Al-Sadd",
+                "team_url": "https://betsapi.com/r/13456503/Al-Ahli-Doha-vs-Al-Sadd",
+                "cols": [
+                  "Al-Ahli-Doha-vs-Al-Sadd",
+                  "2026-12-04 00:50:02",
+                  "Al-Ahli Doha (射正2 射偏3) | 2-1 | Al Sadd (射正5 射偏6) | 偵測時間58",
+                  "押策略五(B) Al Sadd"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Al-Ahli Doha (射正1 射偏3) | 1-0 | Al Sadd (射正4 射偏4) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Mutilvera-vs-CD-Pamplona",
+                "team_url": "https://betsapi.com/r/13541202/Mutilvera-vs-CD-Pamplona",
+                "cols": [
+                  "Mutilvera-vs-CD-Pamplona",
+                  "2026-12-04 00:45:01",
+                  "Mutilvera (射正9 射偏2) | 3-0 | CD Pamplona (射正1 射偏1) | 偵測時間56",
+                  "押策略五(A) Mutilvera"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Fanja-vs-Al-Seeb",
+                "team_url": "https://betsapi.com/r/13487874/Fanja-vs-Al-Seeb",
+                "cols": [
+                  "Fanja-vs-Al-Seeb",
+                  "2026-12-04 00:40:01",
+                  "Fanja (射正0 射偏3) | 0-0 | Al Seeb (射正1 射偏6) | 偵測時間60",
+                  "押策略五(B) Al Seeb"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Fanja (射正0 射偏3) | 0-0 | Al Seeb (射正1 射偏4) | 偵測時間45",
                   ""
                 ],
                 "highlight": ""
               }
             ],
-            "total": 2
+            "total": 15
           },
           {
             "title": "參考",
@@ -298,54 +897,214 @@
             ],
             "matches": [
               {
-                "team": "APK-Karmotissa-vs-Apoel-Nicosi",
-                "team_url": "https://betsapi.com/r/12301830/APK-Karmotissa-vs-Apoel-Nicosia",
+                "team": "Amadense-EC-vs-AD-Marata",
+                "team_url": "https://betsapi.com/r/13543287/Amadense-EC-vs-AD-Marata",
                 "cols": [
-                  "APK-Karmotissa-vs-Apoel-Nicosi",
-                  "2026-12-03 01:05:01",
-                  "APK Karmotissa (射正0 射偏0) | 0-1 | Apoel Nicosia (射正1 射偏4) | 偵測時間45",
-                  "押策略五(B) Apoel Nicosia"
+                  "Amadense-EC-vs-AD-Marata",
+                  "2026-12-04 02:55:01",
+                  "Amadense EC (射正2 射偏2) | 0-2 | AD Marata (射正4 射偏3) | 偵測時間45",
+                  "押策略五(B) AD Marata"
                 ],
                 "highlight": ""
               },
               {
-                "team": "Teleoptik-vs-Partizan-Belgrade",
-                "team_url": "https://betsapi.com/r/13505286/Teleoptik-vs-Partizan-Belgrade",
+                "team": "Real-Avila-vs-Getafe",
+                "team_url": "https://betsapi.com/r/13499396/Real-Avila-vs-Getafe",
                 "cols": [
-                  "Teleoptik-vs-Partizan-Belgrade",
-                  "2026-12-03 00:05:01",
-                  "Teleoptik (射正3 射偏1) | 2-1 | Partizan Belgrade (射正5 射偏5) | 偵測時間45",
-                  "押策略五(B) Partizan Belgrade"
+                  "Real-Avila-vs-Getafe",
+                  "2026-12-04 02:55:01",
+                  "Real Avila (射正1 射偏3) | 0-0 | Getafe (射正3 射偏5) | 偵測時間45",
+                  "押策略五(B) Getafe"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "CD-Atletico-Paso-vs-Sevilla",
+                "team_url": "https://betsapi.com/r/13499575/CD-Atletico-Paso-vs-Sevilla",
+                "cols": [
+                  "CD-Atletico-Paso-vs-Sevilla",
+                  "2026-12-04 02:55:01",
+                  "CD Atletico Paso (射正2 射偏1) | 1-3 | Sevilla (射正3 射偏3) | 偵測時間45",
+                  "押策略五(B) Sevilla"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "FC-Stadlau-vs-Slovan-HAC",
+                "team_url": "https://betsapi.com/r/13546985/FC-Stadlau-vs-Slovan-HAC",
+                "cols": [
+                  "FC-Stadlau-vs-Slovan-HAC",
+                  "2026-12-04 02:55:01",
+                  "FC Stadlau (射正2 射偏4) | 0-0 | Slovan HAC (射正1 射偏2) | 偵測時間45",
+                  "押策略五(A) FC Stadlau"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Goztepe-vs-Erciyes-38-FK",
+                "team_url": "https://betsapi.com/r/13407865/Goztepe-vs-Erciyes-38-FK",
+                "cols": [
+                  "Goztepe-vs-Erciyes-38-FK",
+                  "2026-12-04 02:35:02",
+                  "Goztepe (射正6 射偏10) | 2-0 | Erciyes 38 FK (射正0 射偏0) | 偵測時間45",
+                  "押策略五(A) Goztepe"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Al-Hilal-Riyadh-vs-Al-Draih",
+                "team_url": "https://betsapi.com/r/13433627/Al-Hilal-Riyadh-vs-Al-Draih",
+                "cols": [
+                  "Al-Hilal-Riyadh-vs-Al-Draih",
+                  "2026-12-04 02:35:02",
+                  "Al Hilal Riyadh (射正2 射偏6) | 1-0 | Al Draih (射正0 射偏3) | 偵測時間45",
+                  "押策略五(A) Al Hilal Riyadh"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Omonia-Nicosia-vs-Pafos-FC",
+                "team_url": "https://betsapi.com/r/12301832/Omonia-Nicosia-vs-Pafos-FC",
+                "cols": [
+                  "Omonia-Nicosia-vs-Pafos-FC",
+                  "2026-12-04 02:05:01",
+                  "Omonia Nicosia (射正2 射偏10) | 0-0 | Pafos FC (射正0 射偏2) | 偵測時間45",
+                  "押策略五(A) Omonia Nicosia"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Levski-Sofia-vs-Ludogorets-Raz",
+                "team_url": "https://betsapi.com/r/13264859/Levski-Sofia-vs-Ludogorets-Razgrad",
+                "cols": [
+                  "Levski-Sofia-vs-Ludogorets-Raz",
+                  "2026-12-04 01:35:01",
+                  "Levski Sofia (射正4 射偏2) | 0-0 | Ludogorets Razgrad (射正1 射偏0) | 偵測時間45",
+                  "押策略五(A) Levski Sofia"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "NK-Celje-vs-NK-Radomlje",
+                "team_url": "https://betsapi.com/r/13345924/NK-Celje-vs-NK-Radomlje",
+                "cols": [
+                  "NK-Celje-vs-NK-Radomlje",
+                  "2026-12-04 01:30:01",
+                  "NK Celje (射正6 射偏6) | 2-0 | NK Radomlje (射正1 射偏2) | 偵測時間45",
+                  "押策略五(A) NK Celje"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Aris-Limassol-vs-Omonia-29is-M",
+                "team_url": "https://betsapi.com/r/12301833/Aris-Limassol-vs-Omonia-29is-Maiou",
+                "cols": [
+                  "Aris-Limassol-vs-Omonia-29is-M",
+                  "2026-12-04 01:10:01",
+                  "Aris Limassol (射正6 射偏6) | 1-0 | Omonia 29is Maiou (射正0 射偏4) | 偵測時間45",
+                  "押策略五(A) Aris Limassol"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Freeport-vs-District-17-FC",
+                "team_url": "https://betsapi.com/r/13542989/Freeport-vs-District-17-FC",
+                "cols": [
+                  "Freeport-vs-District-17-FC",
+                  "2026-12-04 01:05:01",
+                  "Freeport (射正1 射偏2) | 1-1 | District 17 FC (射正3 射偏9) | 偵測時間45",
+                  "押策略五(B) District 17 FC"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Al-Ahli-Manama-vs-Al-Najma-Man",
+                "team_url": "https://betsapi.com/r/13477156/Al-Ahli-Manama-vs-Al-Najma-Manama",
+                "cols": [
+                  "Al-Ahli-Manama-vs-Al-Najma-Man",
+                  "2026-12-04 01:05:01",
+                  "Al-Ahli Manama (射正2 射偏3) | 1-0 | Al-Najma Manama (射正0 射偏1) | 偵測時間45",
+                  "押策略五(A) Al-Ahli Manama"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Hapoel-Nir-Ramat-Hasharon-vs-M",
+                "team_url": "https://betsapi.com/r/13502579/Hapoel-Nir-Ramat-Hasharon-vs-MS-Jerusalem",
+                "cols": [
+                  "Hapoel-Nir-Ramat-Hasharon-vs-M",
+                  "2026-12-04 01:00:02",
+                  "Hapoel Nir Ramat Hasharon (射正3 射偏4) | 0-0 | MS Jerusalem (射正2 射偏2) | 偵測時間45",
+                  "押策略五(A) Hapoel Nir Ramat Hasharon"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Al-Ahli-Doha-vs-Al-Sadd",
+                "team_url": "https://betsapi.com/r/13456503/Al-Ahli-Doha-vs-Al-Sadd",
+                "cols": [
+                  "Al-Ahli-Doha-vs-Al-Sadd",
+                  "2026-12-04 00:35:01",
+                  "Al-Ahli Doha (射正1 射偏3) | 1-0 | Al Sadd (射正4 射偏4) | 偵測時間45",
+                  "押策略五(B) Al Sadd"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Fanja-vs-Al-Seeb",
+                "team_url": "https://betsapi.com/r/13487874/Fanja-vs-Al-Seeb",
+                "cols": [
+                  "Fanja-vs-Al-Seeb",
+                  "2026-12-04 00:25:01",
+                  "Fanja (射正0 射偏3) | 0-0 | Al Seeb (射正1 射偏4) | 偵測時間45",
+                  "押策略五(B) Al Seeb"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Huarte-vs-Izarra",
+                "team_url": "https://betsapi.com/r/13191681/Huarte-vs-Izarra",
+                "cols": [
+                  "Huarte-vs-Izarra",
+                  "2026-12-04 00:05:02",
+                  "Huarte (射正4 射偏0) | 0-2 | Izarra (射正7 射偏6) | 偵測時間45",
+                  "押策略五(B) Izarra"
                 ],
                 "highlight": ""
               }
             ],
-            "total": 2
+            "total": 16
           }
         ],
-        "scraped_at": "17:12:43"
+        "scraped_at": "18:59:43"
       },
       "隊伍三": {
         "url": "https://sports.icux.xyz/football/index7.php?t=4",
+        "update_info": "更新59",
+        "sections": [],
+        "scraped_at": "18:59:45"
+      },
+      "數據一": {
+        "url": "https://sports.icux.xyz/football/index9.php?t=0",
         "update_info": "更新59",
         "sections": [
           {
             "title": "陳庚溥",
             "headers": [
-              "即時假賽 60 (Min)",
+              "即時賽事 60 (Min)",
               "時間",
               "數據",
               "參考"
             ],
             "matches": [
               {
-                "team": "Ganjabasar-FK-vs-Shamakhi-FK",
-                "team_url": "https://betsapi.com/r/13405750/Ganjabasar-FK-vs-Shamakhi-FK",
+                "team": "Mutilvera-vs-CD-Pamplona",
+                "team_url": "https://betsapi.com/r/13541202/Mutilvera-vs-CD-Pamplona",
                 "cols": [
-                  "Ganjabasar-FK-vs-Shamakhi-FK",
-                  "2026-12-03 00:20:01",
-                  "Ganjabasar FK (射正0 射偏4) | 0-3 | Shamakhi FK (射正7 射偏3) | 偵測時間60",
-                  "押隊伍三(B) Shamakhi FK"
+                  "Mutilvera-vs-CD-Pamplona",
+                  "2026-12-04 00:45:01",
+                  "Mutilvera (射正9 射偏2) | 3-0 | CD Pamplona (射正1 射偏1) | 偵測時間56",
+                  "押數據一(A) Mutilvera"
                 ],
                 "highlight": ""
               },
@@ -361,15 +1120,43 @@
               }
             ],
             "total": 1
+          },
+          {
+            "title": "參考",
+            "headers": [
+              "即時賽事 45 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "CS-Sporting-Liesti-vs-Chindia-",
+                "team_url": "https://betsapi.com/r/12472794/CS-Sporting-Liesti-vs-Chindia-Targoviste",
+                "cols": [
+                  "CS-Sporting-Liesti-vs-Chindia-",
+                  "2026-12-04 02:55:01",
+                  "CS Sporting Liesti (射正0 射偏2) | 0-2 | Chindia Targoviste (射正3 射偏2) | 偵測時間45",
+                  "押數據一(B) Chindia Targoviste"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Levski-Sofia-vs-Ludogorets-Raz",
+                "team_url": "https://betsapi.com/r/13264859/Levski-Sofia-vs-Ludogorets-Razgrad",
+                "cols": [
+                  "Levski-Sofia-vs-Ludogorets-Raz",
+                  "2026-12-04 01:35:01",
+                  "Levski Sofia (射正4 射偏2) | 0-0 | Ludogorets Razgrad (射正1 射偏0) | 偵測時間45",
+                  "押數據一(A) Levski Sofia"
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 2
           }
         ],
-        "scraped_at": "17:12:45"
-      },
-      "數據一": {
-        "url": "https://sports.icux.xyz/football/index9.php?t=0",
-        "update_info": "更新59",
-        "sections": [],
-        "scraped_at": "17:12:46"
+        "scraped_at": "18:59:47"
       },
       "數據二": {
         "url": "https://sports.icux.xyz/football/index9.php?t=2",
@@ -385,13 +1172,13 @@
             ],
             "matches": [
               {
-                "team": "Teleoptik-vs-Partizan-Belgrade",
-                "team_url": "https://betsapi.com/r/13505286/Teleoptik-vs-Partizan-Belgrade",
+                "team": "Partizani-Tirana-vs-FK-Egnatia",
+                "team_url": "https://betsapi.com/r/12220178/Partizani-Tirana-vs-FK-Egnatia",
                 "cols": [
-                  "Teleoptik-vs-Partizan-Belgrade",
-                  "2026-12-03 00:20:01",
-                  "Teleoptik (射正4 射偏1) | 2-2 | Partizan Belgrade (射正9 射偏6) | 偵測時間60",
-                  "押數據二(B) Partizan Belgrade"
+                  "Partizani-Tirana-vs-FK-Egnatia",
+                  "2026-12-04 02:50:01",
+                  "Partizani Tirana (射正1 射偏8) | 0-1 | FK Egnatia (射正5 射偏5) | 偵測時間57",
+                  "押數據二(B) FK Egnatia"
                 ],
                 "highlight": ""
               },
@@ -400,19 +1187,19 @@
                 "team_url": "",
                 "cols": [
                   "",
-                  "Teleoptik (射正3 射偏1) | 2-1 | Partizan Belgrade (射正5 射偏5) | 偵測時間45",
+                  "Partizani Tirana (射正1 射偏6) | 0-1 | FK Egnatia (射正5 射偏3) | 偵測時間45",
                   ""
                 ],
                 "highlight": ""
               },
               {
-                "team": "FK-Sumqayit-vs-FK-Qarabag",
-                "team_url": "https://betsapi.com/r/13405810/FK-Sumqayit-vs-FK-Qarabag",
+                "team": "AF-Elbasani-vs-KF-Tirana",
+                "team_url": "https://betsapi.com/r/12220181/AF-Elbasani-vs-KF-Tirana",
                 "cols": [
-                  "FK-Sumqayit-vs-FK-Qarabag",
-                  "2026-12-03 00:20:01",
-                  "FK Sumqayit (射正1 射偏5) | 0-3 | FK Qarabag (射正5 射偏5) | 偵測時間56",
-                  "押數據二(B) FK Qarabag"
+                  "AF-Elbasani-vs-KF-Tirana",
+                  "2026-12-04 02:50:01",
+                  "AF Elbasani (射正0 射偏4) | 0-0 | KF Tirana (射正3 射偏5) | 偵測時間58",
+                  "押數據二(B) KF Tirana"
                 ],
                 "highlight": ""
               },
@@ -421,19 +1208,19 @@
                 "team_url": "",
                 "cols": [
                   "",
-                  "FK Sumqayit (射正1 射偏5) | 0-3 | FK Qarabag (射正4 射偏5) | 偵測時間45",
+                  "",
                   ""
                 ],
                 "highlight": ""
               },
               {
-                "team": "Ceramica-Cleopatra-vs-Ghazl-El",
-                "team_url": "https://betsapi.com/r/12404835/Ceramica-Cleopatra-vs-Ghazl-El-Mahallah",
+                "team": "Al-Hilal-Riyadh-vs-Al-Draih",
+                "team_url": "https://betsapi.com/r/13433627/Al-Hilal-Riyadh-vs-Al-Draih",
                 "cols": [
-                  "Ceramica-Cleopatra-vs-Ghazl-El",
-                  "2026-12-03 00:20:01",
-                  "Ceramica Cleopatra (射正7 射偏4) | 2-0 | Ghazl El Mahallah (射正2 射偏5) | 偵測時間56",
-                  "押數據二(A) Ceramica Cleopatra"
+                  "Al-Hilal-Riyadh-vs-Al-Draih",
+                  "2026-12-04 02:50:01",
+                  "Al Hilal Riyadh (射正5 射偏8) | 2-0 | Al Draih (射正0 射偏3) | 偵測時間60",
+                  "押數據二(A) Al Hilal Riyadh"
                 ],
                 "highlight": ""
               },
@@ -442,19 +1229,19 @@
                 "team_url": "",
                 "cols": [
                   "",
-                  "Ceramica Cleopatra (射正6 射偏4) | 2-0 | Ghazl El Mahallah (射正1 射偏4) | 偵測時間45",
+                  "",
                   ""
                 ],
                 "highlight": ""
               },
               {
-                "team": "Ganjabasar-FK-vs-Shamakhi-FK",
-                "team_url": "https://betsapi.com/r/13405750/Ganjabasar-FK-vs-Shamakhi-FK",
+                "team": "ASC-Gendrim-vs-AS-Pompier",
+                "team_url": "https://betsapi.com/r/13530921/ASC-Gendrim-vs-AS-Pompier",
                 "cols": [
-                  "Ganjabasar-FK-vs-Shamakhi-FK",
-                  "2026-12-03 00:20:01",
-                  "Ganjabasar FK (射正0 射偏4) | 0-3 | Shamakhi FK (射正7 射偏3) | 偵測時間60",
-                  "押數據二(B) Shamakhi FK"
+                  "ASC-Gendrim-vs-AS-Pompier",
+                  "2026-12-04 02:50:01",
+                  "ASC Gendrim (射正1 射偏4) | 0-0 | AS Pompier (射正3 射偏2) | 偵測時間59",
+                  "押數據二(B) AS Pompier"
                 ],
                 "highlight": ""
               },
@@ -463,19 +1250,19 @@
                 "team_url": "",
                 "cols": [
                   "",
-                  "Ganjabasar FK (射正0 射偏3) | 0-1 | Shamakhi FK (射正3 射偏3) | 偵測時間45",
+                  "ASC Gendrim (射正0 射偏2) | 0-0 | AS Pompier (射正3 射偏1) | 偵測時間45",
                   ""
                 ],
                 "highlight": ""
               },
               {
-                "team": "Kocaelispor-vs-Serikspor",
-                "team_url": "https://betsapi.com/r/13409319/Kocaelispor-vs-Serikspor",
+                "team": "Goztepe-vs-Erciyes-38-FK",
+                "team_url": "https://betsapi.com/r/13407865/Goztepe-vs-Erciyes-38-FK",
                 "cols": [
-                  "Kocaelispor-vs-Serikspor",
-                  "2026-12-03 00:15:02",
-                  "Kocaelispor (射正8 射偏9) | 4-0 | Serikspor (射正0 射偏1) | 偵測時間59",
-                  "押數據二(A) Kocaelispor"
+                  "Goztepe-vs-Erciyes-38-FK",
+                  "2026-12-04 02:50:01",
+                  "Goztepe (射正6 射偏14) | 2-0 | Erciyes 38 FK (射正0 射偏0) | 偵測時間60",
+                  "押數據二(A) Goztepe"
                 ],
                 "highlight": ""
               },
@@ -484,13 +1271,307 @@
                 "team_url": "",
                 "cols": [
                   "",
-                  "Kocaelispor (射正7 射偏9) | 2-0 | Serikspor (射正0 射偏1) | 偵測時間45",
+                  "Goztepe (射正6 射偏10) | 2-0 | Erciyes 38 FK (射正0 射偏0) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Omonia-Nicosia-vs-Pafos-FC",
+                "team_url": "https://betsapi.com/r/12301832/Omonia-Nicosia-vs-Pafos-FC",
+                "cols": [
+                  "Omonia-Nicosia-vs-Pafos-FC",
+                  "2026-12-04 02:20:01",
+                  "Omonia Nicosia (射正5 射偏13) | 0-0 | Pafos FC (射正1 射偏2) | 偵測時間59",
+                  "押數據二(A) Omonia Nicosia"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Krasava-ENY-Ypsonas-vs-Nea-Sal",
+                "team_url": "https://betsapi.com/r/12301831/Krasava-ENY-Ypsonas-vs-Nea-Salamis-Famagusta",
+                "cols": [
+                  "Krasava-ENY-Ypsonas-vs-Nea-Sal",
+                  "2026-12-04 02:20:01",
+                  "Krasava ENY Ypsonas (射正2 射偏1) | 0-3 | Nea Salamis Famagusta (射正4 射偏1) | 偵測時間59",
+                  "押數據二(B) Nea Salamis Famagusta"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Krasava ENY Ypsonas (射正2 射偏0) | 0-2 | Nea Salamis Famagusta (射正3 射偏1) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Hapoel-Migdal-Haemeq-vs-Hapoel",
+                "team_url": "https://betsapi.com/r/13087871/Hapoel-Migdal-Haemeq-vs-Hapoel-Ironi-Karmiel",
+                "cols": [
+                  "Hapoel-Migdal-Haemeq-vs-Hapoel",
+                  "2026-12-04 02:20:01",
+                  "Hapoel Migdal Haemeq (射正1 射偏1) | 0-1 | Hapoel Ironi Karmiel (射正3 射偏5) | 偵測時間60",
+                  "押數據二(B) Hapoel Ironi Karmiel"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "HNK-Rijeka-vs-Dinamo-Zagreb",
+                "team_url": "https://betsapi.com/r/13194710/HNK-Rijeka-vs-Dinamo-Zagreb",
+                "cols": [
+                  "HNK-Rijeka-vs-Dinamo-Zagreb",
+                  "2026-12-04 02:15:01",
+                  "HNK Rijeka (射正2 射偏0) | 1-1 | Dinamo Zagreb (射正4 射偏8) | 偵測時間57",
+                  "押數據二(B) Dinamo Zagreb"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Termalica-BB-Nieciecza-vs-Jagi",
+                "team_url": "https://betsapi.com/r/13383127/Termalica-BB-Nieciecza-vs-Jagiellonia-Bialystok",
+                "cols": [
+                  "Termalica-BB-Nieciecza-vs-Jagi",
+                  "2026-12-04 01:50:01",
+                  "Termalica BB Nieciecza (射正3 射偏3) | 0-2 | Jagiellonia Bialystok (射正5 射偏0) | 偵測時間60",
+                  "押數據二(B) Jagiellonia Bialystok"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Termalica BB Nieciecza (射正2 射偏3) | 0-2 | Jagiellonia Bialystok (射正3 射偏0) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Levski-Sofia-vs-Ludogorets-Raz",
+                "team_url": "https://betsapi.com/r/13264859/Levski-Sofia-vs-Ludogorets-Razgrad",
+                "cols": [
+                  "Levski-Sofia-vs-Ludogorets-Raz",
+                  "2026-12-04 01:50:01",
+                  "Levski Sofia (射正4 射偏3) | 0-1 | Ludogorets Razgrad (射正2 射偏1) | 偵測時間60",
+                  "押數據二(A) Levski Sofia"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "NK-Celje-vs-NK-Radomlje",
+                "team_url": "https://betsapi.com/r/13345924/NK-Celje-vs-NK-Radomlje",
+                "cols": [
+                  "NK-Celje-vs-NK-Radomlje",
+                  "2026-12-04 01:45:01",
+                  "NK Celje (射正6 射偏7) | 2-0 | NK Radomlje (射正2 射偏3) | 偵測時間56",
+                  "押數據二(A) NK Celje"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "NK Celje (射正6 射偏6) | 2-0 | NK Radomlje (射正1 射偏2) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Aris-Limassol-vs-Omonia-29is-M",
+                "team_url": "https://betsapi.com/r/12301833/Aris-Limassol-vs-Omonia-29is-Maiou",
+                "cols": [
+                  "Aris-Limassol-vs-Omonia-29is-M",
+                  "2026-12-04 01:25:01",
+                  "Aris Limassol (射正6 射偏8) | 1-0 | Omonia 29is Maiou (射正0 射偏5) | 偵測時間60",
+                  "押數據二(A) Aris Limassol"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Aris Limassol (射正6 射偏6) | 1-0 | Omonia 29is Maiou (射正0 射偏4) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Al-Jazeera-vs-Al-Hussein-SC",
+                "team_url": "https://betsapi.com/r/13432578/Al-Jazeera-vs-Al-Hussein-SC",
+                "cols": [
+                  "Al-Jazeera-vs-Al-Hussein-SC",
+                  "2026-12-04 01:20:01",
+                  "Al-Jazeera (射正2 射偏7) | 1-0 | Al Hussein SC (射正6 射偏7) | 偵測時間59",
+                  "押數據二(B) Al Hussein SC"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Al-Jazeera (射正2 射偏5) | 1-0 | Al Hussein SC (射正4 射偏4) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Freeport-vs-District-17-FC",
+                "team_url": "https://betsapi.com/r/13542989/Freeport-vs-District-17-FC",
+                "cols": [
+                  "Freeport-vs-District-17-FC",
+                  "2026-12-04 01:20:01",
+                  "Freeport (射正2 射偏2) | 2-1 | District 17 FC (射正4 射偏10) | 偵測時間57",
+                  "押數據二(B) District 17 FC"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Freeport (射正1 射偏2) | 1-1 | District 17 FC (射正3 射偏9) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Entebbe-UPPC-vs-Express-FC",
+                "team_url": "https://betsapi.com/r/12476939/Entebbe-UPPC-vs-Express-FC",
+                "cols": [
+                  "Entebbe-UPPC-vs-Express-FC",
+                  "2026-12-04 01:20:01",
+                  "Entebbe UPPC (射正5 射偏6) | 0-0 | Express FC (射正2 射偏4) | 偵測時間60",
+                  "押數據二(A) Entebbe UPPC"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Entebbe UPPC (射正5 射偏6) | 0-0 | Express FC (射正2 射偏3) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Hapoel-Nir-Ramat-Hasharon-vs-M",
+                "team_url": "https://betsapi.com/r/13502579/Hapoel-Nir-Ramat-Hasharon-vs-MS-Jerusalem",
+                "cols": [
+                  "Hapoel-Nir-Ramat-Hasharon-vs-M",
+                  "2026-12-04 01:15:02",
+                  "Hapoel Nir Ramat Hasharon (射正4 射偏5) | 0-0 | MS Jerusalem (射正2 射偏3) | 偵測時間56",
+                  "押數據二(A) Hapoel Nir Ramat Hasharon"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Hapoel Nir Ramat Hasharon (射正3 射偏4) | 0-0 | MS Jerusalem (射正2 射偏2) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Al-Ahli-Doha-vs-Al-Sadd",
+                "team_url": "https://betsapi.com/r/13456503/Al-Ahli-Doha-vs-Al-Sadd",
+                "cols": [
+                  "Al-Ahli-Doha-vs-Al-Sadd",
+                  "2026-12-04 00:50:02",
+                  "Al-Ahli Doha (射正2 射偏3) | 2-1 | Al Sadd (射正5 射偏6) | 偵測時間58",
+                  "押數據二(B) Al Sadd"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Al-Ahli Doha (射正1 射偏3) | 1-0 | Al Sadd (射正4 射偏4) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Huarte-vs-Izarra",
+                "team_url": "https://betsapi.com/r/13191681/Huarte-vs-Izarra",
+                "cols": [
+                  "Huarte-vs-Izarra",
+                  "2026-12-04 00:20:01",
+                  "Huarte (射正5 射偏0) | 0-2 | Izarra (射正9 射偏7) | 偵測時間60",
+                  "押數據二(B) Izarra"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Huarte (射正4 射偏0) | 0-2 | Izarra (射正7 射偏6) | 偵測時間45",
                   ""
                 ],
                 "highlight": ""
               }
             ],
-            "total": 5
+            "total": 19
           },
           {
             "title": "參考",
@@ -502,82 +1583,258 @@
             ],
             "matches": [
               {
-                "team": "Correcaminos-III-vs-Club-Calor",
-                "team_url": "https://betsapi.com/r/13539714/Correcaminos-III-vs-Club-Calor-II",
+                "team": "Mocidade-EC-vs-Santa-Cruz-SE",
+                "team_url": "https://betsapi.com/r/13543288/Mocidade-EC-vs-Santa-Cruz-SE",
                 "cols": [
-                  "Correcaminos-III-vs-Club-Calor",
-                  "2026-12-03 01:10:01",
-                  "Correcaminos III (射正3 射偏3) | 0-0 | Club Calor II (射正2 射偏0) | 偵測時間45",
-                  "押數據二(A) Correcaminos III"
+                  "Mocidade-EC-vs-Santa-Cruz-SE",
+                  "2026-12-04 02:55:01",
+                  "Mocidade EC (射正3 射偏2) | 1-0 | Santa Cruz SE (射正2 射偏0) | 偵測時間45",
+                  "押數據二(A) Mocidade EC"
                 ],
                 "highlight": ""
               },
               {
-                "team": "Teleoptik-vs-Partizan-Belgrade",
-                "team_url": "https://betsapi.com/r/13505286/Teleoptik-vs-Partizan-Belgrade",
+                "team": "CD-Atletico-Paso-vs-Sevilla",
+                "team_url": "https://betsapi.com/r/13499575/CD-Atletico-Paso-vs-Sevilla",
                 "cols": [
-                  "Teleoptik-vs-Partizan-Belgrade",
-                  "2026-12-03 00:05:01",
-                  "Teleoptik (射正3 射偏1) | 2-1 | Partizan Belgrade (射正5 射偏5) | 偵測時間45",
-                  "押數據二(B) Partizan Belgrade"
+                  "CD-Atletico-Paso-vs-Sevilla",
+                  "2026-12-04 02:55:01",
+                  "CD Atletico Paso (射正2 射偏1) | 1-3 | Sevilla (射正3 射偏3) | 偵測時間45",
+                  "押數據二(B) Sevilla"
                 ],
                 "highlight": ""
               },
               {
-                "team": "FK-Sumqayit-vs-FK-Qarabag",
-                "team_url": "https://betsapi.com/r/13405810/FK-Sumqayit-vs-FK-Qarabag",
+                "team": "Real-Avila-vs-Getafe",
+                "team_url": "https://betsapi.com/r/13499396/Real-Avila-vs-Getafe",
                 "cols": [
-                  "FK-Sumqayit-vs-FK-Qarabag",
-                  "2026-12-03 00:05:01",
-                  "FK Sumqayit (射正1 射偏5) | 0-3 | FK Qarabag (射正4 射偏5) | 偵測時間45",
-                  "押數據二(B) FK Qarabag"
+                  "Real-Avila-vs-Getafe",
+                  "2026-12-04 02:55:01",
+                  "Real Avila (射正1 射偏3) | 0-0 | Getafe (射正3 射偏5) | 偵測時間45",
+                  "押數據二(B) Getafe"
                 ],
                 "highlight": ""
               },
               {
-                "team": "Ceramica-Cleopatra-vs-Ghazl-El",
-                "team_url": "https://betsapi.com/r/12404835/Ceramica-Cleopatra-vs-Ghazl-El-Mahallah",
+                "team": "Hapoel-Tel-Aviv-vs-Maccabi-Net",
+                "team_url": "https://betsapi.com/r/12077113/Hapoel-Tel-Aviv-vs-Maccabi-Netanya",
                 "cols": [
-                  "Ceramica-Cleopatra-vs-Ghazl-El",
-                  "2026-12-03 00:05:01",
-                  "Ceramica Cleopatra (射正6 射偏4) | 2-0 | Ghazl El Mahallah (射正1 射偏4) | 偵測時間45",
-                  "押數據二(A) Ceramica Cleopatra"
+                  "Hapoel-Tel-Aviv-vs-Maccabi-Net",
+                  "2026-12-04 02:55:01",
+                  "Hapoel Tel Aviv (射正4 射偏1) | 2-0 | Maccabi Netanya (射正2 射偏5) | 偵測時間45",
+                  "押數據二(A) Hapoel Tel Aviv"
                 ],
                 "highlight": ""
               },
               {
-                "team": "Ganjabasar-FK-vs-Shamakhi-FK",
-                "team_url": "https://betsapi.com/r/13405750/Ganjabasar-FK-vs-Shamakhi-FK",
+                "team": "Amadense-EC-vs-AD-Marata",
+                "team_url": "https://betsapi.com/r/13543287/Amadense-EC-vs-AD-Marata",
                 "cols": [
-                  "Ganjabasar-FK-vs-Shamakhi-FK",
-                  "2026-12-03 00:05:01",
-                  "Ganjabasar FK (射正0 射偏3) | 0-1 | Shamakhi FK (射正3 射偏3) | 偵測時間45",
-                  "押數據二(B) Shamakhi FK"
+                  "Amadense-EC-vs-AD-Marata",
+                  "2026-12-04 02:55:01",
+                  "Amadense EC (射正2 射偏2) | 0-2 | AD Marata (射正4 射偏3) | 偵測時間45",
+                  "押數據二(B) AD Marata"
                 ],
                 "highlight": ""
               },
               {
-                "team": "Kocaelispor-vs-Serikspor",
-                "team_url": "https://betsapi.com/r/13409319/Kocaelispor-vs-Serikspor",
+                "team": "Hapoel-Beer-Sheva-vs-Hapoel-Bn",
+                "team_url": "https://betsapi.com/r/12077114/Hapoel-Beer-Sheva-vs-Hapoel-Bnei-Sakhnin",
                 "cols": [
-                  "Kocaelispor-vs-Serikspor",
-                  "2026-12-03 00:00:03",
-                  "Kocaelispor (射正7 射偏9) | 2-0 | Serikspor (射正0 射偏1) | 偵測時間45",
-                  "押數據二(A) Kocaelispor"
+                  "Hapoel-Beer-Sheva-vs-Hapoel-Bn",
+                  "2026-12-04 02:45:01",
+                  "Hapoel Beer Sheva (射正0 射偏3) | 0-0 | Hapoel Bnei Sakhnin (射正3 射偏4) | 偵測時間45",
+                  "押數據二(B) Hapoel Bnei Sakhnin"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Goztepe-vs-Erciyes-38-FK",
+                "team_url": "https://betsapi.com/r/13407865/Goztepe-vs-Erciyes-38-FK",
+                "cols": [
+                  "Goztepe-vs-Erciyes-38-FK",
+                  "2026-12-04 02:35:02",
+                  "Goztepe (射正6 射偏10) | 2-0 | Erciyes 38 FK (射正0 射偏0) | 偵測時間45",
+                  "押數據二(A) Goztepe"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Partizani-Tirana-vs-FK-Egnatia",
+                "team_url": "https://betsapi.com/r/12220178/Partizani-Tirana-vs-FK-Egnatia",
+                "cols": [
+                  "Partizani-Tirana-vs-FK-Egnatia",
+                  "2026-12-04 02:35:02",
+                  "Partizani Tirana (射正1 射偏6) | 0-1 | FK Egnatia (射正5 射偏3) | 偵測時間45",
+                  "押數據二(B) FK Egnatia"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "ASC-Gendrim-vs-AS-Pompier",
+                "team_url": "https://betsapi.com/r/13530921/ASC-Gendrim-vs-AS-Pompier",
+                "cols": [
+                  "ASC-Gendrim-vs-AS-Pompier",
+                  "2026-12-04 02:35:02",
+                  "ASC Gendrim (射正0 射偏2) | 0-0 | AS Pompier (射正3 射偏1) | 偵測時間45",
+                  "押數據二(B) AS Pompier"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Krasava-ENY-Ypsonas-vs-Nea-Sal",
+                "team_url": "https://betsapi.com/r/12301831/Krasava-ENY-Ypsonas-vs-Nea-Salamis-Famagusta",
+                "cols": [
+                  "Krasava-ENY-Ypsonas-vs-Nea-Sal",
+                  "2026-12-04 02:05:01",
+                  "Krasava ENY Ypsonas (射正2 射偏0) | 0-2 | Nea Salamis Famagusta (射正3 射偏1) | 偵測時間45",
+                  "押數據二(B) Nea Salamis Famagusta"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Termalica-BB-Nieciecza-vs-Jagi",
+                "team_url": "https://betsapi.com/r/13383127/Termalica-BB-Nieciecza-vs-Jagiellonia-Bialystok",
+                "cols": [
+                  "Termalica-BB-Nieciecza-vs-Jagi",
+                  "2026-12-04 01:35:01",
+                  "Termalica BB Nieciecza (射正2 射偏3) | 0-2 | Jagiellonia Bialystok (射正3 射偏0) | 偵測時間45",
+                  "押數據二(B) Jagiellonia Bialystok"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "NK-Celje-vs-NK-Radomlje",
+                "team_url": "https://betsapi.com/r/13345924/NK-Celje-vs-NK-Radomlje",
+                "cols": [
+                  "NK-Celje-vs-NK-Radomlje",
+                  "2026-12-04 01:30:01",
+                  "NK Celje (射正6 射偏6) | 2-0 | NK Radomlje (射正1 射偏2) | 偵測時間45",
+                  "押數據二(A) NK Celje"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Aris-Limassol-vs-Omonia-29is-M",
+                "team_url": "https://betsapi.com/r/12301833/Aris-Limassol-vs-Omonia-29is-Maiou",
+                "cols": [
+                  "Aris-Limassol-vs-Omonia-29is-M",
+                  "2026-12-04 01:10:01",
+                  "Aris Limassol (射正6 射偏6) | 1-0 | Omonia 29is Maiou (射正0 射偏4) | 偵測時間45",
+                  "押數據二(A) Aris Limassol"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Entebbe-UPPC-vs-Express-FC",
+                "team_url": "https://betsapi.com/r/12476939/Entebbe-UPPC-vs-Express-FC",
+                "cols": [
+                  "Entebbe-UPPC-vs-Express-FC",
+                  "2026-12-04 01:05:01",
+                  "Entebbe UPPC (射正5 射偏6) | 0-0 | Express FC (射正2 射偏3) | 偵測時間45",
+                  "押數據二(A) Entebbe UPPC"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Al-Jazeera-vs-Al-Hussein-SC",
+                "team_url": "https://betsapi.com/r/13432578/Al-Jazeera-vs-Al-Hussein-SC",
+                "cols": [
+                  "Al-Jazeera-vs-Al-Hussein-SC",
+                  "2026-12-04 01:05:01",
+                  "Al-Jazeera (射正2 射偏5) | 1-0 | Al Hussein SC (射正4 射偏4) | 偵測時間45",
+                  "押數據二(B) Al Hussein SC"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Hapoel-Marmorek-vs-Sderot",
+                "team_url": "https://betsapi.com/r/13540882/Hapoel-Marmorek-vs-Sderot",
+                "cols": [
+                  "Hapoel-Marmorek-vs-Sderot",
+                  "2026-12-04 01:05:01",
+                  "Hapoel Marmorek (射正3 射偏7) | 0-2 | Sderot (射正5 射偏5) | 偵測時間45",
+                  "押數據二(B) Sderot"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Freeport-vs-District-17-FC",
+                "team_url": "https://betsapi.com/r/13542989/Freeport-vs-District-17-FC",
+                "cols": [
+                  "Freeport-vs-District-17-FC",
+                  "2026-12-04 01:05:01",
+                  "Freeport (射正1 射偏2) | 1-1 | District 17 FC (射正3 射偏9) | 偵測時間45",
+                  "押數據二(B) District 17 FC"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Al-Ittifaq-Maqaba-vs-Sitra",
+                "team_url": "https://betsapi.com/r/13477157/Al-Ittifaq-Maqaba-vs-Sitra",
+                "cols": [
+                  "Al-Ittifaq-Maqaba-vs-Sitra",
+                  "2026-12-04 01:05:01",
+                  "Al Ittifaq Maqaba (射正3 射偏12) | 0-1 | Sitra (射正1 射偏2) | 偵測時間45",
+                  "押數據二(A) Al Ittifaq Maqaba"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Hapoel-Nir-Ramat-Hasharon-vs-M",
+                "team_url": "https://betsapi.com/r/13502579/Hapoel-Nir-Ramat-Hasharon-vs-MS-Jerusalem",
+                "cols": [
+                  "Hapoel-Nir-Ramat-Hasharon-vs-M",
+                  "2026-12-04 01:00:02",
+                  "Hapoel Nir Ramat Hasharon (射正3 射偏4) | 0-0 | MS Jerusalem (射正2 射偏2) | 偵測時間45",
+                  "押數據二(A) Hapoel Nir Ramat Hasharon"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Al-Ahli-Doha-vs-Al-Sadd",
+                "team_url": "https://betsapi.com/r/13456503/Al-Ahli-Doha-vs-Al-Sadd",
+                "cols": [
+                  "Al-Ahli-Doha-vs-Al-Sadd",
+                  "2026-12-04 00:35:01",
+                  "Al-Ahli Doha (射正1 射偏3) | 1-0 | Al Sadd (射正4 射偏4) | 偵測時間45",
+                  "押數據二(B) Al Sadd"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Mutilvera-vs-CD-Pamplona",
+                "team_url": "https://betsapi.com/r/13541202/Mutilvera-vs-CD-Pamplona",
+                "cols": [
+                  "Mutilvera-vs-CD-Pamplona",
+                  "2026-12-04 00:30:02",
+                  "Mutilvera (射正4 射偏2) | 2-0 | CD Pamplona (射正0 射偏1) | 偵測時間45",
+                  "押數據二(A) Mutilvera"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Huarte-vs-Izarra",
+                "team_url": "https://betsapi.com/r/13191681/Huarte-vs-Izarra",
+                "cols": [
+                  "Huarte-vs-Izarra",
+                  "2026-12-04 00:05:02",
+                  "Huarte (射正4 射偏0) | 0-2 | Izarra (射正7 射偏6) | 偵測時間45",
+                  "押數據二(B) Izarra"
                 ],
                 "highlight": ""
               }
             ],
-            "total": 6
+            "total": 22
           }
         ],
-        "scraped_at": "17:12:48"
+        "scraped_at": "18:59:49"
       },
       "數據三": {
         "url": "https://sports.icux.xyz/football/index9.php?t=4",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "17:12:50"
+        "scraped_at": "18:59:51"
       }
     }
   }
