@@ -1,15 +1,15 @@
 {
   "status": "正常",
   "error": "",
-  "updated_at": "2026-12-06 23:31:12",
+  "updated_at": "2026-12-07 05:47:40",
   "data": {
-    "timestamp": "2026-12-06 23:31:12",
+    "timestamp": "2026-12-07 05:47:40",
     "strategies": {
       "獨贏一": {
         "url": "https://sports.icux.xyz/football/index1.php?t=21",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "23:31:14"
+        "scraped_at": "05:47:42"
       },
       "獨贏二": {
         "url": "https://sports.icux.xyz/football/index1.php?t=6",
@@ -709,6 +709,17 @@
             ],
             "matches": [
               {
+                "team": "SV-Caiquetio-vs-SV-River-Plate",
+                "team_url": "https://betsapi.com/r/13558853/SV-Caiquetio-vs-SV-River-Plate",
+                "cols": [
+                  "SV-Caiquetio-vs-SV-River-Plate",
+                  "2026-12-07 09:00:01",
+                  "SV Caiquetio (射正5 射偏5) | 1-0 | SV River Plate (射正0 射偏3) | 偵測時間45",
+                  "押獨贏二(A) SV Caiquetio"
+                ],
+                "highlight": ""
+              },
+              {
                 "team": "Moca-FC-vs-Atletico-Vega-Real",
                 "team_url": "https://betsapi.com/r/13557996/Moca-FC-vs-Atletico-Vega-Real",
                 "cols": [
@@ -929,10 +940,10 @@
                 "highlight": ""
               }
             ],
-            "total": 20
+            "total": 21
           }
         ],
-        "scraped_at": "23:31:16"
+        "scraped_at": "05:47:44"
       },
       "大分二": {
         "url": "https://sports.icux.xyz/football/index3.php?t=2",
@@ -947,6 +958,27 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "Vancouver-Whitecaps-vs-San-Jos",
+                "team_url": "https://betsapi.com/r/13546888/Vancouver-Whitecaps-vs-San-Jose-Earthquakes",
+                "cols": [
+                  "Vancouver-Whitecaps-vs-San-Jos",
+                  "2026-12-07 09:00:01",
+                  "Vancouver Whitecaps (射正6 射偏6) | 3-2 | San Jose Earthquakes (射正4 射偏3) | 偵測時間58",
+                  "押大分二"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
               {
                 "team": "River-Plate-vs-CA-Independient",
                 "team_url": "https://betsapi.com/r/13529908/River-Plate-vs-CA-Independiente",
@@ -1137,12 +1169,12 @@
                 "highlight": ""
               },
               {
-                "team": "Puskas-Academy-vs-Vasas-SC",
-                "team_url": "https://betsapi.com/r/12095759/Puskas-Academy-vs-Vasas-SC",
+                "team": "CD-Gevora-vs-CD-Zafra",
+                "team_url": "https://betsapi.com/r/12409002/CD-Gevora-vs-CD-Zafra",
                 "cols": [
-                  "Puskas-Academy-vs-Vasas-SC",
+                  "CD-Gevora-vs-CD-Zafra",
                   "2026-12-07 00:50:01",
-                  "Puskas Academy (射正4 射偏4) | 2-2 | Vasas SC (射正3 射偏2) | 偵測時間60",
+                  "CD Gevora (射正5 射偏4) | 1-2 | CD Zafra (射正2 射偏1) | 偵測時間58",
                   "押大分二"
                 ],
                 "highlight": ""
@@ -1158,12 +1190,12 @@
                 "highlight": ""
               },
               {
-                "team": "CD-Gevora-vs-CD-Zafra",
-                "team_url": "https://betsapi.com/r/12409002/CD-Gevora-vs-CD-Zafra",
+                "team": "Puskas-Academy-vs-Vasas-SC",
+                "team_url": "https://betsapi.com/r/12095759/Puskas-Academy-vs-Vasas-SC",
                 "cols": [
-                  "CD-Gevora-vs-CD-Zafra",
+                  "Puskas-Academy-vs-Vasas-SC",
                   "2026-12-07 00:50:01",
-                  "CD Gevora (射正5 射偏4) | 1-2 | CD Zafra (射正2 射偏1) | 偵測時間58",
+                  "Puskas Academy (射正4 射偏4) | 2-2 | Vasas SC (射正3 射偏2) | 偵測時間60",
                   "押大分二"
                 ],
                 "highlight": ""
@@ -1200,27 +1232,6 @@
                 "highlight": ""
               },
               {
-                "team": "KS-Flamurtari-Vlore-vs-Kastrio",
-                "team_url": "https://betsapi.com/r/12473282/KS-Flamurtari-Vlore-vs-Kastrioti-Krujë",
-                "cols": [
-                  "KS-Flamurtari-Vlore-vs-Kastrio",
-                  "2026-12-07 00:25:02",
-                  "KS Flamurtari Vlore (射正8 射偏0) | 3-0 | Kastrioti Krujë (射正0 射偏3) | 偵測時間59",
-                  "押大分二"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
                 "team": "Chaves-B-vs-SC-Maria-da-Fonte",
                 "team_url": "https://betsapi.com/r/12325842/Chaves-B-vs-SC-Maria-da-Fonte",
                 "cols": [
@@ -1237,6 +1248,27 @@
                 "cols": [
                   "",
                   "Chaves B (射正4 射偏2) | 2-1 | SC Maria da Fonte (射正3 射偏3) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "KS-Flamurtari-Vlore-vs-Kastrio",
+                "team_url": "https://betsapi.com/r/12473282/KS-Flamurtari-Vlore-vs-Kastrioti-Krujë",
+                "cols": [
+                  "KS-Flamurtari-Vlore-vs-Kastrio",
+                  "2026-12-07 00:25:02",
+                  "KS Flamurtari Vlore (射正8 射偏0) | 3-0 | Kastrioti Krujë (射正0 射偏3) | 偵測時間59",
+                  "押大分二"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
                   ""
                 ],
                 "highlight": ""
@@ -1284,7 +1316,7 @@
                 "highlight": ""
               }
             ],
-            "total": 16
+            "total": 17
           },
           {
             "title": "參考",
@@ -1409,7 +1441,7 @@
             "total": 10
           }
         ],
-        "scraped_at": "23:31:17"
+        "scraped_at": "05:47:46"
       },
       "大分三": {
         "url": "https://sports.icux.xyz/football/index3.php?t=3",
@@ -1424,6 +1456,27 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "Old-Road-FC-vs-FC-Aston-Villa",
+                "team_url": "https://betsapi.com/r/13556099/Old-Road-FC-vs-FC-Aston-Villa",
+                "cols": [
+                  "Old-Road-FC-vs-FC-Aston-Villa",
+                  "2026-12-07 08:15:01",
+                  "Old Road FC (射正3 射偏3) | 0-1 | FC Aston Villa (射正5 射偏2) | 偵測時間56",
+                  "押大分三"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Old Road FC (射正3 射偏1) | 0-1 | FC Aston Villa (射正5 射偏1) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
               {
                 "team": "Barquisimeto-vs-CD-Lara",
                 "team_url": "https://betsapi.com/r/13502082/Barquisimeto-vs-CD-Lara",
@@ -1698,7 +1751,7 @@
                 "highlight": ""
               }
             ],
-            "total": 13
+            "total": 14
           },
           {
             "title": "參考",
@@ -1709,6 +1762,17 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "Old-Road-FC-vs-FC-Aston-Villa",
+                "team_url": "https://betsapi.com/r/13556099/Old-Road-FC-vs-FC-Aston-Villa",
+                "cols": [
+                  "Old-Road-FC-vs-FC-Aston-Villa",
+                  "2026-12-07 08:00:01",
+                  "Old Road FC (射正3 射偏1) | 0-1 | FC Aston Villa (射正5 射偏1) | 偵測時間45",
+                  "押大分三"
+                ],
+                "highlight": ""
+              },
               {
                 "team": "Penarol-vs-Liverpool-Montevide",
                 "team_url": "https://betsapi.com/r/13522831/Penarol-vs-Liverpool-Montevideo",
@@ -1864,10 +1928,10 @@
                 "highlight": ""
               }
             ],
-            "total": 14
+            "total": 15
           }
         ],
-        "scraped_at": "23:31:19"
+        "scraped_at": "05:47:47"
       },
       "策略一": {
         "url": "https://sports.icux.xyz/football/index5.php?t=6",
@@ -2231,7 +2295,7 @@
             "total": 15
           }
         ],
-        "scraped_at": "23:31:21"
+        "scraped_at": "05:47:49"
       },
       "策略二": {
         "url": "https://sports.icux.xyz/football/index5.php?t=2",
@@ -2246,6 +2310,90 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "Diriangen-vs-Real-Esteli",
+                "team_url": "https://betsapi.com/r/13537096/Diriangen-vs-Real-Esteli",
+                "cols": [
+                  "Diriangen-vs-Real-Esteli",
+                  "2026-12-07 09:15:01",
+                  "Diriangen (射正5 射偏4) | 1-0 | Real Esteli (射正1 射偏7) | 偵測時間56",
+                  "押策略二(A) Diriangen"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Diriangen (射正3 射偏4) | 0-0 | Real Esteli (射正1 射偏5) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Olimpo-B-Blanca-vs-Cipolletti",
+                "team_url": "https://betsapi.com/r/13547956/Olimpo-B-Blanca-vs-Cipolletti",
+                "cols": [
+                  "Olimpo-B-Blanca-vs-Cipolletti",
+                  "2026-12-07 08:55:02",
+                  "Olimpo B Blanca (射正4 射偏4) | 0-1 | Cipolletti (射正2 射偏6) | 偵測時間58",
+                  "押策略二(A) Olimpo B Blanca"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Real-Espana-vs-Estrella-Roja",
+                "team_url": "https://betsapi.com/r/13535536/Real-Espana-vs-Estrella-Roja",
+                "cols": [
+                  "Real-Espana-vs-Estrella-Roja",
+                  "2026-12-07 08:35:02",
+                  "Real Espana (射正3 射偏2) | 1-1 | Estrella Roja (射正1 射偏3) | 偵測時間60",
+                  "押策略二(A) Real Espana"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Real Espana (射正3 射偏1) | 1-0 | Estrella Roja (射正0 射偏3) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Old-Road-FC-vs-FC-Aston-Villa",
+                "team_url": "https://betsapi.com/r/13556099/Old-Road-FC-vs-FC-Aston-Villa",
+                "cols": [
+                  "Old-Road-FC-vs-FC-Aston-Villa",
+                  "2026-12-07 08:15:01",
+                  "Old Road FC (射正3 射偏3) | 0-1 | FC Aston Villa (射正5 射偏2) | 偵測時間56",
+                  "押策略二(B) FC Aston Villa"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
               {
                 "team": "Penarol-vs-Liverpool-Montevide",
                 "team_url": "https://betsapi.com/r/13522831/Penarol-vs-Liverpool-Montevideo",
@@ -2373,27 +2521,6 @@
                 "highlight": ""
               },
               {
-                "team": "Ciudad-Lucena-vs-Sevilla-Atlet",
-                "team_url": "https://betsapi.com/r/12144972/Ciudad-Lucena-vs-Sevilla-Atletico",
-                "cols": [
-                  "Ciudad-Lucena-vs-Sevilla-Atlet",
-                  "2026-12-07 02:45:01",
-                  "Ciudad Lucena (射正4 射偏1) | 1-0 | Sevilla Atletico (射正1 射偏4) | 偵測時間56",
-                  "押策略二(A) Ciudad Lucena"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "Ciudad Lucena (射正2 射偏1) | 0-0 | Sevilla Atletico (射正1 射偏2) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
                 "team": "AD-Ceuta-FC-vs-Albacete",
                 "team_url": "https://betsapi.com/r/12130465/AD-Ceuta-FC-vs-Albacete",
                 "cols": [
@@ -2410,6 +2537,27 @@
                 "cols": [
                   "",
                   "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Ciudad-Lucena-vs-Sevilla-Atlet",
+                "team_url": "https://betsapi.com/r/12144972/Ciudad-Lucena-vs-Sevilla-Atletico",
+                "cols": [
+                  "Ciudad-Lucena-vs-Sevilla-Atlet",
+                  "2026-12-07 02:45:01",
+                  "Ciudad Lucena (射正4 射偏1) | 1-0 | Sevilla Atletico (射正1 射偏4) | 偵測時間56",
+                  "押策略二(A) Ciudad Lucena"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Ciudad Lucena (射正2 射偏1) | 0-0 | Sevilla Atletico (射正1 射偏2) | 偵測時間45",
                   ""
                 ],
                 "highlight": ""
@@ -2667,7 +2815,7 @@
                 "highlight": ""
               }
             ],
-            "total": 20
+            "total": 24
           },
           {
             "title": "參考",
@@ -2678,6 +2826,39 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "Diriangen-vs-Real-Esteli",
+                "team_url": "https://betsapi.com/r/13537096/Diriangen-vs-Real-Esteli",
+                "cols": [
+                  "Diriangen-vs-Real-Esteli",
+                  "2026-12-07 09:00:01",
+                  "Diriangen (射正3 射偏4) | 0-0 | Real Esteli (射正1 射偏5) | 偵測時間45",
+                  "押策略二(A) Diriangen"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Vancouver-Whitecaps-vs-San-Jos",
+                "team_url": "https://betsapi.com/r/13546888/Vancouver-Whitecaps-vs-San-Jose-Earthquakes",
+                "cols": [
+                  "Vancouver-Whitecaps-vs-San-Jos",
+                  "2026-12-07 08:45:01",
+                  "Vancouver Whitecaps (射正3 射偏5) | 1-2 | San Jose Earthquakes (射正4 射偏3) | 偵測時間45",
+                  "押策略二(B) San Jose Earthquakes"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Real-Espana-vs-Estrella-Roja",
+                "team_url": "https://betsapi.com/r/13535536/Real-Espana-vs-Estrella-Roja",
+                "cols": [
+                  "Real-Espana-vs-Estrella-Roja",
+                  "2026-12-07 08:20:01",
+                  "Real Espana (射正3 射偏1) | 1-0 | Estrella Roja (射正0 射偏3) | 偵測時間45",
+                  "押策略二(A) Real Espana"
+                ],
+                "highlight": ""
+              },
               {
                 "team": "Penarol-vs-Liverpool-Montevide",
                 "team_url": "https://betsapi.com/r/13522831/Penarol-vs-Liverpool-Montevideo",
@@ -2888,10 +3069,10 @@
                 "highlight": ""
               }
             ],
-            "total": 19
+            "total": 22
           }
         ],
-        "scraped_at": "23:31:23"
+        "scraped_at": "05:47:51"
       },
       "策略四": {
         "url": "https://sports.icux.xyz/football/index7.php?t=0",
@@ -2931,7 +3112,7 @@
             "total": 1
           }
         ],
-        "scraped_at": "23:31:24"
+        "scraped_at": "05:47:53"
       },
       "策略五": {
         "url": "https://sports.icux.xyz/football/index7.php?t=2",
@@ -2947,13 +3128,13 @@
             ],
             "matches": [
               {
-                "team": "Tlapa-Mazatecochco-vs-Zapata",
-                "team_url": "https://betsapi.com/r/13558686/Tlapa-Mazatecochco-vs-Zapata",
+                "team": "SV-Caiquetio-vs-SV-River-Plate",
+                "team_url": "https://betsapi.com/r/13558853/SV-Caiquetio-vs-SV-River-Plate",
                 "cols": [
-                  "Tlapa-Mazatecochco-vs-Zapata",
-                  "2026-12-07 06:30:01",
-                  "Tlapa Mazatecochco (射正2 射偏2) | 0-1 | Zapata (射正4 射偏7) | 偵測時間59",
-                  "押策略五(B) Zapata"
+                  "SV-Caiquetio-vs-SV-River-Plate",
+                  "2026-12-07 09:15:01",
+                  "SV Caiquetio (射正5 射偏5) | 1-1 | SV River Plate (射正1 射偏3) | 偵測時間56",
+                  "押策略五(A) SV Caiquetio"
                 ],
                 "highlight": ""
               },
@@ -2962,7 +3143,70 @@
                 "team_url": "",
                 "cols": [
                   "",
-                  "Tlapa Mazatecochco (射正0 射偏1) | 0-1 | Zapata (射正4 射偏6) | 偵測時間45",
+                  "SV Caiquetio (射正5 射偏5) | 1-0 | SV River Plate (射正0 射偏3) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Vancouver-Whitecaps-vs-San-Jos",
+                "team_url": "https://betsapi.com/r/13546888/Vancouver-Whitecaps-vs-San-Jose-Earthquakes",
+                "cols": [
+                  "Vancouver-Whitecaps-vs-San-Jos",
+                  "2026-12-07 09:00:01",
+                  "Vancouver Whitecaps (射正6 射偏6) | 3-2 | San Jose Earthquakes (射正4 射偏3) | 偵測時間58",
+                  "押策略五(A) Vancouver Whitecaps"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Independiente-Medellin-vs-Atle",
+                "team_url": "https://betsapi.com/r/13537709/Independiente-Medellin-vs-Atletico-Nacional-Medellin",
+                "cols": [
+                  "Independiente-Medellin-vs-Atle",
+                  "2026-12-07 08:50:01",
+                  "Independiente Medellin (射正2 射偏4) | 1-0 | Atletico Nacional Medellin (射正4 射偏8) | 偵測時間56",
+                  "押策略五(B) Atletico Nacional Medellin"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "San-Luis-Quillota-vs-Deportes-",
+                "team_url": "https://betsapi.com/r/13527307/San-Luis-Quillota-vs-Deportes-Recoleta",
+                "cols": [
+                  "San-Luis-Quillota-vs-Deportes-",
+                  "2026-12-07 08:50:01",
+                  "San Luis Quillota (射正5 射偏12) | 1-1 | Deportes Recoleta (射正1 射偏2) | 偵測時間58",
+                  "押策略五(A) San Luis Quillota"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "San Luis Quillota (射正4 射偏9) | 1-1 | Deportes Recoleta (射正1 射偏2) | 偵測時間45",
                   ""
                 ],
                 "highlight": ""
@@ -2984,6 +3228,27 @@
                 "cols": [
                   "",
                   "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Tlapa-Mazatecochco-vs-Zapata",
+                "team_url": "https://betsapi.com/r/13558686/Tlapa-Mazatecochco-vs-Zapata",
+                "cols": [
+                  "Tlapa-Mazatecochco-vs-Zapata",
+                  "2026-12-07 06:30:01",
+                  "Tlapa Mazatecochco (射正2 射偏2) | 0-1 | Zapata (射正4 射偏7) | 偵測時間59",
+                  "押策略五(B) Zapata"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Tlapa Mazatecochco (射正0 射偏1) | 0-1 | Zapata (射正4 射偏6) | 偵測時間45",
                   ""
                 ],
                 "highlight": ""
@@ -3136,27 +3401,6 @@
                 "highlight": ""
               },
               {
-                "team": "Girona-vs-Valladolid",
-                "team_url": "https://betsapi.com/r/12130463/Girona-vs-Valladolid",
-                "cols": [
-                  "Girona-vs-Valladolid",
-                  "2026-12-07 05:15:02",
-                  "Girona (射正2 射偏8) | 1-0 | Valladolid (射正0 射偏4) | 偵測時間57",
-                  "押策略五(A) Girona"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "Girona (射正1 射偏6) | 0-0 | Valladolid (射正0 射偏4) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
                 "team": "Bolivar-vs-Club-Aurora",
                 "team_url": "https://betsapi.com/r/13516156/Bolivar-vs-Club-Aurora",
                 "cols": [
@@ -3194,6 +3438,27 @@
                 "cols": [
                   "",
                   "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Girona-vs-Valladolid",
+                "team_url": "https://betsapi.com/r/12130463/Girona-vs-Valladolid",
+                "cols": [
+                  "Girona-vs-Valladolid",
+                  "2026-12-07 05:15:02",
+                  "Girona (射正2 射偏8) | 1-0 | Valladolid (射正0 射偏4) | 偵測時間57",
+                  "押策略五(A) Girona"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Girona (射正1 射偏6) | 0-0 | Valladolid (射正0 射偏4) | 偵測時間45",
                   ""
                 ],
                 "highlight": ""
@@ -3493,27 +3758,6 @@
                 "highlight": ""
               },
               {
-                "team": "Banik-Ostrava-vs-Hradec-Kralov",
-                "team_url": "https://betsapi.com/r/12218440/Banik-Ostrava-vs-Hradec-Kralove",
-                "cols": [
-                  "Banik-Ostrava-vs-Hradec-Kralov",
-                  "2026-12-07 02:20:02",
-                  "Banik Ostrava (射正1 射偏1) | 0-0 | Hradec Kralove (射正3 射偏5) | 偵測時間57",
-                  "押策略五(B) Hradec Kralove"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "Banik Ostrava (射正1 射偏1) | 0-0 | Hradec Kralove (射正3 射偏4) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
                 "team": "Dinamo-Zagreb-vs-NK-Osijek",
                 "team_url": "https://betsapi.com/r/11988061/Dinamo-Zagreb-vs-NK-Osijek",
                 "cols": [
@@ -3535,13 +3779,13 @@
                 "highlight": ""
               },
               {
-                "team": "FC-Vado-vs-FC-Guidonia-Montece",
-                "team_url": "https://betsapi.com/r/12336842/FC-Vado-vs-FC-Guidonia-Montecelio-1937",
+                "team": "Banik-Ostrava-vs-Hradec-Kralov",
+                "team_url": "https://betsapi.com/r/12218440/Banik-Ostrava-vs-Hradec-Kralove",
                 "cols": [
-                  "FC-Vado-vs-FC-Guidonia-Montece",
-                  "2026-12-07 01:45:01",
-                  "FC Vado (射正4 射偏6) | 0-2 | FC Guidonia Montecelio 1937 (射正2 射偏1) | 偵測時間56",
-                  "押策略五(A) FC Vado"
+                  "Banik-Ostrava-vs-Hradec-Kralov",
+                  "2026-12-07 02:20:02",
+                  "Banik Ostrava (射正1 射偏1) | 0-0 | Hradec Kralove (射正3 射偏5) | 偵測時間57",
+                  "押策略五(B) Hradec Kralove"
                 ],
                 "highlight": ""
               },
@@ -3550,7 +3794,7 @@
                 "team_url": "",
                 "cols": [
                   "",
-                  "FC Vado (射正3 射偏5) | 0-1 | FC Guidonia Montecelio 1937 (射正1 射偏1) | 偵測時間45",
+                  "Banik Ostrava (射正1 射偏1) | 0-0 | Hradec Kralove (射正3 射偏4) | 偵測時間45",
                   ""
                 ],
                 "highlight": ""
@@ -3572,6 +3816,27 @@
                 "cols": [
                   "",
                   "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "FC-Vado-vs-FC-Guidonia-Montece",
+                "team_url": "https://betsapi.com/r/12336842/FC-Vado-vs-FC-Guidonia-Montecelio-1937",
+                "cols": [
+                  "FC-Vado-vs-FC-Guidonia-Montece",
+                  "2026-12-07 01:45:01",
+                  "FC Vado (射正4 射偏6) | 0-2 | FC Guidonia Montecelio 1937 (射正2 射偏1) | 偵測時間56",
+                  "押策略五(A) FC Vado"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "FC Vado (射正3 射偏5) | 0-1 | FC Guidonia Montecelio 1937 (射正1 射偏1) | 偵測時間45",
                   ""
                 ],
                 "highlight": ""
@@ -3640,48 +3905,6 @@
                 "highlight": ""
               },
               {
-                "team": "Wiliete-SC-vs-Petro-Luanda",
-                "team_url": "https://betsapi.com/r/13375087/Wiliete-SC-vs-Petro-Luanda",
-                "cols": [
-                  "Wiliete-SC-vs-Petro-Luanda",
-                  "2026-12-07 01:20:01",
-                  "Wiliete SC (射正2 射偏1) | 1-2 | Petro Luanda (射正6 射偏4) | 偵測時間59",
-                  "押策略五(B) Petro Luanda"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "Wiliete SC (射正1 射偏1) | 0-1 | Petro Luanda (射正5 射偏4) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Horoya-vs-Pyramids-FC",
-                "team_url": "https://betsapi.com/r/13376016/Horoya-vs-Pyramids-FC",
-                "cols": [
-                  "Horoya-vs-Pyramids-FC",
-                  "2026-12-07 01:20:01",
-                  "Horoya (射正1 射偏4) | 0-1 | Pyramids FC (射正4 射偏5) | 偵測時間58",
-                  "押策略五(B) Pyramids FC"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "Horoya (射正1 射偏3) | 0-1 | Pyramids FC (射正3 射偏4) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
                 "team": "ASKO-Kara-vs-Al-Ahly-Cairo",
                 "team_url": "https://betsapi.com/r/13375078/ASKO-Kara-vs-Al-Ahly-Cairo",
                 "cols": [
@@ -3743,48 +3966,6 @@
                   ""
                 ],
                 "highlight": ""
-              },
-              {
-                "team": "Vojvodina-vs-FK-Novi-Pazar",
-                "team_url": "https://betsapi.com/r/12037568/Vojvodina-vs-FK-Novi-Pazar",
-                "cols": [
-                  "Vojvodina-vs-FK-Novi-Pazar",
-                  "2026-12-07 01:20:01",
-                  "Vojvodina (射正6 射偏7) | 1-1 | FK Novi Pazar (射正2 射偏6) | 偵測時間60",
-                  "押策略五(A) Vojvodina"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "Vojvodina (射正6 射偏7) | 1-1 | FK Novi Pazar (射正1 射偏0) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Bursaspor-vs-Boluspor",
-                "team_url": "https://betsapi.com/r/12206449/Bursaspor-vs-Boluspor",
-                "cols": [
-                  "Bursaspor-vs-Boluspor",
-                  "2026-12-07 01:15:01",
-                  "Bursaspor (射正8 射偏7) | 2-1 | Boluspor (射正2 射偏3) | 偵測時間56",
-                  "押策略五(A) Bursaspor"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "Bursaspor (射正7 射偏7) | 1-1 | Boluspor (射正2 射偏3) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
               }
             ],
             "total": 40
@@ -3798,6 +3979,28 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "SV-Caiquetio-vs-SV-River-Plate",
+                "team_url": "https://betsapi.com/r/13558853/SV-Caiquetio-vs-SV-River-Plate",
+                "cols": [
+                  "SV-Caiquetio-vs-SV-River-Plate",
+                  "2026-12-07 09:00:01",
+                  "SV Caiquetio (射正5 射偏5) | 1-0 | SV River Plate (射正0 射偏3) | 偵測時間45",
+                  "押策略五(A) SV Caiquetio"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "San-Luis-Quillota-vs-Deportes-",
+                "team_url": "https://betsapi.com/r/13527307/San-Luis-Quillota-vs-Deportes-Recoleta",
+                "cols": [
+                  "San-Luis-Quillota-vs-Deportes-",
+                  "2026-12-07 08:35:02",
+                  "San Luis Quillota (射正4 射偏9) | 1-1 | Deportes Recoleta (射正1 射偏2) | 偵測時間45",
+                  "押策略五(A) San Luis Quillota"
+                ],
+                "highlight": ""
+              },
               {
                 "team": "River-Plate-vs-CA-Independient",
                 "team_url": "https://betsapi.com/r/13529908/River-Plate-vs-CA-Independiente",
@@ -3876,17 +4079,6 @@
                 "highlight": ""
               },
               {
-                "team": "CD-Mafra-vs-Atletico-CP-Lisbon",
-                "team_url": "https://betsapi.com/r/12256465/CD-Mafra-vs-Atletico-CP-Lisbon",
-                "cols": [
-                  "CD-Mafra-vs-Atletico-CP-Lisbon",
-                  "2026-12-07 05:00:01",
-                  "CD Mafra (射正1 射偏5) | 0-1 | Atletico CP Lisbon (射正2 射偏10) | 偵測時間45",
-                  "押策略五(B) Atletico CP Lisbon"
-                ],
-                "highlight": ""
-              },
-              {
                 "team": "Guabira-vs-Academia-de-Balompi",
                 "team_url": "https://betsapi.com/r/13516155/Guabira-vs-Academia-de-Balompie-Boliviano",
                 "cols": [
@@ -3905,6 +4097,17 @@
                   "2026-12-07 05:00:01",
                   "Girona (射正1 射偏6) | 0-0 | Valladolid (射正0 射偏4) | 偵測時間45",
                   "押策略五(A) Girona"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "CD-Mafra-vs-Atletico-CP-Lisbon",
+                "team_url": "https://betsapi.com/r/12256465/CD-Mafra-vs-Atletico-CP-Lisbon",
+                "cols": [
+                  "CD-Mafra-vs-Atletico-CP-Lisbon",
+                  "2026-12-07 05:00:01",
+                  "CD Mafra (射正1 射偏5) | 0-1 | Atletico CP Lisbon (射正2 射偏10) | 偵測時間45",
+                  "押策略五(B) Atletico CP Lisbon"
                 ],
                 "highlight": ""
               },
@@ -3942,17 +4145,6 @@
                 "highlight": ""
               },
               {
-                "team": "Tecnico-Universitario-vs-Orens",
-                "team_url": "https://betsapi.com/r/13134451/Tecnico-Universitario-vs-Orense",
-                "cols": [
-                  "Tecnico-Universitario-vs-Orens",
-                  "2026-12-07 04:05:02",
-                  "Tecnico Universitario (射正4 射偏3) | 1-0 | Orense (射正0 射偏0) | 偵測時間45",
-                  "押策略五(A) Tecnico Universitario"
-                ],
-                "highlight": ""
-              },
-              {
                 "team": "AD-Isidro-Metapan-Reserves-vs-",
                 "team_url": "https://betsapi.com/r/13545991/AD-Isidro-Metapan-Reserves-vs-Internacional-Santa-Tecla-Reserves",
                 "cols": [
@@ -3960,6 +4152,17 @@
                   "2026-12-07 04:05:02",
                   "AD Isidro Metapan Reserves (射正0 射偏1) | 0-1 | Internacional Santa Tecla Reserves (射正6 射偏2) | 偵測時間45",
                   "押策略五(B) Internacional Santa Tecla Reserves"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Tecnico-Universitario-vs-Orens",
+                "team_url": "https://betsapi.com/r/13134451/Tecnico-Universitario-vs-Orense",
+                "cols": [
+                  "Tecnico-Universitario-vs-Orens",
+                  "2026-12-07 04:05:02",
+                  "Tecnico Universitario (射正4 射偏3) | 1-0 | Orense (射正0 射偏0) | 偵測時間45",
+                  "押策略五(A) Tecnico Universitario"
                 ],
                 "highlight": ""
               },
@@ -4085,13 +4288,13 @@
                 "highlight": ""
               },
               {
-                "team": "Banik-Ostrava-vs-Hradec-Kralov",
-                "team_url": "https://betsapi.com/r/12218440/Banik-Ostrava-vs-Hradec-Kralove",
+                "team": "AD-Sarchi-vs-ADR-Jicaral",
+                "team_url": "https://betsapi.com/r/13534872/AD-Sarchi-vs-ADR-Jicaral",
                 "cols": [
-                  "Banik-Ostrava-vs-Hradec-Kralov",
+                  "AD-Sarchi-vs-ADR-Jicaral",
                   "2026-12-07 02:05:01",
-                  "Banik Ostrava (射正1 射偏1) | 0-0 | Hradec Kralove (射正3 射偏4) | 偵測時間45",
-                  "押策略五(B) Hradec Kralove"
+                  "AD Sarchi (射正1 射偏2) | 1-0 | ADR Jicaral (射正2 射偏7) | 偵測時間45",
+                  "押策略五(B) ADR Jicaral"
                 ],
                 "highlight": ""
               },
@@ -4107,13 +4310,13 @@
                 "highlight": ""
               },
               {
-                "team": "AD-Sarchi-vs-ADR-Jicaral",
-                "team_url": "https://betsapi.com/r/13534872/AD-Sarchi-vs-ADR-Jicaral",
+                "team": "Banik-Ostrava-vs-Hradec-Kralov",
+                "team_url": "https://betsapi.com/r/12218440/Banik-Ostrava-vs-Hradec-Kralove",
                 "cols": [
-                  "AD-Sarchi-vs-ADR-Jicaral",
+                  "Banik-Ostrava-vs-Hradec-Kralov",
                   "2026-12-07 02:05:01",
-                  "AD Sarchi (射正1 射偏2) | 1-0 | ADR Jicaral (射正2 射偏7) | 偵測時間45",
-                  "押策略五(B) ADR Jicaral"
+                  "Banik Ostrava (射正1 射偏1) | 0-0 | Hradec Kralove (射正3 射偏4) | 偵測時間45",
+                  "押策略五(B) Hradec Kralove"
                 ],
                 "highlight": ""
               },
@@ -4151,24 +4354,13 @@
                 "highlight": ""
               },
               {
-                "team": "ASKO-Kara-vs-Al-Ahly-Cairo",
-                "team_url": "https://betsapi.com/r/13375078/ASKO-Kara-vs-Al-Ahly-Cairo",
+                "team": "Horoya-vs-Pyramids-FC",
+                "team_url": "https://betsapi.com/r/13376016/Horoya-vs-Pyramids-FC",
                 "cols": [
-                  "ASKO-Kara-vs-Al-Ahly-Cairo",
+                  "Horoya-vs-Pyramids-FC",
                   "2026-12-07 01:05:01",
-                  "ASKO Kara (射正0 射偏1) | 0-0 | Al Ahly Cairo (射正3 射偏9) | 偵測時間45",
-                  "押策略五(B) Al Ahly Cairo"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "SK-Sturm-Graz-vs-FK-Austria-Vi",
-                "team_url": "https://betsapi.com/r/12106409/SK-Sturm-Graz-vs-FK-Austria-Vienna",
-                "cols": [
-                  "SK-Sturm-Graz-vs-FK-Austria-Vi",
-                  "2026-12-07 01:05:01",
-                  "SK Sturm Graz (射正1 射偏10) | 0-0 | FK Austria Vienna (射正0 射偏0) | 偵測時間45",
-                  "押策略五(A) SK Sturm Graz"
+                  "Horoya (射正1 射偏3) | 0-1 | Pyramids FC (射正3 射偏4) | 偵測時間45",
+                  "押策略五(B) Pyramids FC"
                 ],
                 "highlight": ""
               },
@@ -4184,13 +4376,13 @@
                 "highlight": ""
               },
               {
-                "team": "Horoya-vs-Pyramids-FC",
-                "team_url": "https://betsapi.com/r/13376016/Horoya-vs-Pyramids-FC",
+                "team": "SK-Sturm-Graz-vs-FK-Austria-Vi",
+                "team_url": "https://betsapi.com/r/12106409/SK-Sturm-Graz-vs-FK-Austria-Vienna",
                 "cols": [
-                  "Horoya-vs-Pyramids-FC",
+                  "SK-Sturm-Graz-vs-FK-Austria-Vi",
                   "2026-12-07 01:05:01",
-                  "Horoya (射正1 射偏3) | 0-1 | Pyramids FC (射正3 射偏4) | 偵測時間45",
-                  "押策略五(B) Pyramids FC"
+                  "SK Sturm Graz (射正1 射偏10) | 0-0 | FK Austria Vienna (射正0 射偏0) | 偵測時間45",
+                  "押策略五(A) SK Sturm Graz"
                 ],
                 "highlight": ""
               },
@@ -4206,24 +4398,13 @@
                 "highlight": ""
               },
               {
-                "team": "Bursaspor-vs-Boluspor",
-                "team_url": "https://betsapi.com/r/12206449/Bursaspor-vs-Boluspor",
+                "team": "ASKO-Kara-vs-Al-Ahly-Cairo",
+                "team_url": "https://betsapi.com/r/13375078/ASKO-Kara-vs-Al-Ahly-Cairo",
                 "cols": [
-                  "Bursaspor-vs-Boluspor",
-                  "2026-12-07 00:55:01",
-                  "Bursaspor (射正7 射偏7) | 1-1 | Boluspor (射正2 射偏3) | 偵測時間45",
-                  "押策略五(A) Bursaspor"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Vimenor-vs-Naval",
-                "team_url": "https://betsapi.com/r/12430385/Vimenor-vs-Naval",
-                "cols": [
-                  "Vimenor-vs-Naval",
-                  "2026-12-07 00:55:01",
-                  "Vimenor (射正3 射偏3) | 0-0 | Naval (射正1 射偏1) | 偵測時間45",
-                  "押策略五(A) Vimenor"
+                  "ASKO-Kara-vs-Al-Ahly-Cairo",
+                  "2026-12-07 01:05:01",
+                  "ASKO Kara (射正0 射偏1) | 0-0 | Al Ahly Cairo (射正3 射偏9) | 偵測時間45",
+                  "押策略五(B) Al Ahly Cairo"
                 ],
                 "highlight": ""
               },
@@ -4242,7 +4423,7 @@
             "total": 40
           }
         ],
-        "scraped_at": "23:31:26"
+        "scraped_at": "05:47:55"
       },
       "隊伍三": {
         "url": "https://sports.icux.xyz/football/index7.php?t=4",
@@ -4381,7 +4562,7 @@
             "total": 6
           }
         ],
-        "scraped_at": "23:31:28"
+        "scraped_at": "05:47:57"
       },
       "數據一": {
         "url": "https://sports.icux.xyz/football/index9.php?t=0",
@@ -4396,6 +4577,27 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "Real-Espana-vs-Estrella-Roja",
+                "team_url": "https://betsapi.com/r/13535536/Real-Espana-vs-Estrella-Roja",
+                "cols": [
+                  "Real-Espana-vs-Estrella-Roja",
+                  "2026-12-07 08:35:02",
+                  "Real Espana (射正3 射偏2) | 1-1 | Estrella Roja (射正1 射偏3) | 偵測時間60",
+                  "押數據一(A) Real Espana"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Real Espana (射正3 射偏1) | 1-0 | Estrella Roja (射正0 射偏3) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
               {
                 "team": "Barquisimeto-vs-CD-Lara",
                 "team_url": "https://betsapi.com/r/13502082/Barquisimeto-vs-CD-Lara",
@@ -4607,7 +4809,7 @@
                 "highlight": ""
               }
             ],
-            "total": 10
+            "total": 11
           },
           {
             "title": "參考",
@@ -4619,13 +4821,24 @@
             ],
             "matches": [
               {
-                "team": "Barquisimeto-vs-CD-Lara",
-                "team_url": "https://betsapi.com/r/13502082/Barquisimeto-vs-CD-Lara",
+                "team": "Olimpo-B-Blanca-vs-Cipolletti",
+                "team_url": "https://betsapi.com/r/13547956/Olimpo-B-Blanca-vs-Cipolletti",
                 "cols": [
-                  "Barquisimeto-vs-CD-Lara",
-                  "2026-12-07 07:05:01",
-                  "Barquisimeto (射正4 射偏2) | 0-0 | CD Lara (射正0 射偏2) | 偵測時間45",
-                  "押數據一(A) Barquisimeto"
+                  "Olimpo-B-Blanca-vs-Cipolletti",
+                  "2026-12-07 08:40:01",
+                  "Olimpo B Blanca (射正3 射偏1) | 0-1 | Cipolletti (射正2 射偏5) | 偵測時間45",
+                  "押數據一(A) Olimpo B Blanca"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Real-Espana-vs-Estrella-Roja",
+                "team_url": "https://betsapi.com/r/13535536/Real-Espana-vs-Estrella-Roja",
+                "cols": [
+                  "Real-Espana-vs-Estrella-Roja",
+                  "2026-12-07 08:20:01",
+                  "Real Espana (射正3 射偏1) | 1-0 | Estrella Roja (射正0 射偏3) | 偵測時間45",
+                  "押數據一(A) Real Espana"
                 ],
                 "highlight": ""
               },
@@ -4637,6 +4850,17 @@
                   "2026-12-07 07:05:01",
                   "River Plate (射正3 射偏2) | 2-0 | CA Independiente (射正2 射偏1) | 偵測時間45",
                   "押數據一(A) River Plate"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Barquisimeto-vs-CD-Lara",
+                "team_url": "https://betsapi.com/r/13502082/Barquisimeto-vs-CD-Lara",
+                "cols": [
+                  "Barquisimeto-vs-CD-Lara",
+                  "2026-12-07 07:05:01",
+                  "Barquisimeto (射正4 射偏2) | 0-0 | CD Lara (射正0 射偏2) | 偵測時間45",
+                  "押數據一(A) Barquisimeto"
                 ],
                 "highlight": ""
               },
@@ -4784,10 +5008,10 @@
                 "highlight": ""
               }
             ],
-            "total": 15
+            "total": 17
           }
         ],
-        "scraped_at": "23:31:29"
+        "scraped_at": "05:47:58"
       },
       "數據二": {
         "url": "https://sports.icux.xyz/football/index9.php?t=2",
@@ -4802,6 +5026,195 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "Chivas-Guadalajara-vs-Monterre",
+                "team_url": "https://betsapi.com/r/13533102/Chivas-Guadalajara-vs-Monterrey",
+                "cols": [
+                  "Chivas-Guadalajara-vs-Monterre",
+                  "2026-12-07 11:35:01",
+                  "Chivas Guadalajara (射正3 射偏6) | 1-1 | Monterrey (射正1 射偏3) | 偵測時間58",
+                  "押數據二(A) Chivas Guadalajara"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Once-Caldas-vs-Independiente-S",
+                "team_url": "https://betsapi.com/r/13537710/Once-Caldas-vs-Independiente-Santa-Fe",
+                "cols": [
+                  "Once-Caldas-vs-Independiente-S",
+                  "2026-12-07 09:20:01",
+                  "Once Caldas (射正4 射偏10) | 0-1 | Independiente Santa Fe (射正5 射偏7) | 偵測時間60",
+                  "押數據二(B) Independiente Santa Fe"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Once Caldas (射正3 射偏7) | 0-1 | Independiente Santa Fe (射正5 射偏6) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "SV-Caiquetio-vs-SV-River-Plate",
+                "team_url": "https://betsapi.com/r/13558853/SV-Caiquetio-vs-SV-River-Plate",
+                "cols": [
+                  "SV-Caiquetio-vs-SV-River-Plate",
+                  "2026-12-07 09:15:01",
+                  "SV Caiquetio (射正5 射偏5) | 1-1 | SV River Plate (射正1 射偏3) | 偵測時間56",
+                  "押數據二(A) SV Caiquetio"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "SV Caiquetio (射正5 射偏5) | 1-0 | SV River Plate (射正0 射偏3) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Diriangen-vs-Real-Esteli",
+                "team_url": "https://betsapi.com/r/13537096/Diriangen-vs-Real-Esteli",
+                "cols": [
+                  "Diriangen-vs-Real-Esteli",
+                  "2026-12-07 09:15:01",
+                  "Diriangen (射正5 射偏4) | 1-0 | Real Esteli (射正1 射偏7) | 偵測時間56",
+                  "押數據二(A) Diriangen"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Diriangen (射正3 射偏4) | 0-0 | Real Esteli (射正1 射偏5) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Vancouver-Whitecaps-vs-San-Jos",
+                "team_url": "https://betsapi.com/r/13546888/Vancouver-Whitecaps-vs-San-Jose-Earthquakes",
+                "cols": [
+                  "Vancouver-Whitecaps-vs-San-Jos",
+                  "2026-12-07 09:00:01",
+                  "Vancouver Whitecaps (射正6 射偏6) | 3-2 | San Jose Earthquakes (射正4 射偏3) | 偵測時間58",
+                  "押數據二(A) Vancouver Whitecaps"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Olimpo-B-Blanca-vs-Cipolletti",
+                "team_url": "https://betsapi.com/r/13547956/Olimpo-B-Blanca-vs-Cipolletti",
+                "cols": [
+                  "Olimpo-B-Blanca-vs-Cipolletti",
+                  "2026-12-07 08:55:02",
+                  "Olimpo B Blanca (射正4 射偏4) | 0-1 | Cipolletti (射正2 射偏6) | 偵測時間58",
+                  "押數據二(A) Olimpo B Blanca"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "San-Luis-Quillota-vs-Deportes-",
+                "team_url": "https://betsapi.com/r/13527307/San-Luis-Quillota-vs-Deportes-Recoleta",
+                "cols": [
+                  "San-Luis-Quillota-vs-Deportes-",
+                  "2026-12-07 08:50:01",
+                  "San Luis Quillota (射正5 射偏12) | 1-1 | Deportes Recoleta (射正1 射偏2) | 偵測時間58",
+                  "押數據二(A) San Luis Quillota"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "San Luis Quillota (射正4 射偏9) | 1-1 | Deportes Recoleta (射正1 射偏2) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Independiente-Medellin-vs-Atle",
+                "team_url": "https://betsapi.com/r/13537709/Independiente-Medellin-vs-Atletico-Nacional-Medellin",
+                "cols": [
+                  "Independiente-Medellin-vs-Atle",
+                  "2026-12-07 08:50:01",
+                  "Independiente Medellin (射正2 射偏4) | 1-0 | Atletico Nacional Medellin (射正4 射偏8) | 偵測時間56",
+                  "押數據二(B) Atletico Nacional Medellin"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Independiente Medellin (射正2 射偏2) | 1-0 | Atletico Nacional Medellin (射正3 射偏6) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Old-Road-FC-vs-FC-Aston-Villa",
+                "team_url": "https://betsapi.com/r/13556099/Old-Road-FC-vs-FC-Aston-Villa",
+                "cols": [
+                  "Old-Road-FC-vs-FC-Aston-Villa",
+                  "2026-12-07 08:15:01",
+                  "Old Road FC (射正3 射偏3) | 0-1 | FC Aston Villa (射正5 射偏2) | 偵測時間56",
+                  "押數據二(B) FC Aston Villa"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
               {
                 "team": "Moca-FC-vs-Atletico-Vega-Real",
                 "team_url": "https://betsapi.com/r/13557996/Moca-FC-vs-Atletico-Vega-Real",
@@ -5118,6 +5531,27 @@
                 "highlight": ""
               },
               {
+                "team": "Montego-Bay-Utd-vs-Treasure-Be",
+                "team_url": "https://betsapi.com/r/13546066/Montego-Bay-Utd-vs-Treasure-Beach-FC",
+                "cols": [
+                  "Montego-Bay-Utd-vs-Treasure-Be",
+                  "2026-12-07 05:15:02",
+                  "Montego Bay Utd (射正9 射偏5) | 4-0 | Treasure Beach FC (射正2 射偏1) | 偵測時間56",
+                  "押數據二(A) Montego Bay Utd"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Montego Bay Utd (射正9 射偏3) | 4-0 | Treasure Beach FC (射正1 射偏1) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
                 "team": "Bolivar-vs-Club-Aurora",
                 "team_url": "https://betsapi.com/r/13516156/Bolivar-vs-Club-Aurora",
                 "cols": [
@@ -5155,27 +5589,6 @@
                 "cols": [
                   "",
                   "Guabira (射正3 射偏10) | 2-0 | Academia de Balompie Boliviano (射正1 射偏4) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Montego-Bay-Utd-vs-Treasure-Be",
-                "team_url": "https://betsapi.com/r/13546066/Montego-Bay-Utd-vs-Treasure-Beach-FC",
-                "cols": [
-                  "Montego-Bay-Utd-vs-Treasure-Be",
-                  "2026-12-07 05:15:02",
-                  "Montego Bay Utd (射正9 射偏5) | 4-0 | Treasure Beach FC (射正2 射偏1) | 偵測時間56",
-                  "押數據二(A) Montego Bay Utd"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "Montego Bay Utd (射正9 射偏3) | 4-0 | Treasure Beach FC (射正1 射偏1) | 偵測時間45",
                   ""
                 ],
                 "highlight": ""
@@ -5223,27 +5636,6 @@
                 "highlight": ""
               },
               {
-                "team": "AD-Isidro-Metapan-Reserves-vs-",
-                "team_url": "https://betsapi.com/r/13545991/AD-Isidro-Metapan-Reserves-vs-Internacional-Santa-Tecla-Reserves",
-                "cols": [
-                  "AD-Isidro-Metapan-Reserves-vs-",
-                  "2026-12-07 04:20:02",
-                  "AD Isidro Metapan Reserves (射正0 射偏2) | 0-2 | Internacional Santa Tecla Reserves (射正9 射偏3) | 偵測時間59",
-                  "押數據二(B) Internacional Santa Tecla Reserves"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
                 "team": "Deportivo-Cuenca-vs-Delfin-SC",
                 "team_url": "https://betsapi.com/r/13134450/Deportivo-Cuenca-vs-Delfin-SC",
                 "cols": [
@@ -5260,6 +5652,27 @@
                 "cols": [
                   "",
                   "Deportivo Cuenca (射正3 射偏9) | 1-0 | Delfin SC (射正1 射偏4) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "AD-Isidro-Metapan-Reserves-vs-",
+                "team_url": "https://betsapi.com/r/13545991/AD-Isidro-Metapan-Reserves-vs-Internacional-Santa-Tecla-Reserves",
+                "cols": [
+                  "AD-Isidro-Metapan-Reserves-vs-",
+                  "2026-12-07 04:20:02",
+                  "AD Isidro Metapan Reserves (射正0 射偏2) | 0-2 | Internacional Santa Tecla Reserves (射正9 射偏3) | 偵測時間59",
+                  "押數據二(B) Internacional Santa Tecla Reserves"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
                   ""
                 ],
                 "highlight": ""
@@ -5370,27 +5783,6 @@
                 "highlight": ""
               },
               {
-                "team": "Tarxien-Rainbows-FC-vs-Naxxar-",
-                "team_url": "https://betsapi.com/r/13018484/Tarxien-Rainbows-FC-vs-Naxxar-Lions",
-                "cols": [
-                  "Tarxien-Rainbows-FC-vs-Naxxar-",
-                  "2026-12-07 03:20:02",
-                  "Tarxien Rainbows FC (射正1 射偏2) | 0-1 | Naxxar Lions (射正3 射偏5) | 偵測時間58",
-                  "押數據二(B) Naxxar Lions"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
                 "team": "Estoril-vs-Guimaraes",
                 "team_url": "https://betsapi.com/r/12155113/Estoril-vs-Guimaraes",
                 "cols": [
@@ -5454,181 +5846,13 @@
                 "highlight": ""
               },
               {
-                "team": "Gimnastica-de-Torrelavega-vs-C",
-                "team_url": "https://betsapi.com/r/12138234/Gimnastica-de-Torrelavega-vs-Compostela",
+                "team": "Tarxien-Rainbows-FC-vs-Naxxar-",
+                "team_url": "https://betsapi.com/r/13018484/Tarxien-Rainbows-FC-vs-Naxxar-Lions",
                 "cols": [
-                  "Gimnastica-de-Torrelavega-vs-C",
-                  "2026-12-07 03:15:01",
-                  "Gimnastica de Torrelavega (射正2 射偏5) | 0-0 | Compostela (射正3 射偏5) | 偵測時間57",
-                  "押數據二(B) Compostela"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "Gimnastica de Torrelavega (射正2 射偏2) | 0-0 | Compostela (射正3 射偏4) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "PAOK-Salonika-vs-Volos-NFC",
-                "team_url": "https://betsapi.com/r/12256378/PAOK-Salonika-vs-Volos-NFC",
-                "cols": [
-                  "PAOK-Salonika-vs-Volos-NFC",
-                  "2026-12-07 02:50:01",
-                  "PAOK Salonika (射正4 射偏5) | 2-0 | Volos NFC (射正0 射偏5) | 偵測時間60",
-                  "押數據二(A) PAOK Salonika"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Sporting-Gijon-vs-Granada",
-                "team_url": "https://betsapi.com/r/12130460/Sporting-Gijon-vs-Granada",
-                "cols": [
-                  "Sporting-Gijon-vs-Granada",
-                  "2026-12-07 02:50:01",
-                  "Sporting Gijon (射正4 射偏6) | 0-0 | Granada (射正0 射偏3) | 偵測時間60",
-                  "押數據二(A) Sporting Gijon"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "Sporting Gijon (射正4 射偏5) | 0-0 | Granada (射正0 射偏2) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Getafe-vs-Valencia",
-                "team_url": "https://betsapi.com/r/12130936/Getafe-vs-Valencia",
-                "cols": [
-                  "Getafe-vs-Valencia",
-                  "2026-12-07 02:50:01",
-                  "Getafe (射正3 射偏10) | 0-0 | Valencia (射正0 射偏1) | 偵測時間60",
-                  "押數據二(A) Getafe"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Sestao-River-vs-Ourense",
-                "team_url": "https://betsapi.com/r/12138232/Sestao-River-vs-Ourense",
-                "cols": [
-                  "Sestao-River-vs-Ourense",
-                  "2026-12-07 02:45:01",
-                  "Sestao River (射正3 射偏6) | 0-0 | Ourense (射正1 射偏0) | 偵測時間56",
-                  "押數據二(A) Sestao River"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "FC-Fiorentino-vs-SS-San-Giovan",
-                "team_url": "https://betsapi.com/r/13384047/FC-Fiorentino-vs-SS-San-Giovanni",
-                "cols": [
-                  "FC-Fiorentino-vs-SS-San-Giovan",
-                  "2026-12-07 02:45:01",
-                  "FC Fiorentino (射正2 射偏1) | 1-1 | SS San Giovanni (射正4 射偏7) | 偵測時間58",
-                  "押數據二(B) SS San Giovanni"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "FC Fiorentino (射正2 射偏1) | 1-0 | SS San Giovanni (射正3 射偏5) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "AD-Ceuta-FC-vs-Albacete",
-                "team_url": "https://betsapi.com/r/12130465/AD-Ceuta-FC-vs-Albacete",
-                "cols": [
-                  "AD-Ceuta-FC-vs-Albacete",
-                  "2026-12-07 02:45:01",
-                  "AD Ceuta FC (射正0 射偏4) | 0-0 | Albacete (射正5 射偏3) | 偵測時間56",
-                  "押數據二(B) Albacete"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "AD Ceuta FC (射正0 射偏2) | 0-0 | Albacete (射正5 射偏3) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Huesca-vs-Real-Murcia",
-                "team_url": "https://betsapi.com/r/12281003/Huesca-vs-Real-Murcia",
-                "cols": [
-                  "Huesca-vs-Real-Murcia",
-                  "2026-12-07 02:40:01",
-                  "Huesca (射正5 射偏1) | 2-0 | Real Murcia (射正0 射偏3) | 偵測時間58",
-                  "押數據二(A) Huesca"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "CF-Lorca-Deportiva-vs-Deportiv",
-                "team_url": "https://betsapi.com/r/12139235/CF-Lorca-Deportiva-vs-Deportiva-Minera",
-                "cols": [
-                  "CF-Lorca-Deportiva-vs-Deportiv",
-                  "2026-12-07 02:35:01",
-                  "CF Lorca Deportiva (射正4 射偏4) | 0-0 | Deportiva Minera (射正1 射偏2) | 偵測時間60",
-                  "押數據二(A) CF Lorca Deportiva"
+                  "Tarxien-Rainbows-FC-vs-Naxxar-",
+                  "2026-12-07 03:20:02",
+                  "Tarxien Rainbows FC (射正1 射偏2) | 0-1 | Naxxar Lions (射正3 射偏5) | 偵測時間58",
+                  "押數據二(B) Naxxar Lions"
                 ],
                 "highlight": ""
               },
@@ -5654,6 +5878,61 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "Once-Caldas-vs-Independiente-S",
+                "team_url": "https://betsapi.com/r/13537710/Once-Caldas-vs-Independiente-Santa-Fe",
+                "cols": [
+                  "Once-Caldas-vs-Independiente-S",
+                  "2026-12-07 09:05:01",
+                  "Once Caldas (射正3 射偏7) | 0-1 | Independiente Santa Fe (射正5 射偏6) | 偵測時間45",
+                  "押數據二(B) Independiente Santa Fe"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "SV-Caiquetio-vs-SV-River-Plate",
+                "team_url": "https://betsapi.com/r/13558853/SV-Caiquetio-vs-SV-River-Plate",
+                "cols": [
+                  "SV-Caiquetio-vs-SV-River-Plate",
+                  "2026-12-07 09:00:01",
+                  "SV Caiquetio (射正5 射偏5) | 1-0 | SV River Plate (射正0 射偏3) | 偵測時間45",
+                  "押數據二(A) SV Caiquetio"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Diriangen-vs-Real-Esteli",
+                "team_url": "https://betsapi.com/r/13537096/Diriangen-vs-Real-Esteli",
+                "cols": [
+                  "Diriangen-vs-Real-Esteli",
+                  "2026-12-07 09:00:01",
+                  "Diriangen (射正3 射偏4) | 0-0 | Real Esteli (射正1 射偏5) | 偵測時間45",
+                  "押數據二(A) Diriangen"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Independiente-Medellin-vs-Atle",
+                "team_url": "https://betsapi.com/r/13537709/Independiente-Medellin-vs-Atletico-Nacional-Medellin",
+                "cols": [
+                  "Independiente-Medellin-vs-Atle",
+                  "2026-12-07 08:40:01",
+                  "Independiente Medellin (射正2 射偏2) | 1-0 | Atletico Nacional Medellin (射正3 射偏6) | 偵測時間45",
+                  "押數據二(B) Atletico Nacional Medellin"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "San-Luis-Quillota-vs-Deportes-",
+                "team_url": "https://betsapi.com/r/13527307/San-Luis-Quillota-vs-Deportes-Recoleta",
+                "cols": [
+                  "San-Luis-Quillota-vs-Deportes-",
+                  "2026-12-07 08:35:02",
+                  "San Luis Quillota (射正4 射偏9) | 1-1 | Deportes Recoleta (射正1 射偏2) | 偵測時間45",
+                  "押數據二(A) San Luis Quillota"
+                ],
+                "highlight": ""
+              },
               {
                 "team": "Penarol-vs-Liverpool-Montevide",
                 "team_url": "https://betsapi.com/r/13522831/Penarol-vs-Liverpool-Montevideo",
@@ -5688,17 +5967,6 @@
                 "highlight": ""
               },
               {
-                "team": "Tlapa-Mazatecochco-vs-Zapata",
-                "team_url": "https://betsapi.com/r/13558686/Tlapa-Mazatecochco-vs-Zapata",
-                "cols": [
-                  "Tlapa-Mazatecochco-vs-Zapata",
-                  "2026-12-07 06:15:01",
-                  "Tlapa Mazatecochco (射正0 射偏1) | 0-1 | Zapata (射正4 射偏6) | 偵測時間45",
-                  "押數據二(B) Zapata"
-                ],
-                "highlight": ""
-              },
-              {
                 "team": "Fuerte-San-Francisco-(W)-vs-In",
                 "team_url": "https://betsapi.com/r/13558389/Fuerte-San-Francisco-(W)-vs-Internacional-Santa-Tecla-(W)",
                 "cols": [
@@ -5710,13 +5978,13 @@
                 "highlight": ""
               },
               {
-                "team": "CEFOR-Chiapas-vs-Felinos-48-AC",
-                "team_url": "https://betsapi.com/r/13558802/CEFOR-Chiapas-vs-Felinos-48-AC",
+                "team": "Tlapa-Mazatecochco-vs-Zapata",
+                "team_url": "https://betsapi.com/r/13558686/Tlapa-Mazatecochco-vs-Zapata",
                 "cols": [
-                  "CEFOR-Chiapas-vs-Felinos-48-AC",
-                  "2026-12-07 06:10:01",
-                  "CEFOR Chiapas (射正8 射偏6) | 3-0 | Felinos 48 AC (射正2 射偏8) | 偵測時間45",
-                  "押數據二(A) CEFOR Chiapas"
+                  "Tlapa-Mazatecochco-vs-Zapata",
+                  "2026-12-07 06:15:01",
+                  "Tlapa Mazatecochco (射正0 射偏1) | 0-1 | Zapata (射正4 射偏6) | 偵測時間45",
+                  "押數據二(B) Zapata"
                 ],
                 "highlight": ""
               },
@@ -5728,6 +5996,17 @@
                   "2026-12-07 06:10:01",
                   "Celaya Linces (射正3 射偏6) | 1-0 | Cajeteros Celaya (射正4 射偏12) | 偵測時間45",
                   "押數據二(B) Cajeteros Celaya"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "CEFOR-Chiapas-vs-Felinos-48-AC",
+                "team_url": "https://betsapi.com/r/13558802/CEFOR-Chiapas-vs-Felinos-48-AC",
+                "cols": [
+                  "CEFOR-Chiapas-vs-Felinos-48-AC",
+                  "2026-12-07 06:10:01",
+                  "CEFOR Chiapas (射正8 射偏6) | 3-0 | Felinos 48 AC (射正2 射偏8) | 偵測時間45",
+                  "押數據二(A) CEFOR Chiapas"
                 ],
                 "highlight": ""
               },
@@ -5908,6 +6187,17 @@
                 "highlight": ""
               },
               {
+                "team": "AC-Horsens-vs-FC-Copenhagen",
+                "team_url": "https://betsapi.com/r/11991350/AC-Horsens-vs-FC-Copenhagen",
+                "cols": [
+                  "AC-Horsens-vs-FC-Copenhagen",
+                  "2026-12-07 02:05:01",
+                  "AC Horsens (射正2 射偏2) | 1-1 | FC Copenhagen (射正6 射偏6) | 偵測時間45",
+                  "押數據二(B) FC Copenhagen"
+                ],
+                "highlight": ""
+              },
+              {
                 "team": "Dinamo-Zagreb-vs-NK-Osijek",
                 "team_url": "https://betsapi.com/r/11988061/Dinamo-Zagreb-vs-NK-Osijek",
                 "cols": [
@@ -5926,17 +6216,6 @@
                   "2026-12-07 02:05:01",
                   "Banik Ostrava (射正1 射偏1) | 0-0 | Hradec Kralove (射正3 射偏4) | 偵測時間45",
                   "押數據二(B) Hradec Kralove"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "AC-Horsens-vs-FC-Copenhagen",
-                "team_url": "https://betsapi.com/r/11991350/AC-Horsens-vs-FC-Copenhagen",
-                "cols": [
-                  "AC-Horsens-vs-FC-Copenhagen",
-                  "2026-12-07 02:05:01",
-                  "AC Horsens (射正2 射偏2) | 1-1 | FC Copenhagen (射正6 射偏6) | 偵測時間45",
-                  "押數據二(B) FC Copenhagen"
                 ],
                 "highlight": ""
               },
@@ -5963,13 +6242,13 @@
                 "highlight": ""
               },
               {
-                "team": "Scafatese-vs-Casarano",
-                "team_url": "https://betsapi.com/r/12332096/Scafatese-vs-Casarano",
+                "team": "Reus-FC-Reddis-vs-UD-Barbastro",
+                "team_url": "https://betsapi.com/r/12139833/Reus-FC-Reddis-vs-UD-Barbastro",
                 "cols": [
-                  "Scafatese-vs-Casarano",
+                  "Reus-FC-Reddis-vs-UD-Barbastro",
                   "2026-12-07 01:35:01",
-                  "Scafatese (射正3 射偏5) | 0-0 | Casarano (射正0 射偏3) | 偵測時間45",
-                  "押數據二(A) Scafatese"
+                  "Reus FC Reddis (射正1 射偏4) | 1-1 | UD Barbastro (射正3 射偏3) | 偵測時間45",
+                  "押數據二(B) UD Barbastro"
                 ],
                 "highlight": ""
               },
@@ -5985,17 +6264,6 @@
                 "highlight": ""
               },
               {
-                "team": "Reus-FC-Reddis-vs-UD-Barbastro",
-                "team_url": "https://betsapi.com/r/12139833/Reus-FC-Reddis-vs-UD-Barbastro",
-                "cols": [
-                  "Reus-FC-Reddis-vs-UD-Barbastro",
-                  "2026-12-07 01:35:01",
-                  "Reus FC Reddis (射正1 射偏4) | 1-1 | UD Barbastro (射正3 射偏3) | 偵測時間45",
-                  "押數據二(B) UD Barbastro"
-                ],
-                "highlight": ""
-              },
-              {
                 "team": "Lecco-vs-A.C.-Ospitaletto",
                 "team_url": "https://betsapi.com/r/12331042/Lecco-vs-A.C.-Ospitaletto",
                 "cols": [
@@ -6003,6 +6271,17 @@
                   "2026-12-07 01:35:01",
                   "Lecco (射正2 射偏3) | 1-1 | A.C. Ospitaletto (射正3 射偏9) | 偵測時間45",
                   "押數據二(B) A.C. Ospitaletto"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Scafatese-vs-Casarano",
+                "team_url": "https://betsapi.com/r/12332096/Scafatese-vs-Casarano",
+                "cols": [
+                  "Scafatese-vs-Casarano",
+                  "2026-12-07 01:35:01",
+                  "Scafatese (射正3 射偏5) | 0-0 | Casarano (射正0 射偏3) | 偵測時間45",
+                  "押數據二(A) Scafatese"
                 ],
                 "highlight": ""
               },
@@ -6038,67 +6317,12 @@
                   "押數據二(A) Rennes"
                 ],
                 "highlight": ""
-              },
-              {
-                "team": "Bullas-Deportivo-vs-Atletico-S",
-                "team_url": "https://betsapi.com/r/12400188/Bullas-Deportivo-vs-Atletico-Santa-Cruz",
-                "cols": [
-                  "Bullas-Deportivo-vs-Atletico-S",
-                  "2026-12-07 01:05:01",
-                  "Bullas Deportivo (射正2 射偏2) | 1-1 | Atletico Santa Cruz (射正4 射偏3) | 偵測時間45",
-                  "押數據二(B) Atletico Santa Cruz"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Real-Bamako-vs-CS-Sfaxien",
-                "team_url": "https://betsapi.com/r/13374335/Real-Bamako-vs-CS-Sfaxien",
-                "cols": [
-                  "Real-Bamako-vs-CS-Sfaxien",
-                  "2026-12-07 01:05:01",
-                  "Real Bamako (射正1 射偏13) | 1-2 | CS Sfaxien (射正5 射偏4) | 偵測時間45",
-                  "押數據二(B) CS Sfaxien"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Wiliete-SC-vs-Petro-Luanda",
-                "team_url": "https://betsapi.com/r/13375087/Wiliete-SC-vs-Petro-Luanda",
-                "cols": [
-                  "Wiliete-SC-vs-Petro-Luanda",
-                  "2026-12-07 01:05:01",
-                  "Wiliete SC (射正1 射偏1) | 0-1 | Petro Luanda (射正5 射偏4) | 偵測時間45",
-                  "押數據二(B) Petro Luanda"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Horoya-vs-Pyramids-FC",
-                "team_url": "https://betsapi.com/r/13376016/Horoya-vs-Pyramids-FC",
-                "cols": [
-                  "Horoya-vs-Pyramids-FC",
-                  "2026-12-07 01:05:01",
-                  "Horoya (射正1 射偏3) | 0-1 | Pyramids FC (射正3 射偏4) | 偵測時間45",
-                  "押數據二(B) Pyramids FC"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Vojvodina-vs-FK-Novi-Pazar",
-                "team_url": "https://betsapi.com/r/12037568/Vojvodina-vs-FK-Novi-Pazar",
-                "cols": [
-                  "Vojvodina-vs-FK-Novi-Pazar",
-                  "2026-12-07 01:05:01",
-                  "Vojvodina (射正6 射偏7) | 1-1 | FK Novi Pazar (射正1 射偏0) | 偵測時間45",
-                  "押數據二(A) Vojvodina"
-                ],
-                "highlight": ""
               }
             ],
             "total": 40
           }
         ],
-        "scraped_at": "23:31:31"
+        "scraped_at": "05:48:00"
       },
       "數據三": {
         "url": "https://sports.icux.xyz/football/index9.php?t=4",
@@ -6138,7 +6362,7 @@
             "total": 1
           }
         ],
-        "scraped_at": "23:31:33"
+        "scraped_at": "05:48:02"
       }
     }
   }
