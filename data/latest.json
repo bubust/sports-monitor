@@ -1,15 +1,15 @@
 {
   "status": "正常",
   "error": "",
-  "updated_at": "2026-12-22 20:56:50",
+  "updated_at": "2026-12-23 01:01:16",
   "data": {
-    "timestamp": "2026-12-22 20:56:50",
+    "timestamp": "2026-12-23 01:01:16",
     "strategies": {
       "獨贏一": {
         "url": "https://sports.icux.xyz/football/index1.php?t=21",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "20:56:52"
+        "scraped_at": "01:01:18"
       },
       "獨贏二": {
         "url": "https://sports.icux.xyz/football/index1.php?t=6",
@@ -24,6 +24,27 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "Sporting-vs-Estoril",
+                "team_url": "https://betsapi.com/r/12155076/Sporting-vs-Estoril",
+                "cols": [
+                  "Sporting-vs-Estoril",
+                  "2026-12-23 06:15:02",
+                  "Sporting (射正8 射偏5) | 2-1 | Estoril (射正2 射偏4) | 偵測時間58",
+                  "押獨贏二(A) Sporting"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
               {
                 "team": "Luton-vs-Crystal-Palace-U21",
                 "team_url": "https://betsapi.com/r/13513259/Luton-vs-Crystal-Palace-U21",
@@ -109,7 +130,7 @@
                 "highlight": ""
               }
             ],
-            "total": 4
+            "total": 5
           },
           {
             "title": "參考",
@@ -146,12 +167,108 @@
             "total": 2
           }
         ],
-        "scraped_at": "20:56:54"
+        "scraped_at": "01:01:20"
       },
       "大分二": {
         "url": "https://sports.icux.xyz/football/index3.php?t=2",
         "update_info": "更新59",
         "sections": [
+          {
+            "title": "陳庚溥",
+            "headers": [
+              "即時大小 60 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "Sporting-vs-Estoril",
+                "team_url": "https://betsapi.com/r/12155076/Sporting-vs-Estoril",
+                "cols": [
+                  "Sporting-vs-Estoril",
+                  "2026-12-23 06:15:02",
+                  "Sporting (射正8 射偏5) | 2-1 | Estoril (射正2 射偏4) | 偵測時間58",
+                  "押大分二"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Cheshunt-vs-Wingate-&-Finchley",
+                "team_url": "https://betsapi.com/r/13633504/Cheshunt-vs-Wingate-&-Finchley",
+                "cols": [
+                  "Cheshunt-vs-Wingate-&-Finchley",
+                  "2026-12-23 05:10:01",
+                  "Cheshunt (射正3 射偏4) | 2-2 | Wingate & Finchley (射正3 射偏1) | 偵測時間59",
+                  "押大分二"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Taunton-Town-vs-Frome-Town",
+                "team_url": "https://betsapi.com/r/13548737/Taunton-Town-vs-Frome-Town",
+                "cols": [
+                  "Taunton-Town-vs-Frome-Town",
+                  "2026-12-23 05:05:02",
+                  "Taunton Town (射正3 射偏1) | 2-1 | Frome Town (射正3 射偏3) | 偵測時間58",
+                  "押大分二"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Portadown-Reserves-vs-Colerain",
+                "team_url": "https://betsapi.com/r/13633754/Portadown-Reserves-vs-Coleraine-Reserves",
+                "cols": [
+                  "Portadown-Reserves-vs-Colerain",
+                  "2026-12-23 05:00:01",
+                  "Portadown Reserves (射正3 射偏0) | 1-2 | Coleraine Reserves (射正7 射偏7) | 偵測時間57",
+                  "押大分二"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Portadown Reserves (射正1 射偏0) | 1-2 | Coleraine Reserves (射正7 射偏7) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 4
+          },
           {
             "title": "參考",
             "headers": [
@@ -176,7 +293,7 @@
             "total": 1
           }
         ],
-        "scraped_at": "20:56:55"
+        "scraped_at": "01:01:21"
       },
       "大分三": {
         "url": "https://sports.icux.xyz/football/index3.php?t=3",
@@ -334,7 +451,7 @@
             "total": 2
           }
         ],
-        "scraped_at": "20:56:57"
+        "scraped_at": "01:01:23"
       },
       "策略一": {
         "url": "https://sports.icux.xyz/football/index5.php?t=6",
@@ -397,7 +514,7 @@
             "total": 1
           }
         ],
-        "scraped_at": "20:56:59"
+        "scraped_at": "01:01:25"
       },
       "策略二": {
         "url": "https://sports.icux.xyz/football/index5.php?t=2",
@@ -412,6 +529,27 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "Mansfield-vs-Leyton-Orient",
+                "team_url": "https://betsapi.com/r/13574467/Mansfield-vs-Leyton-Orient",
+                "cols": [
+                  "Mansfield-vs-Leyton-Orient",
+                  "2026-12-23 05:00:01",
+                  "Mansfield (射正5 射偏4) | 1-0 | Leyton Orient (射正0 射偏5) | 偵測時間58",
+                  "押策略二(A) Mansfield"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
               {
                 "team": "Kiko-FC-vs-Futur-Foot",
                 "team_url": "https://betsapi.com/r/13633532/Kiko-FC-vs-Futur-Foot",
@@ -476,7 +614,7 @@
                 "highlight": ""
               }
             ],
-            "total": 3
+            "total": 4
           },
           {
             "title": "參考",
@@ -513,7 +651,7 @@
             "total": 2
           }
         ],
-        "scraped_at": "20:57:00"
+        "scraped_at": "01:01:26"
       },
       "策略四": {
         "url": "https://sports.icux.xyz/football/index7.php?t=0",
@@ -576,7 +714,7 @@
             "total": 1
           }
         ],
-        "scraped_at": "20:57:02"
+        "scraped_at": "01:01:28"
       },
       "策略五": {
         "url": "https://sports.icux.xyz/football/index7.php?t=2",
@@ -591,6 +729,48 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "Sporting-vs-Estoril",
+                "team_url": "https://betsapi.com/r/12155076/Sporting-vs-Estoril",
+                "cols": [
+                  "Sporting-vs-Estoril",
+                  "2026-12-23 06:15:02",
+                  "Sporting (射正8 射偏5) | 2-1 | Estoril (射正2 射偏4) | 偵測時間58",
+                  "押策略五(A) Sporting"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Sporting (射正3 射偏4) | 0-1 | Estoril (射正2 射偏3) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Portadown-Reserves-vs-Colerain",
+                "team_url": "https://betsapi.com/r/13633754/Portadown-Reserves-vs-Coleraine-Reserves",
+                "cols": [
+                  "Portadown-Reserves-vs-Colerain",
+                  "2026-12-23 05:00:01",
+                  "Portadown Reserves (射正3 射偏0) | 1-2 | Coleraine Reserves (射正7 射偏7) | 偵測時間57",
+                  "押策略五(B) Coleraine Reserves"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Portadown Reserves (射正1 射偏0) | 1-2 | Coleraine Reserves (射正7 射偏7) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
               {
                 "team": "CR-Belouizdad-vs-JS-Kabylie",
                 "team_url": "https://betsapi.com/r/13196461/CR-Belouizdad-vs-JS-Kabylie",
@@ -739,7 +919,7 @@
                 "highlight": ""
               }
             ],
-            "total": 7
+            "total": 9
           },
           {
             "title": "參考",
@@ -750,6 +930,17 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "Sporting-vs-Estoril",
+                "team_url": "https://betsapi.com/r/12155076/Sporting-vs-Estoril",
+                "cols": [
+                  "Sporting-vs-Estoril",
+                  "2026-12-23 06:00:01",
+                  "Sporting (射正3 射偏4) | 0-1 | Estoril (射正2 射偏3) | 偵測時間45",
+                  "押策略五(A) Sporting"
+                ],
+                "highlight": ""
+              },
               {
                 "team": "Portadown-Reserves-vs-Colerain",
                 "team_url": "https://betsapi.com/r/13633754/Portadown-Reserves-vs-Coleraine-Reserves",
@@ -817,16 +1008,16 @@
                 "highlight": ""
               }
             ],
-            "total": 6
+            "total": 7
           }
         ],
-        "scraped_at": "20:57:03"
+        "scraped_at": "01:01:30"
       },
       "隊伍三": {
         "url": "https://sports.icux.xyz/football/index7.php?t=4",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "20:57:05"
+        "scraped_at": "01:01:32"
       },
       "數據一": {
         "url": "https://sports.icux.xyz/football/index9.php?t=0",
@@ -900,7 +1091,7 @@
             "total": 2
           }
         ],
-        "scraped_at": "20:57:07"
+        "scraped_at": "01:01:34"
       },
       "數據二": {
         "url": "https://sports.icux.xyz/football/index9.php?t=2",
@@ -915,6 +1106,90 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "Sporting-vs-Estoril",
+                "team_url": "https://betsapi.com/r/12155076/Sporting-vs-Estoril",
+                "cols": [
+                  "Sporting-vs-Estoril",
+                  "2026-12-23 06:15:02",
+                  "Sporting (射正8 射偏5) | 2-1 | Estoril (射正2 射偏4) | 偵測時間58",
+                  "押數據二(A) Sporting"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Sporting (射正3 射偏4) | 0-1 | Estoril (射正2 射偏3) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Inter-Milan-vs-Lazio",
+                "team_url": "https://betsapi.com/r/13256403/Inter-Milan-vs-Lazio",
+                "cols": [
+                  "Inter-Milan-vs-Lazio",
+                  "2026-12-23 05:20:01",
+                  "Inter Milan (射正1 射偏8) | 0-2 | Lazio (射正5 射偏8) | 偵測時間58",
+                  "押數據二(B) Lazio"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Mansfield-vs-Leyton-Orient",
+                "team_url": "https://betsapi.com/r/13574467/Mansfield-vs-Leyton-Orient",
+                "cols": [
+                  "Mansfield-vs-Leyton-Orient",
+                  "2026-12-23 05:00:01",
+                  "Mansfield (射正5 射偏4) | 1-0 | Leyton Orient (射正0 射偏5) | 偵測時間58",
+                  "押數據二(A) Mansfield"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Mansfield (射正5 射偏3) | 1-0 | Leyton Orient (射正0 射偏3) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Portadown-Reserves-vs-Colerain",
+                "team_url": "https://betsapi.com/r/13633754/Portadown-Reserves-vs-Coleraine-Reserves",
+                "cols": [
+                  "Portadown-Reserves-vs-Colerain",
+                  "2026-12-23 05:00:01",
+                  "Portadown Reserves (射正3 射偏0) | 1-2 | Coleraine Reserves (射正7 射偏7) | 偵測時間57",
+                  "押數據二(B) Coleraine Reserves"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Portadown Reserves (射正1 射偏0) | 1-2 | Coleraine Reserves (射正7 射偏7) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
               {
                 "team": "CR-Belouizdad-vs-JS-Kabylie",
                 "team_url": "https://betsapi.com/r/13196461/CR-Belouizdad-vs-JS-Kabylie",
@@ -1105,7 +1380,7 @@
                 "highlight": ""
               }
             ],
-            "total": 9
+            "total": 13
           },
           {
             "title": "參考",
@@ -1116,6 +1391,17 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "Sporting-vs-Estoril",
+                "team_url": "https://betsapi.com/r/12155076/Sporting-vs-Estoril",
+                "cols": [
+                  "Sporting-vs-Estoril",
+                  "2026-12-23 06:00:01",
+                  "Sporting (射正3 射偏4) | 0-1 | Estoril (射正2 射偏3) | 偵測時間45",
+                  "押數據二(A) Sporting"
+                ],
+                "highlight": ""
+              },
               {
                 "team": "Taunton-Town-vs-Frome-Town",
                 "team_url": "https://betsapi.com/r/13548737/Taunton-Town-vs-Frome-Town",
@@ -1205,16 +1491,16 @@
                 "highlight": ""
               }
             ],
-            "total": 8
+            "total": 9
           }
         ],
-        "scraped_at": "20:57:08"
+        "scraped_at": "01:01:36"
       },
       "數據三": {
         "url": "https://sports.icux.xyz/football/index9.php?t=4",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "20:57:10"
+        "scraped_at": "01:01:37"
       }
     }
   }
