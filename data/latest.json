@@ -1,37 +1,43 @@
 {
   "status": "正常",
   "error": "",
-  "updated_at": "2026-12-25 15:25:19",
+  "updated_at": "2026-12-25 20:44:40",
   "data": {
-    "timestamp": "2026-12-25 15:25:19",
+    "timestamp": "2026-12-25 20:44:40",
     "strategies": {
       "獨贏一": {
         "url": "https://sports.icux.xyz/football/index1.php?t=21",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "15:25:21"
+        "scraped_at": "20:44:42"
       },
       "獨贏二": {
         "url": "https://sports.icux.xyz/football/index1.php?t=6",
+        "update_info": "更新59",
+        "sections": [],
+        "scraped_at": "20:44:43"
+      },
+      "大分二": {
+        "url": "https://sports.icux.xyz/football/index3.php?t=2",
         "update_info": "更新59",
         "sections": [
           {
             "title": "陳庚溥",
             "headers": [
-              "即時隊伍 60 (Min)",
+              "即時大小 60 (Min)",
               "時間",
               "數據",
               "參考"
             ],
             "matches": [
               {
-                "team": "ESM-Kolea-vs-JSM-Tiaret",
-                "team_url": "https://betsapi.com/r/13618548/ESM-Kolea-vs-JSM-Tiaret",
+                "team": "Al-Tadamun-Buri-vs-Al-Shabab-M",
+                "team_url": "https://betsapi.com/r/13477556/Al-Tadamun-Buri-vs-Al-Shabab-Manama",
                 "cols": [
-                  "ESM-Kolea-vs-JSM-Tiaret",
-                  "2026-12-25 23:20:02",
-                  "ESM Kolea (射正5 射偏6) | 1-0 | JSM Tiaret (射正1 射偏3) | 偵測時間58",
-                  "押獨贏二(A) ESM Kolea"
+                  "Al-Tadamun-Buri-vs-Al-Shabab-M",
+                  "2026-12-26 01:45:02",
+                  "Al Tadamun Buri (射正2 射偏2) | 0-3 | Al Shabab Manama (射正6 射偏2) | 偵測時間57",
+                  "押大分二"
                 ],
                 "highlight": ""
               },
@@ -46,13 +52,13 @@
                 "highlight": ""
               },
               {
-                "team": "USM-Blida-vs-MC-El-Bayadh",
-                "team_url": "https://betsapi.com/r/13618531/USM-Blida-vs-MC-El-Bayadh",
+                "team": "Baish-vs-Al-Safa",
+                "team_url": "https://betsapi.com/r/13638251/Baish-vs-Al-Safa",
                 "cols": [
-                  "USM-Blida-vs-MC-El-Bayadh",
-                  "2026-12-25 23:20:02",
-                  "USM Blida (射正10 射偏2) | 2-0 | MC El Bayadh (射正0 射偏1) | 偵測時間60",
-                  "押獨贏二(A) USM Blida"
+                  "Baish-vs-Al-Safa",
+                  "2026-12-26 01:40:01",
+                  "Baish (射正5 射偏2) | 3-2 | Al Safa (射正5 射偏3) | 偵測時間57",
+                  "押大分二"
                 ],
                 "highlight": ""
               },
@@ -61,504 +67,294 @@
                 "team_url": "",
                 "cols": [
                   "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "GC-Mascara-vs-JRB-Taghit",
-                "team_url": "https://betsapi.com/r/13618528/GC-Mascara-vs-JRB-Taghit",
-                "cols": [
-                  "GC-Mascara-vs-JRB-Taghit",
-                  "2026-12-25 23:20:02",
-                  "GC Mascara (射正4 射偏6) | 3-0 | JRB Taghit (射正1 射偏3) | 偵測時間57",
-                  "押獨贏二(A) GC Mascara"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "GC Mascara (射正3 射偏4) | 2-0 | JRB Taghit (射正0 射偏3) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "JSM-Skikda-vs-MO-Constantine",
-                "team_url": "https://betsapi.com/r/13618553/JSM-Skikda-vs-MO-Constantine",
-                "cols": [
-                  "JSM-Skikda-vs-MO-Constantine",
-                  "2026-12-25 23:15:02",
-                  "JSM Skikda (射正3 射偏5) | 1-0 | MO Constantine (射正1 射偏3) | 偵測時間56",
-                  "押獨贏二(A) JSM Skikda"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "JSM Skikda (射正3 射偏5) | 1-0 | MO Constantine (射正1 射偏3) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Al-Shabab-Seeb-vs-Majees",
-                "team_url": "https://betsapi.com/r/13554372/Al-Shabab-Seeb-vs-Majees",
-                "cols": [
-                  "Al-Shabab-Seeb-vs-Majees",
-                  "2026-12-25 22:05:01",
-                  "Al Shabab Seeb (射正5 射偏6) | 2-0 | Majees (射正1 射偏4) | 偵測時間59",
-                  "押獨贏二(A) Al Shabab Seeb"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "Al Shabab Seeb (射正4 射偏4) | 2-0 | Majees (射正1 射偏2) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Al-Jazira-SC-vs-Al-Dhafra-SCC",
-                "team_url": "https://betsapi.com/r/13223254/Al-Jazira-SC-vs-Al-Dhafra-SCC",
-                "cols": [
-                  "Al-Jazira-SC-vs-Al-Dhafra-SCC",
-                  "2026-12-25 22:05:01",
-                  "Al Jazira SC (射正4 射偏15) | 2-0 | Al Dhafra SCC (射正1 射偏2) | 偵測時間56",
-                  "押獨贏二(A) Al Jazira SC"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "Al Jazira SC (射正4 射偏11) | 2-0 | Al Dhafra SCC (射正1 射偏2) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Dayrout-vs-Tersana-SC",
-                "team_url": "https://betsapi.com/r/12328045/Dayrout-vs-Tersana-SC",
-                "cols": [
-                  "Dayrout-vs-Tersana-SC",
-                  "2026-12-25 22:00:02",
-                  "Dayrout (射正1 射偏3) | 0-2 | Tersana SC (射正5 射偏10) | 偵測時間59",
-                  "押獨贏二(B) Tersana SC"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "Dayrout (射正0 射偏2) | 0-2 | Tersana SC (射正5 射偏9) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Maccabi-Netanya-vs-Hapoel-Kfar",
-                "team_url": "https://betsapi.com/r/13378037/Maccabi-Netanya-vs-Hapoel-Kfar-Saba",
-                "cols": [
-                  "Maccabi-Netanya-vs-Hapoel-Kfar",
-                  "2026-12-25 21:20:01",
-                  "Maccabi Netanya (射正5 射偏9) | 2-0 | Hapoel Kfar Saba (射正2 射偏4) | 偵測時間60",
-                  "押獨贏二(A) Maccabi Netanya"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "Maccabi Netanya (射正3 射偏9) | 1-0 | Hapoel Kfar Saba (射正1 射偏3) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Hapoel-Bnei-Sakhnin-U19-vs-Mac",
-                "team_url": "https://betsapi.com/r/13647705/Hapoel-Bnei-Sakhnin-U19-vs-Maccabi-Tzur-Shalom-U19",
-                "cols": [
-                  "Hapoel-Bnei-Sakhnin-U19-vs-Mac",
-                  "2026-12-25 20:35:01",
-                  "Hapoel Bnei Sakhnin U19 (射正4 射偏8) | 1-0 | Maccabi Tzur Shalom U19 (射正0 射偏1) | 偵測時間58",
-                  "押獨贏二(A) Hapoel Bnei Sakhnin U19"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "Hapoel Bnei Sakhnin U19 (射正4 射偏7) | 1-0 | Maccabi Tzur Shalom U19 (射正0 射偏1) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Hapoel-Hod-Hasharon-vs-Hakoah-",
-                "team_url": "https://betsapi.com/r/13645668/Hapoel-Hod-Hasharon-vs-Hakoah-Amidar-Ramat-Gan",
-                "cols": [
-                  "Hapoel-Hod-Hasharon-vs-Hakoah-",
-                  "2026-12-25 20:15:01",
-                  "Hapoel Hod Hasharon (射正7 射偏5) | 3-0 | Hakoah Amidar Ramat Gan (射正1 射偏3) | 偵測時間58",
-                  "押獨贏二(A) Hapoel Hod Hasharon"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "Hapoel Hod Hasharon (射正6 射偏3) | 3-0 | Hakoah Amidar Ramat Gan (射正0 射偏1) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "St.-James-Swifts-vs-Dunmurry-Y",
-                "team_url": "https://betsapi.com/r/13648182/St.-James-Swifts-vs-Dunmurry-YM",
-                "cols": [
-                  "St.-James-Swifts-vs-Dunmurry-Y",
-                  "2026-12-25 20:00:02",
-                  "St. James Swifts (射正7 射偏4) | 1-0 | Dunmurry YM (射正1 射偏2) | 偵測時間58",
-                  "押獨贏二(A) St. James Swifts"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "St. James Swifts (射正5 射偏2) | 1-0 | Dunmurry YM (射正0 射偏1) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Beitar-Kfar-Saba-vs-Hapoel-Kir",
-                "team_url": "https://betsapi.com/r/13642911/Beitar-Kfar-Saba-vs-Hapoel-Kiryat-Ono",
-                "cols": [
-                  "Beitar-Kfar-Saba-vs-Hapoel-Kir",
-                  "2026-12-25 03:30:01",
-                  "Beitar Kfar Saba (射正1 射偏2) | 0-2 | Hapoel Kiryat Ono (射正6 射偏5) | 偵測時間59",
-                  "押獨贏二(B) Hapoel Kiryat Ono"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "Beitar Kfar Saba (射正1 射偏2) | 0-2 | Hapoel Kiryat Ono (射正5 射偏5) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Besiktas-vs-Eskisehirspor",
-                "team_url": "https://betsapi.com/r/13553952/Besiktas-vs-Eskisehirspor",
-                "cols": [
-                  "Besiktas-vs-Eskisehirspor",
-                  "2026-12-25 02:45:01",
-                  "Besiktas (射正7 射偏13) | 2-0 | Eskisehirspor (射正0 射偏1) | 偵測時間57",
-                  "押獨贏二(A) Besiktas"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "Besiktas (射正5 射偏8) | 2-0 | Eskisehirspor (射正0 射偏1) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Al-Kuwait-SC-vs-Al-Fahaheel-SC",
-                "team_url": "https://betsapi.com/r/13584347/Al-Kuwait-SC-vs-Al-Fahaheel-SC",
-                "cols": [
-                  "Al-Kuwait-SC-vs-Al-Fahaheel-SC",
-                  "2026-12-25 02:05:01",
-                  "Al Kuwait SC (射正4 射偏5) | 2-0 | Al Fahaheel SC (射正1 射偏4) | 偵測時間60",
-                  "押獨贏二(A) Al Kuwait SC"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "AS-Bakaridjan-vs-CS-Bamako",
-                "team_url": "https://betsapi.com/r/13644267/AS-Bakaridjan-vs-CS-Bamako",
-                "cols": [
-                  "AS-Bakaridjan-vs-CS-Bamako",
-                  "2026-12-25 01:15:01",
-                  "AS Bakaridjan (射正3 射偏6) | 2-0 | CS Bamako (射正1 射偏3) | 偵測時間56",
-                  "押獨贏二(A) AS Bakaridjan"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
+                  "Baish (射正4 射偏2) | 2-2 | Al Safa (射正5 射偏3) | 偵測時間45",
                   ""
                 ],
                 "highlight": ""
               }
             ],
-            "total": 15
+            "total": 2
           },
           {
             "title": "參考",
             "headers": [
-              "即時隊伍 45 (Min)",
+              "即時大小 45 (Min)",
               "時間",
               "數據",
               "參考"
             ],
             "matches": [
               {
-                "team": "GC-Mascara-vs-JRB-Taghit",
-                "team_url": "https://betsapi.com/r/13618528/GC-Mascara-vs-JRB-Taghit",
+                "team": "Baish-vs-Al-Safa",
+                "team_url": "https://betsapi.com/r/13638251/Baish-vs-Al-Safa",
                 "cols": [
-                  "GC-Mascara-vs-JRB-Taghit",
-                  "2026-12-25 23:05:01",
-                  "GC Mascara (射正3 射偏4) | 2-0 | JRB Taghit (射正0 射偏3) | 偵測時間45",
-                  "押獨贏二(A) GC Mascara"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "JSM-Skikda-vs-MO-Constantine",
-                "team_url": "https://betsapi.com/r/13618553/JSM-Skikda-vs-MO-Constantine",
-                "cols": [
-                  "JSM-Skikda-vs-MO-Constantine",
-                  "2026-12-25 23:00:02",
-                  "JSM Skikda (射正3 射偏5) | 1-0 | MO Constantine (射正1 射偏3) | 偵測時間45",
-                  "押獨贏二(A) JSM Skikda"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Al-Shabab-Seeb-vs-Majees",
-                "team_url": "https://betsapi.com/r/13554372/Al-Shabab-Seeb-vs-Majees",
-                "cols": [
-                  "Al-Shabab-Seeb-vs-Majees",
-                  "2026-12-25 21:50:02",
-                  "Al Shabab Seeb (射正4 射偏4) | 2-0 | Majees (射正1 射偏2) | 偵測時間45",
-                  "押獨贏二(A) Al Shabab Seeb"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Al-Jazira-SC-vs-Al-Dhafra-SCC",
-                "team_url": "https://betsapi.com/r/13223254/Al-Jazira-SC-vs-Al-Dhafra-SCC",
-                "cols": [
-                  "Al-Jazira-SC-vs-Al-Dhafra-SCC",
-                  "2026-12-25 21:50:02",
-                  "Al Jazira SC (射正4 射偏11) | 2-0 | Al Dhafra SCC (射正1 射偏2) | 偵測時間45",
-                  "押獨贏二(A) Al Jazira SC"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Dayrout-vs-Tersana-SC",
-                "team_url": "https://betsapi.com/r/12328045/Dayrout-vs-Tersana-SC",
-                "cols": [
-                  "Dayrout-vs-Tersana-SC",
-                  "2026-12-25 21:45:01",
-                  "Dayrout (射正0 射偏2) | 0-2 | Tersana SC (射正5 射偏9) | 偵測時間45",
-                  "押獨贏二(B) Tersana SC"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Maccabi-Netanya-vs-Hapoel-Kfar",
-                "team_url": "https://betsapi.com/r/13378037/Maccabi-Netanya-vs-Hapoel-Kfar-Saba",
-                "cols": [
-                  "Maccabi-Netanya-vs-Hapoel-Kfar",
-                  "2026-12-25 21:05:01",
-                  "Maccabi Netanya (射正3 射偏9) | 1-0 | Hapoel Kfar Saba (射正1 射偏3) | 偵測時間45",
-                  "押獨贏二(A) Maccabi Netanya"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Hapoel-Daliyat-Al-Karmel-vs-Ha",
-                "team_url": "https://betsapi.com/r/13647090/Hapoel-Daliyat-Al-Karmel-vs-Hapoel-Bnei-Arrara-Ara",
-                "cols": [
-                  "Hapoel-Daliyat-Al-Karmel-vs-Ha",
-                  "2026-12-25 20:45:02",
-                  "Hapoel Daliyat Al-Karmel (射正3 射偏3) | 2-0 | Hapoel Bnei Arrara Ara (射正0 射偏2) | 偵測時間45",
-                  "押獨贏二(A) Hapoel Daliyat Al-Karmel"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Hapoel-Bnei-Sakhnin-U19-vs-Mac",
-                "team_url": "https://betsapi.com/r/13647705/Hapoel-Bnei-Sakhnin-U19-vs-Maccabi-Tzur-Shalom-U19",
-                "cols": [
-                  "Hapoel-Bnei-Sakhnin-U19-vs-Mac",
-                  "2026-12-25 20:20:01",
-                  "Hapoel Bnei Sakhnin U19 (射正4 射偏7) | 1-0 | Maccabi Tzur Shalom U19 (射正0 射偏1) | 偵測時間45",
-                  "押獨贏二(A) Hapoel Bnei Sakhnin U19"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Hapoel-Hod-Hasharon-vs-Hakoah-",
-                "team_url": "https://betsapi.com/r/13645668/Hapoel-Hod-Hasharon-vs-Hakoah-Amidar-Ramat-Gan",
-                "cols": [
-                  "Hapoel-Hod-Hasharon-vs-Hakoah-",
-                  "2026-12-25 20:00:02",
-                  "Hapoel Hod Hasharon (射正6 射偏3) | 3-0 | Hakoah Amidar Ramat Gan (射正0 射偏1) | 偵測時間45",
-                  "押獨贏二(A) Hapoel Hod Hasharon"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "St.-James-Swifts-vs-Dunmurry-Y",
-                "team_url": "https://betsapi.com/r/13648182/St.-James-Swifts-vs-Dunmurry-YM",
-                "cols": [
-                  "St.-James-Swifts-vs-Dunmurry-Y",
-                  "2026-12-25 19:45:01",
-                  "St. James Swifts (射正5 射偏2) | 1-0 | Dunmurry YM (射正0 射偏1) | 偵測時間45",
-                  "押獨贏二(A) St. James Swifts"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "AS-Nordia-Jerusalem-vs-Maccabi",
-                "team_url": "https://betsapi.com/r/13639267/AS-Nordia-Jerusalem-vs-Maccabi-Ironi-Sderot",
-                "cols": [
-                  "AS-Nordia-Jerusalem-vs-Maccabi",
-                  "2026-12-25 19:00:02",
-                  "AS Nordia Jerusalem (射正0 射偏1) | 0-1 | Maccabi Ironi Sderot (射正8 射偏8) | 偵測時間45",
-                  "押獨贏二(B) Maccabi Ironi Sderot"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Beitar-Kfar-Saba-vs-Hapoel-Kir",
-                "team_url": "https://betsapi.com/r/13642911/Beitar-Kfar-Saba-vs-Hapoel-Kiryat-Ono",
-                "cols": [
-                  "Beitar-Kfar-Saba-vs-Hapoel-Kir",
-                  "2026-12-25 03:15:02",
-                  "Beitar Kfar Saba (射正1 射偏2) | 0-2 | Hapoel Kiryat Ono (射正5 射偏5) | 偵測時間45",
-                  "押獨贏二(B) Hapoel Kiryat Ono"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Besiktas-vs-Eskisehirspor",
-                "team_url": "https://betsapi.com/r/13553952/Besiktas-vs-Eskisehirspor",
-                "cols": [
-                  "Besiktas-vs-Eskisehirspor",
-                  "2026-12-25 02:30:01",
-                  "Besiktas (射正5 射偏8) | 2-0 | Eskisehirspor (射正0 射偏1) | 偵測時間45",
-                  "押獨贏二(A) Besiktas"
+                  "Baish-vs-Al-Safa",
+                  "2026-12-26 01:25:01",
+                  "Baish (射正4 射偏2) | 2-2 | Al Safa (射正5 射偏3) | 偵測時間45",
+                  "押大分二"
                 ],
                 "highlight": ""
               }
             ],
-            "total": 13
+            "total": 1
           }
         ],
-        "scraped_at": "15:25:23"
-      },
-      "大分二": {
-        "url": "https://sports.icux.xyz/football/index3.php?t=2",
-        "update_info": "更新59",
-        "sections": [],
-        "scraped_at": "15:25:24"
+        "scraped_at": "20:44:45"
       },
       "大分三": {
         "url": "https://sports.icux.xyz/football/index3.php?t=3",
         "update_info": "更新59",
-        "sections": [],
-        "scraped_at": "15:25:26"
+        "sections": [
+          {
+            "title": "陳庚溥",
+            "headers": [
+              "即時大小 60 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "Al-Nasr-Salalah-vs-Fanja",
+                "team_url": "https://betsapi.com/r/13553454/Al-Nasr-Salalah-vs-Fanja",
+                "cols": [
+                  "Al-Nasr-Salalah-vs-Fanja",
+                  "2026-12-26 01:05:01",
+                  "Al-Nasr Salalah (射正4 射偏3) | 0-0 | Fanja (射正4 射偏1) | 偵測時間58",
+                  "押大分三"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 1
+          }
+        ],
+        "scraped_at": "20:44:46"
       },
       "策略一": {
         "url": "https://sports.icux.xyz/football/index5.php?t=6",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "15:25:27"
+        "scraped_at": "20:44:48"
       },
       "策略二": {
         "url": "https://sports.icux.xyz/football/index5.php?t=2",
         "update_info": "更新59",
-        "sections": [],
-        "scraped_at": "15:25:29"
+        "sections": [
+          {
+            "title": "陳庚溥",
+            "headers": [
+              "即時賽事 60 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "KACM-Marrakesh-vs-FUS-Rabat",
+                "team_url": "https://betsapi.com/r/13603563/KACM-Marrakesh-vs-FUS-Rabat",
+                "cols": [
+                  "KACM-Marrakesh-vs-FUS-Rabat",
+                  "2026-12-26 01:20:01",
+                  "KACM Marrakesh (射正0 射偏8) | 0-0 | FUS Rabat (射正1 射偏4) | 偵測時間57",
+                  "押策略二(B) FUS Rabat"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "KACM Marrakesh (射正0 射偏4) | 0-0 | FUS Rabat (射正1 射偏2) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 1
+          },
+          {
+            "title": "參考",
+            "headers": [
+              "即時賽事 45 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "KACM-Marrakesh-vs-FUS-Rabat",
+                "team_url": "https://betsapi.com/r/13603563/KACM-Marrakesh-vs-FUS-Rabat",
+                "cols": [
+                  "KACM-Marrakesh-vs-FUS-Rabat",
+                  "2026-12-26 01:05:01",
+                  "KACM Marrakesh (射正0 射偏4) | 0-0 | FUS Rabat (射正1 射偏2) | 偵測時間45",
+                  "押策略二(B) FUS Rabat"
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 1
+          }
+        ],
+        "scraped_at": "20:44:49"
       },
       "策略四": {
         "url": "https://sports.icux.xyz/football/index7.php?t=0",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "15:25:30"
+        "scraped_at": "20:44:51"
       },
       "策略五": {
         "url": "https://sports.icux.xyz/football/index7.php?t=2",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "15:25:32"
+        "scraped_at": "20:44:53"
       },
       "隊伍三": {
         "url": "https://sports.icux.xyz/football/index7.php?t=4",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "15:25:34"
+        "scraped_at": "20:44:54"
       },
       "數據一": {
         "url": "https://sports.icux.xyz/football/index9.php?t=0",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "15:25:35"
+        "scraped_at": "20:44:56"
       },
       "數據二": {
         "url": "https://sports.icux.xyz/football/index9.php?t=2",
         "update_info": "更新59",
-        "sections": [],
-        "scraped_at": "15:25:37"
+        "sections": [
+          {
+            "title": "陳庚溥",
+            "headers": [
+              "即時賽事 60 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "Al-Tadamun-Buri-vs-Al-Shabab-M",
+                "team_url": "https://betsapi.com/r/13477556/Al-Tadamun-Buri-vs-Al-Shabab-Manama",
+                "cols": [
+                  "Al-Tadamun-Buri-vs-Al-Shabab-M",
+                  "2026-12-26 01:45:02",
+                  "Al Tadamun Buri (射正2 射偏2) | 0-3 | Al Shabab Manama (射正6 射偏2) | 偵測時間57",
+                  "押數據二(B) Al Shabab Manama"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Shabab-Al-Ahli-Dubai-vs-Al-Wah",
+                "team_url": "https://betsapi.com/r/13223012/Shabab-Al-Ahli-Dubai-vs-Al-Wahda-Abu-Dhabi",
+                "cols": [
+                  "Shabab-Al-Ahli-Dubai-vs-Al-Wah",
+                  "2026-12-26 00:50:01",
+                  "Shabab Al Ahli Dubai (射正2 射偏1) | 0-1 | Al Wahda Abu Dhabi (射正3 射偏2) | 偵測時間57",
+                  "押數據二(B) Al Wahda Abu Dhabi"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Manama-vs-Al-Najma-Manama",
+                "team_url": "https://betsapi.com/r/13477145/Manama-vs-Al-Najma-Manama",
+                "cols": [
+                  "Manama-vs-Al-Najma-Manama",
+                  "2026-12-26 00:20:02",
+                  "Manama (射正5 射偏1) | 4-1 | Al-Najma Manama (射正2 射偏7) | 偵測時間57",
+                  "押數據二(A) Manama"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 3
+          },
+          {
+            "title": "參考",
+            "headers": [
+              "即時賽事 45 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "Baish-vs-Al-Safa",
+                "team_url": "https://betsapi.com/r/13638251/Baish-vs-Al-Safa",
+                "cols": [
+                  "Baish-vs-Al-Safa",
+                  "2026-12-26 01:25:01",
+                  "Baish (射正4 射偏2) | 2-2 | Al Safa (射正5 射偏3) | 偵測時間45",
+                  "押數據二(B) Al Safa"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Al-Nasr-Salalah-vs-Fanja",
+                "team_url": "https://betsapi.com/r/13553454/Al-Nasr-Salalah-vs-Fanja",
+                "cols": [
+                  "Al-Nasr-Salalah-vs-Fanja",
+                  "2026-12-26 00:50:01",
+                  "Al-Nasr Salalah (射正3 射偏3) | 0-0 | Fanja (射正2 射偏1) | 偵測時間45",
+                  "押數據二(A) Al-Nasr Salalah"
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 2
+          }
+        ],
+        "scraped_at": "20:44:57"
       },
       "數據三": {
         "url": "https://sports.icux.xyz/football/index9.php?t=4",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "15:25:38"
+        "scraped_at": "20:44:59"
       }
     }
   }
