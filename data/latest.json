@@ -1,21 +1,21 @@
 {
   "status": "正常",
   "error": "",
-  "updated_at": "2026-12-25 20:44:40",
+  "updated_at": "2026-12-26 00:49:20",
   "data": {
-    "timestamp": "2026-12-25 20:44:40",
+    "timestamp": "2026-12-26 00:49:20",
     "strategies": {
       "獨贏一": {
         "url": "https://sports.icux.xyz/football/index1.php?t=21",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "20:44:42"
+        "scraped_at": "00:49:22"
       },
       "獨贏二": {
         "url": "https://sports.icux.xyz/football/index1.php?t=6",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "20:44:43"
+        "scraped_at": "00:49:24"
       },
       "大分二": {
         "url": "https://sports.icux.xyz/football/index3.php?t=2",
@@ -99,7 +99,7 @@
             "total": 1
           }
         ],
-        "scraped_at": "20:44:45"
+        "scraped_at": "00:49:25"
       },
       "大分三": {
         "url": "https://sports.icux.xyz/football/index3.php?t=3",
@@ -139,13 +139,13 @@
             "total": 1
           }
         ],
-        "scraped_at": "20:44:46"
+        "scraped_at": "00:49:27"
       },
       "策略一": {
         "url": "https://sports.icux.xyz/football/index5.php?t=6",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "20:44:48"
+        "scraped_at": "00:49:29"
       },
       "策略二": {
         "url": "https://sports.icux.xyz/football/index5.php?t=2",
@@ -208,31 +208,65 @@
             "total": 1
           }
         ],
-        "scraped_at": "20:44:49"
+        "scraped_at": "00:49:30"
       },
       "策略四": {
         "url": "https://sports.icux.xyz/football/index7.php?t=0",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "20:44:51"
+        "scraped_at": "00:49:32"
       },
       "策略五": {
         "url": "https://sports.icux.xyz/football/index7.php?t=2",
         "update_info": "更新59",
-        "sections": [],
-        "scraped_at": "20:44:53"
+        "sections": [
+          {
+            "title": "陳庚溥",
+            "headers": [
+              "即時假賽 60 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "ASC-Gendrim-vs-Nouakchott-King",
+                "team_url": "https://betsapi.com/r/13642894/ASC-Gendrim-vs-Nouakchott-Kings",
+                "cols": [
+                  "ASC-Gendrim-vs-Nouakchott-King",
+                  "2026-12-26 05:10:01",
+                  "ASC Gendrim (射正1 射偏2) | 1-1 | Nouakchott Kings (射正2 射偏6) | 偵測時間58",
+                  "押策略五(B) Nouakchott Kings"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 1
+          }
+        ],
+        "scraped_at": "00:49:34"
       },
       "隊伍三": {
         "url": "https://sports.icux.xyz/football/index7.php?t=4",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "20:44:54"
+        "scraped_at": "00:49:35"
       },
       "數據一": {
         "url": "https://sports.icux.xyz/football/index9.php?t=0",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "20:44:56"
+        "scraped_at": "00:49:37"
       },
       "數據二": {
         "url": "https://sports.icux.xyz/football/index9.php?t=2",
@@ -348,13 +382,13 @@
             "total": 2
           }
         ],
-        "scraped_at": "20:44:57"
+        "scraped_at": "00:49:39"
       },
       "數據三": {
         "url": "https://sports.icux.xyz/football/index9.php?t=4",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "20:44:59"
+        "scraped_at": "00:49:40"
       }
     }
   }
