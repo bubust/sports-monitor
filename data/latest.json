@@ -1,15 +1,15 @@
 {
   "status": "正常",
   "error": "",
-  "updated_at": "2026-12-31 00:15:49",
+  "updated_at": "2026-12-31 07:00:39",
   "data": {
-    "timestamp": "2026-12-31 00:15:49",
+    "timestamp": "2026-12-31 07:00:39",
     "strategies": {
       "獨贏一": {
         "url": "https://sports.icux.xyz/football/index1.php?t=21",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "00:15:51"
+        "scraped_at": "07:00:41"
       },
       "獨贏二": {
         "url": "https://sports.icux.xyz/football/index1.php?t=6",
@@ -24,6 +24,27 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "Waterhouse-vs-Chapelton-Maroon",
+                "team_url": "https://betsapi.com/r/13616811/Waterhouse-vs-Chapelton-Maroons-FC",
+                "cols": [
+                  "Waterhouse-vs-Chapelton-Maroon",
+                  "2026-12-31 09:20:01",
+                  "Waterhouse (射正5 射偏7) | 5-1 | Chapelton Maroons FC (射正2 射偏3) | 偵測時間57",
+                  "押獨贏二(A) Waterhouse"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Waterhouse (射正4 射偏6) | 4-1 | Chapelton Maroons FC (射正2 射偏3) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
               {
                 "team": "CD-Bezana-vs-Castro",
                 "team_url": "https://betsapi.com/r/13666226/CD-Bezana-vs-Castro",
@@ -130,7 +151,7 @@
                 "highlight": ""
               }
             ],
-            "total": 5
+            "total": 6
           },
           {
             "title": "參考",
@@ -141,6 +162,17 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "Waterhouse-vs-Chapelton-Maroon",
+                "team_url": "https://betsapi.com/r/13616811/Waterhouse-vs-Chapelton-Maroons-FC",
+                "cols": [
+                  "Waterhouse-vs-Chapelton-Maroon",
+                  "2026-12-31 09:05:01",
+                  "Waterhouse (射正4 射偏6) | 4-1 | Chapelton Maroons FC (射正2 射偏3) | 偵測時間45",
+                  "押獨贏二(A) Waterhouse"
+                ],
+                "highlight": ""
+              },
               {
                 "team": "CD-Bezana-vs-Castro",
                 "team_url": "https://betsapi.com/r/13666226/CD-Bezana-vs-Castro",
@@ -164,10 +196,10 @@
                 "highlight": ""
               }
             ],
-            "total": 2
+            "total": 3
           }
         ],
-        "scraped_at": "00:15:52"
+        "scraped_at": "07:00:43"
       },
       "大分二": {
         "url": "https://sports.icux.xyz/football/index3.php?t=2",
@@ -283,7 +315,7 @@
             "total": 2
           }
         ],
-        "scraped_at": "00:15:54"
+        "scraped_at": "07:00:44"
       },
       "大分三": {
         "url": "https://sports.icux.xyz/football/index3.php?t=3",
@@ -484,7 +516,7 @@
             "total": 4
           }
         ],
-        "scraped_at": "00:15:55"
+        "scraped_at": "07:00:46"
       },
       "策略一": {
         "url": "https://sports.icux.xyz/football/index5.php?t=6",
@@ -600,7 +632,7 @@
             "total": 2
           }
         ],
-        "scraped_at": "00:15:57"
+        "scraped_at": "07:00:48"
       },
       "策略二": {
         "url": "https://sports.icux.xyz/football/index5.php?t=2",
@@ -801,7 +833,7 @@
             "total": 4
           }
         ],
-        "scraped_at": "00:15:59"
+        "scraped_at": "07:00:50"
       },
       "策略四": {
         "url": "https://sports.icux.xyz/football/index7.php?t=0",
@@ -832,31 +864,8 @@
                 "team_url": "",
                 "cols": [
                   "",
-                  "Fulham (射正1 射偏4) | 1-2 | Arsenal (射正6 射偏2) | 偵測時間45",
+                  "",
                   ""
-                ],
-                "highlight": ""
-              }
-            ],
-            "total": 1
-          },
-          {
-            "title": "參考",
-            "headers": [
-              "即時假賽 45 (Min)",
-              "時間",
-              "數據",
-              "參考"
-            ],
-            "matches": [
-              {
-                "team": "Fulham-vs-Arsenal",
-                "team_url": "https://betsapi.com/r/12070999/Fulham-vs-Arsenal",
-                "cols": [
-                  "Fulham-vs-Arsenal",
-                  "2026-12-31 04:30:02",
-                  "Fulham (射正1 射偏4) | 1-2 | Arsenal (射正6 射偏2) | 偵測時間45",
-                  "押策略四(B) Arsenal"
                 ],
                 "highlight": ""
               }
@@ -864,1150 +873,37 @@
             "total": 1
           }
         ],
-        "scraped_at": "00:16:00"
+        "scraped_at": "07:00:51"
       },
       "策略五": {
         "url": "https://sports.icux.xyz/football/index7.php?t=2",
         "update_info": "更新59",
-        "sections": [
-          {
-            "title": "陳庚溥",
-            "headers": [
-              "即時假賽 60 (Min)",
-              "時間",
-              "數據",
-              "參考"
-            ],
-            "matches": [
-              {
-                "team": "Ipswich-vs-Chelsea",
-                "team_url": "https://betsapi.com/r/12070854/Ipswich-vs-Chelsea",
-                "cols": [
-                  "Ipswich-vs-Chelsea",
-                  "2026-12-31 05:30:01",
-                  "Ipswich (射正1 射偏1) | 0-2 | Chelsea (射正7 射偏7) | 偵測時間57",
-                  "押策略五(B) Chelsea"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "Ipswich (射正1 射偏1) | 0-1 | Chelsea (射正5 射偏7) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "RSB-Berkane-vs-FUS-Rabat",
-                "team_url": "https://betsapi.com/r/13603558/RSB-Berkane-vs-FUS-Rabat",
-                "cols": [
-                  "RSB-Berkane-vs-FUS-Rabat",
-                  "2026-12-31 05:20:01",
-                  "RSB Berkane (射正2 射偏5) | 1-0 | FUS Rabat (射正1 射偏2) | 偵測時間60",
-                  "押策略五(A) RSB Berkane"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "RSB Berkane (射正2 射偏4) | 1-0 | FUS Rabat (射正1 射偏1) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Difaa-El-Jadida-vs-MAS-Fes",
-                "team_url": "https://betsapi.com/r/13603110/Difaa-El-Jadida-vs-MAS-Fes",
-                "cols": [
-                  "Difaa-El-Jadida-vs-MAS-Fes",
-                  "2026-12-31 05:20:01",
-                  "Difaa El Jadida (射正1 射偏0) | 0-0 | MAS Fes (射正2 射偏4) | 偵測時間60",
-                  "押策略五(B) MAS Fes"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "Difaa El Jadida (射正1 射偏0) | 0-0 | MAS Fes (射正2 射偏3) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Rangers-vs-Dundee",
-                "team_url": "https://betsapi.com/r/12062801/Rangers-vs-Dundee",
-                "cols": [
-                  "Rangers-vs-Dundee",
-                  "2026-12-31 05:05:01",
-                  "Rangers (射正4 射偏8) | 2-0 | Dundee (射正0 射偏0) | 偵測時間58",
-                  "押策略五(A) Rangers"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Crystal-Palace-vs-Bournemouth",
-                "team_url": "https://betsapi.com/r/12070856/Crystal-Palace-vs-Bournemouth",
-                "cols": [
-                  "Crystal-Palace-vs-Bournemouth",
-                  "2026-12-31 04:50:01",
-                  "Crystal Palace (射正0 射偏4) | 0-0 | Bournemouth (射正3 射偏11) | 偵測時間56",
-                  "押策略五(B) Bournemouth"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "Crystal Palace (射正0 射偏4) | 0-0 | Bournemouth (射正3 射偏8) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Sampaio-Correa-vs-Maranhao",
-                "team_url": "https://betsapi.com/r/13669136/Sampaio-Correa-vs-Maranhao",
-                "cols": [
-                  "Sampaio-Correa-vs-Maranhao",
-                  "2026-12-31 04:25:01",
-                  "Sampaio Correa (射正1 射偏1) | 0-0 | Maranhao (射正3 射偏2) | 偵測時間56",
-                  "押策略五(B) Maranhao"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "Sampaio Correa (射正1 射偏1) | 0-0 | Maranhao (射正2 射偏2) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "CD-Bezana-vs-Castro",
-                "team_url": "https://betsapi.com/r/13666226/CD-Bezana-vs-Castro",
-                "cols": [
-                  "CD-Bezana-vs-Castro",
-                  "2026-12-31 04:15:01",
-                  "CD Bezana (射正1 射偏5) | 0-1 | Castro (射正5 射偏6) | 偵測時間57",
-                  "押策略五(B) Castro"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "CD Bezana (射正1 射偏3) | 0-1 | Castro (射正5 射偏5) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Feirense-vs-Tondela",
-                "team_url": "https://betsapi.com/r/12154195/Feirense-vs-Tondela",
-                "cols": [
-                  "Feirense-vs-Tondela",
-                  "2026-12-31 03:15:01",
-                  "Feirense (射正3 射偏1) | 2-2 | Tondela (射正4 射偏9) | 偵測時間56",
-                  "押策略五(B) Tondela"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "Feirense (射正3 射偏1) | 2-2 | Tondela (射正4 射偏6) | 偵測時間45",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Chemal-FC-vs-AS-Armee",
-                "team_url": "https://betsapi.com/r/13668236/Chemal-FC-vs-AS-Armee",
-                "cols": [
-                  "Chemal-FC-vs-AS-Armee",
-                  "2026-12-31 02:20:01",
-                  "Chemal FC (射正7 射偏5) | 1-0 | AS Armee (射正1 射偏0) | 偵測時間58",
-                  "押策略五(A) Chemal FC"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Young-Africans-vs-Azam-FC",
-                "team_url": "https://betsapi.com/r/12338076/Young-Africans-vs-Azam-FC",
-                "cols": [
-                  "Young-Africans-vs-Azam-FC",
-                  "2026-12-31 01:20:02",
-                  "Young Africans (射正2 射偏2) | 2-1 | Azam FC (射正3 射偏4) | 偵測時間57",
-                  "押策略五(B) Azam FC"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Al-Wehdat-U21-vs-Al-Jazeera-U2",
-                "team_url": "https://betsapi.com/r/13667599/Al-Wehdat-U21-vs-Al-Jazeera-U21",
-                "cols": [
-                  "Al-Wehdat-U21-vs-Al-Jazeera-U2",
-                  "2026-12-31 01:20:02",
-                  "Al-Wehdat U21 (射正4 射偏5) | 3-1 | Al-Jazeera U21 (射正1 射偏2) | 偵測時間60",
-                  "押策略五(A) Al-Wehdat U21"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              }
-            ],
-            "total": 11
-          },
-          {
-            "title": "參考",
-            "headers": [
-              "即時假賽 45 (Min)",
-              "時間",
-              "數據",
-              "參考"
-            ],
-            "matches": [
-              {
-                "team": "ABC-vs-Campinense-Clube",
-                "team_url": "https://betsapi.com/r/13668508/ABC-vs-Campinense-Clube",
-                "cols": [
-                  "ABC-vs-Campinense-Clube",
-                  "2026-12-31 07:10:01",
-                  "ABC (射正3 射偏3) | 2-0 | Campinense Clube (射正1 射偏0) | 偵測時間45",
-                  "押策略五(A) ABC"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Ipswich-vs-Chelsea",
-                "team_url": "https://betsapi.com/r/12070854/Ipswich-vs-Chelsea",
-                "cols": [
-                  "Ipswich-vs-Chelsea",
-                  "2026-12-31 05:15:02",
-                  "Ipswich (射正1 射偏1) | 0-1 | Chelsea (射正5 射偏7) | 偵測時間45",
-                  "押策略五(B) Chelsea"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Difaa-El-Jadida-vs-MAS-Fes",
-                "team_url": "https://betsapi.com/r/13603110/Difaa-El-Jadida-vs-MAS-Fes",
-                "cols": [
-                  "Difaa-El-Jadida-vs-MAS-Fes",
-                  "2026-12-31 05:05:01",
-                  "Difaa El Jadida (射正1 射偏0) | 0-0 | MAS Fes (射正2 射偏3) | 偵測時間45",
-                  "押策略五(B) MAS Fes"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "RSB-Berkane-vs-FUS-Rabat",
-                "team_url": "https://betsapi.com/r/13603558/RSB-Berkane-vs-FUS-Rabat",
-                "cols": [
-                  "RSB-Berkane-vs-FUS-Rabat",
-                  "2026-12-31 05:05:01",
-                  "RSB Berkane (射正2 射偏4) | 1-0 | FUS Rabat (射正1 射偏1) | 偵測時間45",
-                  "押策略五(A) RSB Berkane"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Crystal-Palace-vs-Bournemouth",
-                "team_url": "https://betsapi.com/r/12070856/Crystal-Palace-vs-Bournemouth",
-                "cols": [
-                  "Crystal-Palace-vs-Bournemouth",
-                  "2026-12-31 04:35:01",
-                  "Crystal Palace (射正0 射偏4) | 0-0 | Bournemouth (射正3 射偏8) | 偵測時間45",
-                  "押策略五(B) Bournemouth"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Sampaio-Correa-vs-Maranhao",
-                "team_url": "https://betsapi.com/r/13669136/Sampaio-Correa-vs-Maranhao",
-                "cols": [
-                  "Sampaio-Correa-vs-Maranhao",
-                  "2026-12-31 04:10:01",
-                  "Sampaio Correa (射正1 射偏1) | 0-0 | Maranhao (射正2 射偏2) | 偵測時間45",
-                  "押策略五(B) Maranhao"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "CD-Bezana-vs-Castro",
-                "team_url": "https://betsapi.com/r/13666226/CD-Bezana-vs-Castro",
-                "cols": [
-                  "CD-Bezana-vs-Castro",
-                  "2026-12-31 04:00:01",
-                  "CD Bezana (射正1 射偏3) | 0-1 | Castro (射正5 射偏5) | 偵測時間45",
-                  "押策略五(B) Castro"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "CSA-vs-America-FC-Propria",
-                "team_url": "https://betsapi.com/r/13660704/CSA-vs-America-FC-Propria",
-                "cols": [
-                  "CSA-vs-America-FC-Propria",
-                  "2026-12-31 03:30:01",
-                  "CSA (射正1 射偏3) | 1-0 | America FC Propria (射正0 射偏0) | 偵測時間45",
-                  "押策略五(A) CSA"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Feirense-vs-Tondela",
-                "team_url": "https://betsapi.com/r/12154195/Feirense-vs-Tondela",
-                "cols": [
-                  "Feirense-vs-Tondela",
-                  "2026-12-31 03:00:01",
-                  "Feirense (射正3 射偏1) | 2-2 | Tondela (射正4 射偏6) | 偵測時間45",
-                  "押策略五(B) Tondela"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Al-Faisaly-Amman-vs-Al-Salt",
-                "team_url": "https://betsapi.com/r/13432572/Al-Faisaly-Amman-vs-Al-Salt",
-                "cols": [
-                  "Al-Faisaly-Amman-vs-Al-Salt",
-                  "2026-12-31 01:05:01",
-                  "Al-Faisaly Amman (射正2 射偏4) | 0-0 | Al Salt (射正1 射偏1) | 偵測時間45",
-                  "押策略五(A) Al-Faisaly Amman"
-                ],
-                "highlight": ""
-              }
-            ],
-            "total": 10
-          }
-        ],
-        "scraped_at": "00:16:02"
+        "sections": [],
+        "scraped_at": "07:00:53"
       },
       "隊伍三": {
         "url": "https://sports.icux.xyz/football/index7.php?t=4",
         "update_info": "更新59",
-        "sections": [
-          {
-            "title": "陳庚溥",
-            "headers": [
-              "即時假賽 60 (Min)",
-              "時間",
-              "數據",
-              "參考"
-            ],
-            "matches": [
-              {
-                "team": "CR-Belouizdad-vs-CS-Constantin",
-                "team_url": "https://betsapi.com/r/13569280/CR-Belouizdad-vs-CS-Constantine",
-                "cols": [
-                  "CR-Belouizdad-vs-CS-Constantin",
-                  "2026-12-31 04:15:01",
-                  "CR Belouizdad (射正2 射偏2) | 0-1 | CS Constantine (射正5 射偏1) | 偵測時間56",
-                  "押隊伍三(B) CS Constantine"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              }
-            ],
-            "total": 1
-          },
-          {
-            "title": "參考",
-            "headers": [
-              "即時假賽 45 (Min)",
-              "時間",
-              "數據",
-              "參考"
-            ],
-            "matches": [
-              {
-                "team": "Newcastle-vs-Nottm-Forest",
-                "team_url": "https://betsapi.com/r/12070996/Newcastle-vs-Nottm-Forest",
-                "cols": [
-                  "Newcastle-vs-Nottm-Forest",
-                  "2026-12-31 04:35:01",
-                  "Newcastle (射正7 射偏2) | 2-0 | Nottm Forest (射正3 射偏4) | 偵測時間45",
-                  "押隊伍三(A) Newcastle"
-                ],
-                "highlight": ""
-              }
-            ],
-            "total": 1
-          }
-        ],
-        "scraped_at": "00:16:04"
+        "sections": [],
+        "scraped_at": "07:00:55"
       },
       "數據一": {
         "url": "https://sports.icux.xyz/football/index9.php?t=0",
         "update_info": "更新59",
-        "sections": [
-          {
-            "title": "陳庚溥",
-            "headers": [
-              "即時賽事 60 (Min)",
-              "時間",
-              "數據",
-              "參考"
-            ],
-            "matches": [
-              {
-                "team": "Estoril-vs-Alverca",
-                "team_url": "https://betsapi.com/r/13633795/Estoril-vs-Alverca",
-                "cols": [
-                  "Estoril-vs-Alverca",
-                  "2026-12-31 05:35:02",
-                  "Estoril (射正3 射偏2) | 1-1 | Alverca (射正4 射偏2) | 偵測時間60",
-                  "押數據一(B) Alverca"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Hendon-vs-Hayes-&-Yeading",
-                "team_url": "https://betsapi.com/r/13668573/Hendon-vs-Hayes-&-Yeading",
-                "cols": [
-                  "Hendon-vs-Hayes-&-Yeading",
-                  "2026-12-31 05:05:01",
-                  "Hendon (射正1 射偏5) | 0-1 | Hayes & Yeading (射正3 射偏2) | 偵測時間57",
-                  "押數據一(B) Hayes & Yeading"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Sampaio-Correa-vs-Maranhao",
-                "team_url": "https://betsapi.com/r/13669136/Sampaio-Correa-vs-Maranhao",
-                "cols": [
-                  "Sampaio-Correa-vs-Maranhao",
-                  "2026-12-31 04:25:01",
-                  "Sampaio Correa (射正1 射偏1) | 0-0 | Maranhao (射正3 射偏2) | 偵測時間56",
-                  "押數據一(B) Maranhao"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              }
-            ],
-            "total": 3
-          },
-          {
-            "title": "參考",
-            "headers": [
-              "即時賽事 45 (Min)",
-              "時間",
-              "數據",
-              "參考"
-            ],
-            "matches": [
-              {
-                "team": "Kilmarnock-vs-Falkirk",
-                "team_url": "https://betsapi.com/r/12062709/Kilmarnock-vs-Falkirk",
-                "cols": [
-                  "Kilmarnock-vs-Falkirk",
-                  "2026-12-31 04:50:01",
-                  "Kilmarnock (射正3 射偏1) | 2-0 | Falkirk (射正2 射偏3) | 偵測時間45",
-                  "押數據一(A) Kilmarnock"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Fulham-vs-Arsenal",
-                "team_url": "https://betsapi.com/r/12070999/Fulham-vs-Arsenal",
-                "cols": [
-                  "Fulham-vs-Arsenal",
-                  "2026-12-31 04:30:02",
-                  "Fulham (射正1 射偏4) | 1-2 | Arsenal (射正6 射偏2) | 偵測時間45",
-                  "押數據一(B) Arsenal"
-                ],
-                "highlight": ""
-              }
-            ],
-            "total": 2
-          }
-        ],
-        "scraped_at": "00:16:05"
+        "sections": [],
+        "scraped_at": "07:00:57"
       },
       "數據二": {
         "url": "https://sports.icux.xyz/football/index9.php?t=2",
         "update_info": "更新59",
-        "sections": [
-          {
-            "title": "陳庚溥",
-            "headers": [
-              "即時賽事 60 (Min)",
-              "時間",
-              "數據",
-              "參考"
-            ],
-            "matches": [
-              {
-                "team": "Aston-Villa-vs-Liverpool",
-                "team_url": "https://betsapi.com/r/12071000/Aston-Villa-vs-Liverpool",
-                "cols": [
-                  "Aston-Villa-vs-Liverpool",
-                  "2026-12-31 05:40:01",
-                  "Aston Villa (射正6 射偏9) | 2-1 | Liverpool (射正5 射偏10) | 偵測時間59",
-                  "押數據二(A) Aston Villa"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Ipswich-vs-Chelsea",
-                "team_url": "https://betsapi.com/r/12070854/Ipswich-vs-Chelsea",
-                "cols": [
-                  "Ipswich-vs-Chelsea",
-                  "2026-12-31 05:30:01",
-                  "Ipswich (射正1 射偏1) | 0-2 | Chelsea (射正7 射偏7) | 偵測時間57",
-                  "押數據二(B) Chelsea"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Dundee-Utd-vs-Celtic",
-                "team_url": "https://betsapi.com/r/12062913/Dundee-Utd-vs-Celtic",
-                "cols": [
-                  "Dundee-Utd-vs-Celtic",
-                  "2026-12-31 05:05:01",
-                  "Dundee Utd (射正3 射偏4) | 1-1 | Celtic (射正2 射偏10) | 偵測時間59",
-                  "押數據二(A) Dundee Utd"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Rangers-vs-Dundee",
-                "team_url": "https://betsapi.com/r/12062801/Rangers-vs-Dundee",
-                "cols": [
-                  "Rangers-vs-Dundee",
-                  "2026-12-31 05:05:01",
-                  "Rangers (射正4 射偏8) | 2-0 | Dundee (射正0 射偏0) | 偵測時間58",
-                  "押數據二(A) Rangers"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "St-Johnstone-vs-Hearts",
-                "team_url": "https://betsapi.com/r/12062800/St-Johnstone-vs-Hearts",
-                "cols": [
-                  "St-Johnstone-vs-Hearts",
-                  "2026-12-31 05:05:01",
-                  "St Johnstone (射正3 射偏3) | 0-0 | Hearts (射正4 射偏8) | 偵測時間59",
-                  "押數據二(B) Hearts"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Aberdeen-vs-Motherwell",
-                "team_url": "https://betsapi.com/r/12062710/Aberdeen-vs-Motherwell",
-                "cols": [
-                  "Aberdeen-vs-Motherwell",
-                  "2026-12-31 05:05:01",
-                  "Aberdeen (射正4 射偏4) | 1-1 | Motherwell (射正2 射偏10) | 偵測時間60",
-                  "押數據二(A) Aberdeen"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Kilmarnock-vs-Falkirk",
-                "team_url": "https://betsapi.com/r/12062709/Kilmarnock-vs-Falkirk",
-                "cols": [
-                  "Kilmarnock-vs-Falkirk",
-                  "2026-12-31 05:05:01",
-                  "Kilmarnock (射正4 射偏3) | 2-0 | Falkirk (射正2 射偏3) | 偵測時間59",
-                  "押數據二(A) Kilmarnock"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Carrick-Rangers-vs-Glentoran",
-                "team_url": "https://betsapi.com/r/12108489/Carrick-Rangers-vs-Glentoran",
-                "cols": [
-                  "Carrick-Rangers-vs-Glentoran",
-                  "2026-12-31 05:00:02",
-                  "Carrick Rangers (射正5 射偏2) | 2-2 | Glentoran (射正3 射偏5) | 偵測時間57",
-                  "押數據二(A) Carrick Rangers"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Hibernian-vs-St-Mirren",
-                "team_url": "https://betsapi.com/r/12062912/Hibernian-vs-St-Mirren",
-                "cols": [
-                  "Hibernian-vs-St-Mirren",
-                  "2026-12-31 05:00:02",
-                  "Hibernian (射正1 射偏5) | 1-0 | St Mirren (射正5 射偏9) | 偵測時間57",
-                  "押數據二(B) St Mirren"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Newcastle-vs-Nottm-Forest",
-                "team_url": "https://betsapi.com/r/12070996/Newcastle-vs-Nottm-Forest",
-                "cols": [
-                  "Newcastle-vs-Nottm-Forest",
-                  "2026-12-31 04:50:01",
-                  "Newcastle (射正7 射偏2) | 2-1 | Nottm Forest (射正6 射偏7) | 偵測時間60",
-                  "押數據二(A) Newcastle"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Crystal-Palace-vs-Bournemouth",
-                "team_url": "https://betsapi.com/r/12070856/Crystal-Palace-vs-Bournemouth",
-                "cols": [
-                  "Crystal-Palace-vs-Bournemouth",
-                  "2026-12-31 04:50:01",
-                  "Crystal Palace (射正0 射偏4) | 0-0 | Bournemouth (射正3 射偏11) | 偵測時間56",
-                  "押數據二(B) Bournemouth"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Fulham-vs-Arsenal",
-                "team_url": "https://betsapi.com/r/12070999/Fulham-vs-Arsenal",
-                "cols": [
-                  "Fulham-vs-Arsenal",
-                  "2026-12-31 04:45:01",
-                  "Fulham (射正1 射偏5) | 1-2 | Arsenal (射正6 射偏3) | 偵測時間57",
-                  "押數據二(B) Arsenal"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "CR-Belouizdad-vs-CS-Constantin",
-                "team_url": "https://betsapi.com/r/13569280/CR-Belouizdad-vs-CS-Constantine",
-                "cols": [
-                  "CR-Belouizdad-vs-CS-Constantin",
-                  "2026-12-31 04:15:01",
-                  "CR Belouizdad (射正2 射偏2) | 0-1 | CS Constantine (射正5 射偏1) | 偵測時間56",
-                  "押數據二(B) CS Constantine"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "CD-Bezana-vs-Castro",
-                "team_url": "https://betsapi.com/r/13666226/CD-Bezana-vs-Castro",
-                "cols": [
-                  "CD-Bezana-vs-Castro",
-                  "2026-12-31 04:15:01",
-                  "CD Bezana (射正1 射偏5) | 0-1 | Castro (射正5 射偏6) | 偵測時間57",
-                  "押數據二(B) Castro"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Maccabi-Tel-Aviv-vs-Hapoel-Bee",
-                "team_url": "https://betsapi.com/r/12077094/Maccabi-Tel-Aviv-vs-Hapoel-Beer-Sheva",
-                "cols": [
-                  "Maccabi-Tel-Aviv-vs-Hapoel-Bee",
-                  "2026-12-31 03:50:02",
-                  "Maccabi Tel Aviv (射正3 射偏6) | 2-1 | Hapoel Beer Sheva (射正4 射偏2) | 偵測時間57",
-                  "押數據二(B) Hapoel Beer Sheva"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Benfica-B-vs-Sporting-B",
-                "team_url": "https://betsapi.com/r/12154198/Benfica-B-vs-Sporting-B",
-                "cols": [
-                  "Benfica-B-vs-Sporting-B",
-                  "2026-12-31 03:20:01",
-                  "Benfica B (射正4 射偏7) | 0-2 | Sporting B (射正6 射偏7) | 偵測時間59",
-                  "押數據二(B) Sporting B"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "WAC-Casablanca-vs-FAR-Rabat",
-                "team_url": "https://betsapi.com/r/13603193/WAC-Casablanca-vs-FAR-Rabat",
-                "cols": [
-                  "WAC-Casablanca-vs-FAR-Rabat",
-                  "2026-12-31 03:20:01",
-                  "WAC Casablanca (射正4 射偏1) | 1-0 | FAR Rabat (射正2 射偏1) | 偵測時間57",
-                  "押數據二(A) WAC Casablanca"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Feirense-vs-Tondela",
-                "team_url": "https://betsapi.com/r/12154195/Feirense-vs-Tondela",
-                "cols": [
-                  "Feirense-vs-Tondela",
-                  "2026-12-31 03:15:01",
-                  "Feirense (射正3 射偏1) | 2-2 | Tondela (射正4 射偏9) | 偵測時間56",
-                  "押數據二(B) Tondela"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Hapoel-Haifa-vs-Maccabi-Netany",
-                "team_url": "https://betsapi.com/r/12077093/Hapoel-Haifa-vs-Maccabi-Netanya",
-                "cols": [
-                  "Hapoel-Haifa-vs-Maccabi-Netany",
-                  "2026-12-31 03:00:01",
-                  "Hapoel Haifa (射正3 射偏3) | 0-0 | Maccabi Netanya (射正1 射偏2) | 偵測時間57",
-                  "押數據二(A) Hapoel Haifa"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Chemal-FC-vs-AS-Armee",
-                "team_url": "https://betsapi.com/r/13668236/Chemal-FC-vs-AS-Armee",
-                "cols": [
-                  "Chemal-FC-vs-AS-Armee",
-                  "2026-12-31 02:20:01",
-                  "Chemal FC (射正7 射偏5) | 1-0 | AS Armee (射正1 射偏0) | 偵測時間58",
-                  "押數據二(A) Chemal FC"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Unique-Global-FC-vs-Gambia-Arm",
-                "team_url": "https://betsapi.com/r/13666583/Unique-Global-FC-vs-Gambia-Armed-Force",
-                "cols": [
-                  "Unique-Global-FC-vs-Gambia-Arm",
-                  "2026-12-31 01:25:01",
-                  "Unique Global FC (射正1 射偏4) | 0-3 | Gambia Armed Force (射正3 射偏10) | 偵測時間60",
-                  "押數據二(B) Gambia Armed Force"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Al-Wehdat-U21-vs-Al-Jazeera-U2",
-                "team_url": "https://betsapi.com/r/13667599/Al-Wehdat-U21-vs-Al-Jazeera-U21",
-                "cols": [
-                  "Al-Wehdat-U21-vs-Al-Jazeera-U2",
-                  "2026-12-31 01:20:02",
-                  "Al-Wehdat U21 (射正4 射偏5) | 3-1 | Al-Jazeera U21 (射正1 射偏2) | 偵測時間60",
-                  "押數據二(A) Al-Wehdat U21"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Al-Quwa-Al-Jawiya-vs-Al-Jolan-",
-                "team_url": "https://betsapi.com/r/13604738/Al-Quwa-Al-Jawiya-vs-Al-Jolan-SC",
-                "cols": [
-                  "Al-Quwa-Al-Jawiya-vs-Al-Jolan-",
-                  "2026-12-31 01:20:02",
-                  "Al Quwa Al Jawiya (射正3 射偏2) | 1-0 | Al Jolan SC (射正1 射偏6) | 偵測時間59",
-                  "押數據二(A) Al Quwa Al Jawiya"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Widad-Temara-vs-Raja-Casablanc",
-                "team_url": "https://betsapi.com/r/13603194/Widad-Temara-vs-Raja-Casablanca",
-                "cols": [
-                  "Widad-Temara-vs-Raja-Casablanc",
-                  "2026-12-31 01:20:02",
-                  "Widad Temara (射正1 射偏3) | 1-1 | Raja Casablanca (射正5 射偏2) | 偵測時間59",
-                  "押數據二(B) Raja Casablanca"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Young-Africans-vs-Azam-FC",
-                "team_url": "https://betsapi.com/r/12338076/Young-Africans-vs-Azam-FC",
-                "cols": [
-                  "Young-Africans-vs-Azam-FC",
-                  "2026-12-31 01:20:02",
-                  "Young Africans (射正2 射偏2) | 2-1 | Azam FC (射正3 射偏4) | 偵測時間57",
-                  "押數據二(B) Azam FC"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Al-Jazira-SC-vs-Baniyas-SC",
-                "team_url": "https://betsapi.com/r/13424404/Al-Jazira-SC-vs-Baniyas-SC",
-                "cols": [
-                  "Al-Jazira-SC-vs-Baniyas-SC",
-                  "2026-12-31 01:00:01",
-                  "Al Jazira SC (射正8 射偏4) | 3-0 | Baniyas SC (射正0 射偏1) | 偵測時間56",
-                  "押數據二(A) Al Jazira SC"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "Entebbe-UPPC-vs-SC-Villa",
-                "team_url": "https://betsapi.com/r/13055747/Entebbe-UPPC-vs-SC-Villa",
-                "cols": [
-                  "Entebbe-UPPC-vs-SC-Villa",
-                  "2026-12-31 00:20:02",
-                  "Entebbe UPPC (射正1 射偏3) | 0-1 | SC Villa (射正4 射偏8) | 偵測時間56",
-                  "押數據二(B) SC Villa"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              }
-            ],
-            "total": 27
-          }
-        ],
-        "scraped_at": "00:16:07"
+        "sections": [],
+        "scraped_at": "07:00:58"
       },
       "數據三": {
         "url": "https://sports.icux.xyz/football/index9.php?t=4",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "00:16:08"
+        "scraped_at": "07:01:00"
       }
     }
   }
