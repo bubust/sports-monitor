@@ -1,15 +1,15 @@
 {
   "status": "正常",
   "error": "",
-  "updated_at": "2027-01-01 17:53:39",
+  "updated_at": "2027-01-01 23:09:09",
   "data": {
-    "timestamp": "2027-01-01 17:53:39",
+    "timestamp": "2027-01-01 23:09:09",
     "strategies": {
       "獨贏一": {
         "url": "https://sports.icux.xyz/football/index1.php?t=21",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "17:53:41"
+        "scraped_at": "23:09:11"
       },
       "獨贏二": {
         "url": "https://sports.icux.xyz/football/index1.php?t=6",
@@ -24,6 +24,27 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "Leeds-vs-Everton",
+                "team_url": "https://betsapi.com/r/12070994/Leeds-vs-Everton",
+                "cols": [
+                  "Leeds-vs-Everton",
+                  "2027-01-02 05:20:02",
+                  "Leeds (射正5 射偏3) | 3-0 | Everton (射正0 射偏2) | 偵測時間59",
+                  "押獨贏二(A) Leeds"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
               {
                 "team": "Wycombe-vs-Leicester",
                 "team_url": "https://betsapi.com/r/12100682/Wycombe-vs-Leicester",
@@ -172,7 +193,7 @@
                 "highlight": ""
               }
             ],
-            "total": 7
+            "total": 8
           },
           {
             "title": "參考",
@@ -209,7 +230,7 @@
             "total": 2
           }
         ],
-        "scraped_at": "17:53:43"
+        "scraped_at": "23:09:12"
       },
       "大分二": {
         "url": "https://sports.icux.xyz/football/index3.php?t=2",
@@ -336,7 +357,7 @@
             "total": 3
           }
         ],
-        "scraped_at": "17:53:45"
+        "scraped_at": "23:09:14"
       },
       "大分三": {
         "url": "https://sports.icux.xyz/football/index3.php?t=3",
@@ -351,6 +372,27 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "Loughgall-vs-Queens-University",
+                "team_url": "https://betsapi.com/r/12108039/Loughgall-vs-Queens-University",
+                "cols": [
+                  "Loughgall-vs-Queens-University",
+                  "2027-01-02 05:05:02",
+                  "Loughgall (射正5 射偏3) | 2-0 | Queens University (射正3 射偏3) | 偵測時間60",
+                  "押大分三"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Loughgall (射正4 射偏2) | 1-0 | Queens University (射正3 射偏3) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
               {
                 "team": "Bristol-City-vs-West-Ham",
                 "team_url": "https://betsapi.com/r/12100730/Bristol-City-vs-West-Ham",
@@ -373,16 +415,96 @@
                 "highlight": ""
               }
             ],
+            "total": 2
+          },
+          {
+            "title": "參考",
+            "headers": [
+              "即時大小 45 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "Loughgall-vs-Queens-University",
+                "team_url": "https://betsapi.com/r/12108039/Loughgall-vs-Queens-University",
+                "cols": [
+                  "Loughgall-vs-Queens-University",
+                  "2027-01-02 04:50:01",
+                  "Loughgall (射正4 射偏2) | 1-0 | Queens University (射正3 射偏3) | 偵測時間45",
+                  "押大分三"
+                ],
+                "highlight": ""
+              }
+            ],
             "total": 1
           }
         ],
-        "scraped_at": "17:53:46"
+        "scraped_at": "23:09:16"
       },
       "策略一": {
         "url": "https://sports.icux.xyz/football/index5.php?t=6",
         "update_info": "更新59",
-        "sections": [],
-        "scraped_at": "17:53:48"
+        "sections": [
+          {
+            "title": "陳庚溥",
+            "headers": [
+              "即時賽事 60 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "Leeds-vs-Everton",
+                "team_url": "https://betsapi.com/r/12070994/Leeds-vs-Everton",
+                "cols": [
+                  "Leeds-vs-Everton",
+                  "2027-01-02 05:20:02",
+                  "Leeds (射正5 射偏3) | 3-0 | Everton (射正0 射偏2) | 偵測時間59",
+                  "押策略一2(A) Leeds"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Leeds (射正5 射偏2) | 3-0 | Everton (射正0 射偏2) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 1
+          },
+          {
+            "title": "參考",
+            "headers": [
+              "即時賽事 45 (Min)",
+              "時間",
+              "數據",
+              "參考"
+            ],
+            "matches": [
+              {
+                "team": "Leeds-vs-Everton",
+                "team_url": "https://betsapi.com/r/12070994/Leeds-vs-Everton",
+                "cols": [
+                  "Leeds-vs-Everton",
+                  "2027-01-02 05:05:02",
+                  "Leeds (射正5 射偏2) | 3-0 | Everton (射正0 射偏2) | 偵測時間45",
+                  "押策略一2(A) Leeds"
+                ],
+                "highlight": ""
+              }
+            ],
+            "total": 1
+          }
+        ],
+        "scraped_at": "23:09:17"
       },
       "策略二": {
         "url": "https://sports.icux.xyz/football/index5.php?t=2",
@@ -397,6 +519,27 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "Nouakchott-Kings-vs-ASC-Tevrag",
+                "team_url": "https://betsapi.com/r/13672118/Nouakchott-Kings-vs-ASC-Tevragh-Zeine",
+                "cols": [
+                  "Nouakchott-Kings-vs-ASC-Tevrag",
+                  "2027-01-02 02:50:02",
+                  "Nouakchott Kings (射正0 射偏4) | 0-1 | ASC Tevragh Zeine (射正1 射偏1) | 偵測時間60",
+                  "押策略二(B) ASC Tevragh Zeine"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
               {
                 "team": "Mighty-Blackpool-vs-Diamond-St",
                 "team_url": "https://betsapi.com/r/13672056/Mighty-Blackpool-vs-Diamond-Stars-FC",
@@ -461,7 +604,7 @@
                 "highlight": ""
               }
             ],
-            "total": 3
+            "total": 4
           },
           {
             "title": "參考",
@@ -472,6 +615,17 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "Burnley-vs-Sheff-Utd",
+                "team_url": "https://betsapi.com/r/12101515/Burnley-vs-Sheff-Utd",
+                "cols": [
+                  "Burnley-vs-Sheff-Utd",
+                  "2027-01-02 02:30:01",
+                  "Burnley (射正0 射偏4) | 0-2 | Sheff Utd (射正2 射偏3) | 偵測時間45",
+                  "押策略二(B) Sheff Utd"
+                ],
+                "highlight": ""
+              },
               {
                 "team": "Mighty-Blackpool-vs-Diamond-St",
                 "team_url": "https://betsapi.com/r/13672056/Mighty-Blackpool-vs-Diamond-Stars-FC",
@@ -517,10 +671,10 @@
                 "highlight": ""
               }
             ],
-            "total": 4
+            "total": 5
           }
         ],
-        "scraped_at": "17:53:50"
+        "scraped_at": "23:09:19"
       },
       "策略四": {
         "url": "https://sports.icux.xyz/football/index7.php?t=0",
@@ -560,7 +714,7 @@
             "total": 1
           }
         ],
-        "scraped_at": "17:53:52"
+        "scraped_at": "23:09:20"
       },
       "策略五": {
         "url": "https://sports.icux.xyz/football/index7.php?t=2",
@@ -575,6 +729,48 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "Leeds-vs-Everton",
+                "team_url": "https://betsapi.com/r/12070994/Leeds-vs-Everton",
+                "cols": [
+                  "Leeds-vs-Everton",
+                  "2027-01-02 05:20:02",
+                  "Leeds (射正5 射偏3) | 3-0 | Everton (射正0 射偏2) | 偵測時間59",
+                  "押策略五(A) Leeds"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Colwyn-Bay-vs-Caernarfon-Town",
+                "team_url": "https://betsapi.com/r/12146115/Colwyn-Bay-vs-Caernarfon-Town",
+                "cols": [
+                  "Colwyn-Bay-vs-Caernarfon-Town",
+                  "2027-01-02 02:35:02",
+                  "Colwyn Bay (射正3 射偏4) | 2-0 | Caernarfon Town (射正2 射偏1) | 偵測時間56",
+                  "押策略五(A) Colwyn Bay"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
               {
                 "team": "Blackpool-vs-Doncaster",
                 "team_url": "https://betsapi.com/r/12100926/Blackpool-vs-Doncaster",
@@ -807,7 +1003,7 @@
                 "highlight": ""
               }
             ],
-            "total": 11
+            "total": 13
           },
           {
             "title": "參考",
@@ -921,13 +1117,13 @@
             "total": 9
           }
         ],
-        "scraped_at": "17:53:54"
+        "scraped_at": "23:09:22"
       },
       "隊伍三": {
         "url": "https://sports.icux.xyz/football/index7.php?t=4",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "17:53:55"
+        "scraped_at": "23:09:24"
       },
       "數據一": {
         "url": "https://sports.icux.xyz/football/index9.php?t=0",
@@ -957,7 +1153,7 @@
             "total": 1
           }
         ],
-        "scraped_at": "17:53:57"
+        "scraped_at": "23:09:25"
       },
       "數據二": {
         "url": "https://sports.icux.xyz/football/index9.php?t=2",
@@ -972,6 +1168,90 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "Leeds-vs-Everton",
+                "team_url": "https://betsapi.com/r/12070994/Leeds-vs-Everton",
+                "cols": [
+                  "Leeds-vs-Everton",
+                  "2027-01-02 05:20:02",
+                  "Leeds (射正5 射偏3) | 3-0 | Everton (射正0 射偏2) | 偵測時間59",
+                  "押數據二(A) Leeds"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Loughgall-vs-Queens-University",
+                "team_url": "https://betsapi.com/r/12108039/Loughgall-vs-Queens-University",
+                "cols": [
+                  "Loughgall-vs-Queens-University",
+                  "2027-01-02 05:05:02",
+                  "Loughgall (射正5 射偏3) | 2-0 | Queens University (射正3 射偏3) | 偵測時間60",
+                  "押數據二(A) Loughgall"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Loughgall (射正4 射偏2) | 1-0 | Queens University (射正3 射偏3) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Burnley-vs-Sheff-Utd",
+                "team_url": "https://betsapi.com/r/12101515/Burnley-vs-Sheff-Utd",
+                "cols": [
+                  "Burnley-vs-Sheff-Utd",
+                  "2027-01-02 02:45:02",
+                  "Burnley (射正3 射偏5) | 2-2 | Sheff Utd (射正2 射偏4) | 偵測時間57",
+                  "押數據二(A) Burnley"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Colwyn-Bay-vs-Caernarfon-Town",
+                "team_url": "https://betsapi.com/r/12146115/Colwyn-Bay-vs-Caernarfon-Town",
+                "cols": [
+                  "Colwyn-Bay-vs-Caernarfon-Town",
+                  "2027-01-02 02:35:02",
+                  "Colwyn Bay (射正3 射偏4) | 2-0 | Caernarfon Town (射正2 射偏1) | 偵測時間56",
+                  "押數據二(A) Colwyn Bay"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "",
+                  ""
+                ],
+                "highlight": ""
+              },
               {
                 "team": "Newry-City-vs-Rathfriland-Rang",
                 "team_url": "https://betsapi.com/r/12108234/Newry-City-vs-Rathfriland-Rangers",
@@ -1036,13 +1316,13 @@
                 "highlight": ""
               },
               {
-                "team": "Swansea-vs-Charlton",
-                "team_url": "https://betsapi.com/r/12101509/Swansea-vs-Charlton",
+                "team": "Birmingham-vs-Portsmouth",
+                "team_url": "https://betsapi.com/r/12101516/Birmingham-vs-Portsmouth",
                 "cols": [
-                  "Swansea-vs-Charlton",
+                  "Birmingham-vs-Portsmouth",
                   "2027-01-02 00:20:01",
-                  "Swansea (射正6 射偏7) | 3-1 | Charlton (射正4 射偏3) | 偵測時間58",
-                  "押數據二(A) Swansea"
+                  "Birmingham (射正3 射偏17) | 1-1 | Portsmouth (射正2 射偏2) | 偵測時間57",
+                  "押數據二(A) Birmingham"
                 ],
                 "highlight": ""
               },
@@ -1051,7 +1331,7 @@
                 "team_url": "",
                 "cols": [
                   "",
-                  "Swansea (射正6 射偏5) | 3-1 | Charlton (射正3 射偏3) | 偵測時間45",
+                  "",
                   ""
                 ],
                 "highlight": ""
@@ -1162,27 +1442,6 @@
                 "highlight": ""
               },
               {
-                "team": "Birmingham-vs-Portsmouth",
-                "team_url": "https://betsapi.com/r/12101516/Birmingham-vs-Portsmouth",
-                "cols": [
-                  "Birmingham-vs-Portsmouth",
-                  "2027-01-02 00:20:01",
-                  "Birmingham (射正3 射偏17) | 1-1 | Portsmouth (射正2 射偏2) | 偵測時間57",
-                  "押數據二(A) Birmingham"
-                ],
-                "highlight": ""
-              },
-              {
-                "team": "",
-                "team_url": "",
-                "cols": [
-                  "",
-                  "",
-                  ""
-                ],
-                "highlight": ""
-              },
-              {
                 "team": "Wycombe-vs-Leicester",
                 "team_url": "https://betsapi.com/r/12100682/Wycombe-vs-Leicester",
                 "cols": [
@@ -1199,6 +1458,27 @@
                 "cols": [
                   "",
                   "Wycombe (射正1 射偏3) | 0-1 | Leicester (射正6 射偏9) | 偵測時間45",
+                  ""
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "Swansea-vs-Charlton",
+                "team_url": "https://betsapi.com/r/12101509/Swansea-vs-Charlton",
+                "cols": [
+                  "Swansea-vs-Charlton",
+                  "2027-01-02 00:20:01",
+                  "Swansea (射正6 射偏7) | 3-1 | Charlton (射正4 射偏3) | 偵測時間58",
+                  "押數據二(A) Swansea"
+                ],
+                "highlight": ""
+              },
+              {
+                "team": "",
+                "team_url": "",
+                "cols": [
+                  "",
+                  "Swansea (射正6 射偏5) | 3-1 | Charlton (射正3 射偏3) | 偵測時間45",
                   ""
                 ],
                 "highlight": ""
@@ -1414,7 +1694,7 @@
                 "highlight": ""
               }
             ],
-            "total": 21
+            "total": 25
           },
           {
             "title": "參考",
@@ -1425,6 +1705,17 @@
               "參考"
             ],
             "matches": [
+              {
+                "team": "Loughgall-vs-Queens-University",
+                "team_url": "https://betsapi.com/r/12108039/Loughgall-vs-Queens-University",
+                "cols": [
+                  "Loughgall-vs-Queens-University",
+                  "2027-01-02 04:50:01",
+                  "Loughgall (射正4 射偏2) | 1-0 | Queens University (射正3 射偏3) | 偵測時間45",
+                  "押數據二(A) Loughgall"
+                ],
+                "highlight": ""
+              },
               {
                 "team": "AS-Pompier-vs-Kaedi-FC",
                 "team_url": "https://betsapi.com/r/13672117/AS-Pompier-vs-Kaedi-FC",
@@ -1558,16 +1849,16 @@
                 "highlight": ""
               }
             ],
-            "total": 12
+            "total": 13
           }
         ],
-        "scraped_at": "17:53:59"
+        "scraped_at": "23:09:27"
       },
       "數據三": {
         "url": "https://sports.icux.xyz/football/index9.php?t=4",
         "update_info": "更新59",
         "sections": [],
-        "scraped_at": "17:54:01"
+        "scraped_at": "23:09:28"
       }
     }
   }
